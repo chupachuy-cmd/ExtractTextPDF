@@ -23,6 +23,9 @@ cc448/
 *.PDF
 ccpdfs/
 *.md
+auditoria_bibliografia_detalle.csv
+auditoria_bibliografia_resumen.csv
+toc.xhtml
 
 # Temporales del sistema
 Thumbs.db

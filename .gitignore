@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.log
+
+# Salidas generadas
+*_epub/
+*.epub
+*.zip
+
+# Documentos fuente y reportes (no versionar)
+*.pdf
+*.PDF
+ccpdfs/
+*.md
+
+# Temporales del sistema
+Thumbs.db
+.DS_Store

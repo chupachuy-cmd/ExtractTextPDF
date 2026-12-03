@@ -1,0 +1,1606 @@
+{
+  "generado": "2026-11-06T22:37:18",
+  "carpeta": "C:\\xampp\\htdocs\\makerhtmlcaps\\ccpdfs",
+  "total_pdfs": 116,
+  "pdfs_con_laminas": 16,
+  "total_laminas": 100,
+  "libros": [
+    {
+      "archivo": "030.-PDF-Politicas-publicas-para-el-desarrollo-sustentable.pdf",
+      "paginas": 123,
+      "laminas": []
+    },
+    {
+      "archivo": "254.-PDF-INTERACTIVO-Politicas-publicas-para-el-desarrollo.pdf",
+      "paginas": 150,
+      "laminas": []
+    },
+    {
+      "archivo": "293.-PDF-Educacion-medio-ambiente-cultura-y-agricultura.pdf",
+      "paginas": 386,
+      "laminas": []
+    },
+    {
+      "archivo": "299-PDF-Topicos-selectos.pdf",
+      "paginas": 360,
+      "laminas": [
+        {
+          "archivo": "299-PDF-Topicos-selectos.pdf",
+          "paginas": 360,
+          "pagina_pdf": 310,
+          "cobertura": 0.513,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "299-PDF-Topicos-selectos.pdf",
+          "paginas": 360,
+          "pagina_pdf": 315,
+          "cobertura": 0.528,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        }
+      ]
+    },
+    {
+      "archivo": "302_PDF_Interactivo.pdf",
+      "paginas": 186,
+      "laminas": [
+        {
+          "archivo": "302_PDF_Interactivo.pdf",
+          "paginas": 186,
+          "pagina_pdf": 147,
+          "cobertura": 0.574,
+          "imagenes": 2,
+          "lineas": 1,
+          "tam_max": 8.0,
+          "texto": "Fuente: elaboración propia con información de la enigh."
+        },
+        {
+          "archivo": "302_PDF_Interactivo.pdf",
+          "paginas": 186,
+          "pagina_pdf": 149,
+          "cobertura": 0.574,
+          "imagenes": 2,
+          "lineas": 1,
+          "tam_max": 8.0,
+          "texto": "Fuente: elaboración propia con información de la enigh."
+        }
+      ]
+    },
+    {
+      "archivo": "312.-PDF-INTERACTIVO-Evaluacion-de-la-violencia-escolar-en-las-primarias-.pdf",
+      "paginas": 109,
+      "laminas": []
+    },
+    {
+      "archivo": "328.PDF_Salud-comunitaria.pdf",
+      "paginas": 274,
+      "laminas": []
+    },
+    {
+      "archivo": "339-PDF-Arquitectura-digital.pdf",
+      "paginas": 505,
+      "laminas": []
+    },
+    {
+      "archivo": "340-PDF_3_Dialogos-multidisciplinarios.pdf",
+      "paginas": 218,
+      "laminas": []
+    },
+    {
+      "archivo": "341.-PDF-Transformar-la-educacion.pdf",
+      "paginas": 272,
+      "laminas": []
+    },
+    {
+      "archivo": "342.-PDF-Conductas-sostenibles.pdf",
+      "paginas": 270,
+      "laminas": []
+    },
+    {
+      "archivo": "344.-PDF-Ciudades-saludables-en-pandemia.pdf",
+      "paginas": 162,
+      "laminas": []
+    },
+    {
+      "archivo": "356-PDF-Arte-electronico-y-espectro-autista.pdf",
+      "paginas": 210,
+      "laminas": []
+    },
+    {
+      "archivo": "359_PDF_ODS_Latam.pdf",
+      "paginas": 376,
+      "laminas": []
+    },
+    {
+      "archivo": "361Interiores-con-forros.pdf",
+      "paginas": 182,
+      "laminas": [
+        {
+          "archivo": "361Interiores-con-forros.pdf",
+          "paginas": 182,
+          "pagina_pdf": 20,
+          "cobertura": 0.59,
+          "imagenes": 1,
+          "lineas": 3,
+          "tam_max": 9.0,
+          "texto": "Participantes en el VIII Foro Universitario de Sustentabilidad. Sede Facultad de Administración Fiscal y Financiera. Universidad Autónoma de Coahuila, Campus Torreón Fuente: colección propia."
+        },
+        {
+          "archivo": "361Interiores-con-forros.pdf",
+          "paginas": 182,
+          "pagina_pdf": 21,
+          "cobertura": 0.488,
+          "imagenes": 1,
+          "lineas": 3,
+          "tam_max": 9.0,
+          "texto": "Participantes en el VIII Foro Universitario de Sustentabilidad. Sede Facultad de Administración Fiscal y Financiera. Universidad Autónoma de Coahuila, Campus Torreón Fuente: colección propia."
+        }
+      ]
+    },
+    {
+      "archivo": "364_PDF_De-la-ciencia-a-la-accion.pdf",
+      "paginas": 224,
+      "laminas": [
+        {
+          "archivo": "364_PDF_De-la-ciencia-a-la-accion.pdf",
+          "paginas": 224,
+          "pagina_pdf": 147,
+          "cobertura": 0.605,
+          "imagenes": 3,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        }
+      ]
+    },
+    {
+      "archivo": "366.-PDF_Educar-desde-la-diferencia.pdf",
+      "paginas": 194,
+      "laminas": []
+    },
+    {
+      "archivo": "368_PDF_El-envejecido-en-resistencia.pdf",
+      "paginas": 215,
+      "laminas": []
+    },
+    {
+      "archivo": "373-PDF-Educacion-para-la-sustentabilidad.pdf",
+      "paginas": 374,
+      "laminas": [
+        {
+          "archivo": "373-PDF-Educacion-para-la-sustentabilidad.pdf",
+          "paginas": 374,
+          "pagina_pdf": 153,
+          "cobertura": 0.503,
+          "imagenes": 2,
+          "lineas": 3,
+          "tam_max": 8.0,
+          "texto": "Nota: las cuatro dimensiones consideradas son las siguientes: D1. Percepciones, D2. Actitudes, D3. Conoci­ mientos y D4. Comportamientos. Fuente: elaboración propia."
+        }
+      ]
+    },
+    {
+      "archivo": "376.-PDF-Nuevas-miradas-en-educacion-pedagogias-experiencias-y-estrategias-educativas.pdf",
+      "paginas": 176,
+      "laminas": []
+    },
+    {
+      "archivo": "377.-PDF-Estrategias-de-investigacion-educativa.pdf",
+      "paginas": 1023,
+      "laminas": [
+        {
+          "archivo": "377.-PDF-Estrategias-de-investigacion-educativa.pdf",
+          "paginas": 1023,
+          "pagina_pdf": 488,
+          "cobertura": 0.362,
+          "imagenes": 3,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        }
+      ]
+    },
+    {
+      "archivo": "379-PDF-El-uso-de-la-inteligencia-artificial-generativa-IAG-en-los-estudiantes-de-nivel-superior-3.pdf",
+      "paginas": 378,
+      "laminas": []
+    },
+    {
+      "archivo": "383_PDF_Innovacion-escolar-1.pdf",
+      "paginas": 258,
+      "laminas": []
+    },
+    {
+      "archivo": "384-PDF-Arquitectonica.-Lineas-de-investigacion-2025.pdf",
+      "paginas": 102,
+      "laminas": []
+    },
+    {
+      "archivo": "385_PDF_Los-bancos-comerciales-y-las-cooperativas.pdf",
+      "paginas": 152,
+      "laminas": []
+    },
+    {
+      "archivo": "386_PDF_Psicologia-para-el-bienestar.pdf",
+      "paginas": 266,
+      "laminas": []
+    },
+    {
+      "archivo": "388-PDF-Un-modelo-de-transformacion-cientifica.pdf",
+      "paginas": 266,
+      "laminas": []
+    },
+    {
+      "archivo": "389_Construyendo-paz_INTERIORES.pdf",
+      "paginas": 222,
+      "laminas": []
+    },
+    {
+      "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+      "paginas": 192,
+      "laminas": [
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 149,
+          "cobertura": 0.563,
+          "imagenes": 2,
+          "lineas": 2,
+          "tam_max": 9.0,
+          "texto": "Pierre Janet (Foto Harlingue-Viollet) Henri Ey con el Grupo GHARMA"
+        },
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 150,
+          "cobertura": 0.742,
+          "imagenes": 2,
+          "lineas": 2,
+          "tam_max": 9.0,
+          "texto": "Profesor Yves Pélicier 1er Coloquio Franco-Mexicano, 1995 (Puerto Vallarta, Jalisco)"
+        },
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 151,
+          "cobertura": 0.701,
+          "imagenes": 2,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Guadalajara, octubre, 1998"
+        },
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 152,
+          "cobertura": 0.566,
+          "imagenes": 2,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Universidad de Guadalajara, octubre, 2005"
+        },
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 153,
+          "cobertura": 0.382,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Los Cabos, 2005"
+        },
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 154,
+          "cobertura": 0.631,
+          "imagenes": 2,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Puerto Vallarta, Jalisco, 2006"
+        },
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 155,
+          "cobertura": 0.699,
+          "imagenes": 2,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Guadalajara, 1er GLADET, 2008"
+        },
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 156,
+          "cobertura": 0.348,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 157,
+          "cobertura": 0.501,
+          "imagenes": 2,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 158,
+          "cobertura": 0.626,
+          "imagenes": 2,
+          "lineas": 2,
+          "tam_max": 9.0,
+          "texto": "Condecoración Jean Garrabé al Dr. Juan Carlos Stagnaro, 2015 Sainte Anne, 9 de septiembre de 2016"
+        },
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 159,
+          "cobertura": 0.596,
+          "imagenes": 2,
+          "lineas": 2,
+          "tam_max": 9.0,
+          "texto": "Sainte Anne, 2016 Yves Thoret, Jean Garrabé, Sergio J. Villaseñor"
+        },
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 161,
+          "cobertura": 0.424,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Sergio J. Villaseñor B., Jean Garrabé, Carlos Rojas M."
+        },
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 181,
+          "cobertura": 0.602,
+          "imagenes": 2,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 182,
+          "cobertura": 0.603,
+          "imagenes": 2,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 183,
+          "cobertura": 0.603,
+          "imagenes": 2,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+          "paginas": 192,
+          "pagina_pdf": 184,
+          "cobertura": 0.603,
+          "imagenes": 2,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        }
+      ]
+    },
+    {
+      "archivo": "394-PDF-INTERACTIVO-Bioindicadores-de-los-sistemas-acuaticos-mexiquenses-.pdf",
+      "paginas": 86,
+      "laminas": []
+    },
+    {
+      "archivo": "395.-PDF-Interactivo.pdf",
+      "paginas": 165,
+      "laminas": []
+    },
+    {
+      "archivo": "397.-PDF-Interactivo.pdf",
+      "paginas": 273,
+      "laminas": []
+    },
+    {
+      "archivo": "399_PDF_Innovaciones-y-estrategias-para-el-aprendizaje.pdf",
+      "paginas": 172,
+      "laminas": []
+    },
+    {
+      "archivo": "402.-PDF-Interactivo.pdf",
+      "paginas": 270,
+      "laminas": []
+    },
+    {
+      "archivo": "405-Interiores-con-Forros-Interactivo.pdf",
+      "paginas": 188,
+      "laminas": []
+    },
+    {
+      "archivo": "410-PDF-El-programa-Produccion-para-el-Bienestar-en-el-Estado-de-VeracF.pdf",
+      "paginas": 160,
+      "laminas": []
+    },
+    {
+      "archivo": "412.-Interiores-con-Forros-PDF.pdf",
+      "paginas": 238,
+      "laminas": []
+    },
+    {
+      "archivo": "414_PDF_Environmental-Management-1.pdf",
+      "paginas": 214,
+      "laminas": []
+    },
+    {
+      "archivo": "419.-Interiores-con-Forros.pdf",
+      "paginas": 72,
+      "laminas": []
+    },
+    {
+      "archivo": "420.-PDF-INTERACTIVO-Gestion-ambiental-y-justicia-climatica.-Desafios-y-oportunidades-para-la-sostenibilidad-desde-un-enfoque-multidisciplinario.pdf",
+      "paginas": 208,
+      "laminas": []
+    },
+    {
+      "archivo": "427-PDF-Ingenieria-en-Agronomia-.pdf",
+      "paginas": 202,
+      "laminas": []
+    },
+    {
+      "archivo": "437.-PDF-Interactivo.pdf",
+      "paginas": 147,
+      "laminas": []
+    },
+    {
+      "archivo": "457.pdf",
+      "paginas": 179,
+      "laminas": []
+    },
+    {
+      "archivo": "cc251.pdf",
+      "paginas": 207,
+      "laminas": []
+    },
+    {
+      "archivo": "cc252.pdf",
+      "paginas": 334,
+      "laminas": []
+    },
+    {
+      "archivo": "cc315.pdf",
+      "paginas": 267,
+      "laminas": []
+    },
+    {
+      "archivo": "cc324.pdf",
+      "paginas": 360,
+      "laminas": []
+    },
+    {
+      "archivo": "cc338.pdf",
+      "paginas": 64,
+      "laminas": []
+    },
+    {
+      "archivo": "cc355.pdf",
+      "paginas": 405,
+      "laminas": []
+    },
+    {
+      "archivo": "cc357.pdf",
+      "paginas": 163,
+      "laminas": []
+    },
+    {
+      "archivo": "cc363.pdf",
+      "paginas": 170,
+      "laminas": []
+    },
+    {
+      "archivo": "cc365.pdf",
+      "paginas": 505,
+      "laminas": []
+    },
+    {
+      "archivo": "cc367.pdf",
+      "paginas": 130,
+      "laminas": [
+        {
+          "archivo": "cc367.pdf",
+          "paginas": 130,
+          "pagina_pdf": 122,
+          "cobertura": 0.546,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc367.pdf",
+          "paginas": 130,
+          "pagina_pdf": 123,
+          "cobertura": 0.544,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc367.pdf",
+          "paginas": 130,
+          "pagina_pdf": 125,
+          "cobertura": 0.54,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc367.pdf",
+          "paginas": 130,
+          "pagina_pdf": 126,
+          "cobertura": 0.538,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc367.pdf",
+          "paginas": 130,
+          "pagina_pdf": 127,
+          "cobertura": 0.541,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc367.pdf",
+          "paginas": 130,
+          "pagina_pdf": 128,
+          "cobertura": 0.535,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        }
+      ]
+    },
+    {
+      "archivo": "CC369.pdf",
+      "paginas": 241,
+      "laminas": []
+    },
+    {
+      "archivo": "cc370.pdf",
+      "paginas": 278,
+      "laminas": []
+    },
+    {
+      "archivo": "cc372.pdf",
+      "paginas": 206,
+      "laminas": []
+    },
+    {
+      "archivo": "cc375.pdf",
+      "paginas": 130,
+      "laminas": []
+    },
+    {
+      "archivo": "cc380.pdf",
+      "paginas": 325,
+      "laminas": []
+    },
+    {
+      "archivo": "cc381.pdf",
+      "paginas": 270,
+      "laminas": [
+        {
+          "archivo": "cc381.pdf",
+          "paginas": 270,
+          "pagina_pdf": 97,
+          "cobertura": 0.569,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 8.0,
+          "texto": "Fuente: INEGI (2025), Cuéntame."
+        }
+      ]
+    },
+    {
+      "archivo": "cc382.pdf",
+      "paginas": 198,
+      "laminas": []
+    },
+    {
+      "archivo": "cc387.pdf",
+      "paginas": 299,
+      "laminas": [
+        {
+          "archivo": "cc387.pdf",
+          "paginas": 299,
+          "pagina_pdf": 212,
+          "cobertura": 0.355,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        }
+      ]
+    },
+    {
+      "archivo": "cc390.pdf",
+      "paginas": 150,
+      "laminas": []
+    },
+    {
+      "archivo": "cc391.pdf",
+      "paginas": 186,
+      "laminas": []
+    },
+    {
+      "archivo": "cc392.pdf",
+      "paginas": 213,
+      "laminas": []
+    },
+    {
+      "archivo": "cc396.pdf",
+      "paginas": 144,
+      "laminas": []
+    },
+    {
+      "archivo": "cc398.pdf",
+      "paginas": 124,
+      "laminas": []
+    },
+    {
+      "archivo": "cc400.pdf",
+      "paginas": 148,
+      "laminas": []
+    },
+    {
+      "archivo": "cc401.pdf",
+      "paginas": 204,
+      "laminas": []
+    },
+    {
+      "archivo": "cc408.pdf",
+      "paginas": 133,
+      "laminas": []
+    },
+    {
+      "archivo": "cc409.pdf",
+      "paginas": 270,
+      "laminas": []
+    },
+    {
+      "archivo": "cc413.pdf",
+      "paginas": 112,
+      "laminas": []
+    },
+    {
+      "archivo": "cc415.pdf",
+      "paginas": 177,
+      "laminas": [
+        {
+          "archivo": "cc415.pdf",
+          "paginas": 177,
+          "pagina_pdf": 139,
+          "cobertura": 0.478,
+          "imagenes": 2,
+          "lineas": 3,
+          "tam_max": 9.0,
+          "texto": "Fuente: elaboración propia con base en Infante (1590). Gráfica 2. Reparto de bienes de paz por Juan Seberio (1590-1595) Fuente: elaboración propia con base en Infante (1590)."
+        }
+      ]
+    },
+    {
+      "archivo": "cc418.pdf",
+      "paginas": 127,
+      "laminas": []
+    },
+    {
+      "archivo": "cc421.pdf",
+      "paginas": 379,
+      "laminas": []
+    },
+    {
+      "archivo": "cc422.pdf",
+      "paginas": 282,
+      "laminas": []
+    },
+    {
+      "archivo": "cc423.pdf",
+      "paginas": 298,
+      "laminas": []
+    },
+    {
+      "archivo": "cc424.pdf",
+      "paginas": 11,
+      "laminas": []
+    },
+    {
+      "archivo": "cc426.pdf",
+      "paginas": 290,
+      "laminas": []
+    },
+    {
+      "archivo": "cc428.pdf",
+      "paginas": 245,
+      "laminas": []
+    },
+    {
+      "archivo": "cc429.pdf",
+      "paginas": 170,
+      "laminas": []
+    },
+    {
+      "archivo": "cc430.pdf",
+      "paginas": 164,
+      "laminas": []
+    },
+    {
+      "archivo": "cc431.pdf",
+      "paginas": 190,
+      "laminas": []
+    },
+    {
+      "archivo": "cc432.pdf",
+      "paginas": 312,
+      "laminas": [
+        {
+          "archivo": "cc432.pdf",
+          "paginas": 312,
+          "pagina_pdf": 130,
+          "cobertura": 0.557,
+          "imagenes": 2,
+          "lineas": 3,
+          "tam_max": 9.0,
+          "texto": "Figuras 2 y 3. Jornada Tejiendo territorios de libertad, 16 de agosto 2024 en la Biblioteca de la cárcel El Buen Pastor Fotos: Paula Andrea Lemus Martínez."
+        }
+      ]
+    },
+    {
+      "archivo": "cc433.pdf",
+      "paginas": 159,
+      "laminas": []
+    },
+    {
+      "archivo": "cc434.pdf",
+      "paginas": 203,
+      "laminas": []
+    },
+    {
+      "archivo": "cc439.pdf",
+      "paginas": 106,
+      "laminas": []
+    },
+    {
+      "archivo": "cc440.pdf",
+      "paginas": 202,
+      "laminas": []
+    },
+    {
+      "archivo": "cc441.pdf",
+      "paginas": 213,
+      "laminas": [
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 43,
+          "cobertura": 0.534,
+          "imagenes": 3,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 58,
+          "cobertura": 0.567,
+          "imagenes": 1,
+          "lineas": 2,
+          "tam_max": 9.0,
+          "texto": "Tarjeta postal. 3:00 pm en Vallarta. Galería Estudio y Etc. en Puerto Vallarta. Roberto Bermejo. Archivo GSS."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 59,
+          "cobertura": 0.569,
+          "imagenes": 1,
+          "lineas": 2,
+          "tam_max": 10.0,
+          "texto": "Tarjeta postal. Caminito de Vallarta. Galería Estudio y Etc. Autor Roberto Bermejo. Archivo GSS."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 61,
+          "cobertura": 0.392,
+          "imagenes": 2,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Programa de Letras en la Mar, año 2011. Archivo GSS."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 65,
+          "cobertura": 0.519,
+          "imagenes": 2,
+          "lineas": 2,
+          "tam_max": 9.0,
+          "texto": "Malecón de Puerto Vallarta, previo a la remodelación de 2011. Foto GSS. Malecón de Puerto Vallarta, previo a la remodelación de 2011. Foto GSS."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 66,
+          "cobertura": 0.558,
+          "imagenes": 2,
+          "lineas": 2,
+          "tam_max": 9.0,
+          "texto": "Malecón de Puerto Vallarta, previo a la remodelación de 2011. Foto GSS. Malecón de Puerto Vallarta, previo a la remodelación de 2011. Foto GSS."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 67,
+          "cobertura": 0.568,
+          "imagenes": 2,
+          "lineas": 2,
+          "tam_max": 9.0,
+          "texto": "Malecón de Puerto Vallarta, previo a la remodelación de 2011. Foto GSS. Postal Vistas del malecón. Impreso por Foto Gráfica. Guadalajara, Jalisco. Archivo GSS."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 69,
+          "cobertura": 0.588,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Foto y cortesía de Arturo Pasos."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 72,
+          "cobertura": 0.484,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Publicación de Arturo Pasos Muñoz. Fuente: Facebook."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 76,
+          "cobertura": 0.532,
+          "imagenes": 2,
+          "lineas": 2,
+          "tam_max": 9.0,
+          "texto": "Archivo GSS. Aproximadamente año 1999. Archivo GSS. Aproximadamente 2017."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 77,
+          "cobertura": 0.306,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "La Plaza de Armas. La orquesta municipal. Archivo GSS. Aproximadamente 2010."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 81,
+          "cobertura": 0.608,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Archivo GSS."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 82,
+          "cobertura": 0.587,
+          "imagenes": 2,
+          "lineas": 2,
+          "tam_max": 9.0,
+          "texto": "Cortesía Ángeles Joya Munguía. Año 1999. Peregrinación de las Familias del Vallarta Viejo. Peregrinación Familias del Vallarta Viejo. Año 1999. Archivo GSS."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 83,
+          "cobertura": 0.586,
+          "imagenes": 2,
+          "lineas": 2,
+          "tam_max": 10.0,
+          "texto": "Año 1999. Archivo GSS. Año 1999. Archivo GSS."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 84,
+          "cobertura": 0.585,
+          "imagenes": 2,
+          "lineas": 2,
+          "tam_max": 9.0,
+          "texto": "Año 1999. Archivo GSS. Año 1999. Achivo GSS."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 85,
+          "cobertura": 0.544,
+          "imagenes": 3,
+          "lineas": 3,
+          "tam_max": 9.0,
+          "texto": "Año 1999. Archivo GSS. Año 1999. Archivo GSS. Año 1999. Archivo GSS."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 102,
+          "cobertura": 0.505,
+          "imagenes": 2,
+          "lineas": 3,
+          "tam_max": 9.0,
+          "texto": "Señalética en el Rancho Ojo de Agua. Archivo GSS. Foto de Arte Daría Centro de Expresión Alternativa en el Rancho Ojo de Agua. Archivo Daría González Torres."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 136,
+          "cobertura": 0.5,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Cortesía archivo familia Ruezga."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 137,
+          "cobertura": 0.422,
+          "imagenes": 2,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Cortesía archivo familia Ruezga."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 148,
+          "cobertura": 0.533,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Archivo Familia Torres Cortés."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 152,
+          "cobertura": 0.513,
+          "imagenes": 2,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Fuente Facebook. Gabi Scarta. GSS."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 153,
+          "cobertura": 0.46,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Fuente Facebook. Adán Mantecón. Publicación del 8 de agosto de 2022."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 154,
+          "cobertura": 0.373,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Fuente Facebook. Adán Mantecón. Publicación del 10 de noviembre de 2021."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 155,
+          "cobertura": 0.373,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Fuente Facebook. Adán Mantecón. Publicación del 12 de abril de 2023."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 156,
+          "cobertura": 0.546,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Fuente Facebook. Adán Mantecón. Publicación del 16 de mayo de 2022."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 157,
+          "cobertura": 0.552,
+          "imagenes": 2,
+          "lineas": 3,
+          "tam_max": 9.0,
+          "texto": "Fuente: Facebook Publicación del 15 de abril de 2023. Fotografía tomada por Harry Rowed en la década del 50. Autorización por Scott Rowed."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 158,
+          "cobertura": 0.511,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Fuente Facebook. Adán Mantecón. Publicación del 19 de octubre de 2021."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 159,
+          "cobertura": 0.436,
+          "imagenes": 2,
+          "lineas": 2,
+          "tam_max": 9.0,
+          "texto": "Archivo GSS. Alrededor de 1999. Fuente Facebook. Adán Mantecón. Publicación del 1 de enero de 2023."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 168,
+          "cobertura": 0.534,
+          "imagenes": 2,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Periódico Tribuna de la Bahía. Sección Vida y Gente. 18 de julio de 2002."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 169,
+          "cobertura": 0.547,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Correo de la Sierra. Noviembre/Diciembre de 1999."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 170,
+          "cobertura": 0.539,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Correo de la Sierra. Número 53. Nov – Dic 1999."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 171,
+          "cobertura": 0.531,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Correo de la Sierra. Número 53. Nov – Dic 1999."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 172,
+          "cobertura": 0.495,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Correo de la Sierra. Enero – Febrero 1998."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 173,
+          "cobertura": 0.511,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 174,
+          "cobertura": 0.603,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 175,
+          "cobertura": 0.575,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Visión Docente Con-ciencia. Año IV-N° 24 Mayo-Junio de 2005."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 179,
+          "cobertura": 0.58,
+          "imagenes": 2,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 180,
+          "cobertura": 0.589,
+          "imagenes": 2,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 181,
+          "cobertura": 0.588,
+          "imagenes": 2,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 182,
+          "cobertura": 0.587,
+          "imagenes": 2,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 186,
+          "cobertura": 0.522,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "“25 Años del Círculo Vallartense de la Amistad” en Vallarta Opina, 1996."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 187,
+          "cobertura": 0.528,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 188,
+          "cobertura": 0.533,
+          "imagenes": 1,
+          "lineas": 2,
+          "tam_max": 9.0,
+          "texto": "“Rubén Cervantes Garcia nuevo presidente del Círculo Vallartense de la Amistad” en Tribuna de la Bahía, 1994."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 190,
+          "cobertura": 0.569,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 191,
+          "cobertura": 0.596,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 192,
+          "cobertura": 0.534,
+          "imagenes": 1,
+          "lineas": 2,
+          "tam_max": 9.0,
+          "texto": "Correo de la Sierra. Junio de 1996. Letra manuscrita de Josefina Cortés Lugo de Torres. Documento recibido y preservado por GSS."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 195,
+          "cobertura": 0.569,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Archivo Josefina Cortés."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 197,
+          "cobertura": 0.584,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 198,
+          "cobertura": 0.585,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Correo de la Sierra. Junio de 1996."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 199,
+          "cobertura": 0.503,
+          "imagenes": 2,
+          "lineas": 3,
+          "tam_max": 9.0,
+          "texto": "Fotos tomadas del archivo personal de Carlos Munguía Fregoso, donado por su familia a la Biblioteca Los Mangos, y que es de libre acceso. En esta foto, entre el público asistente, se divisan a la Maestra Josefina Chávez y a Berenice Starr."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 200,
+          "cobertura": 0.533,
+          "imagenes": 2,
+          "lineas": 2,
+          "tam_max": 9.0,
+          "texto": "Corte del Listón de la Biblioteca Los Mangos. Lupita Sánchez de Covarrubias."
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 202,
+          "cobertura": 0.527,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 203,
+          "cobertura": 0.527,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 204,
+          "cobertura": 0.533,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 205,
+          "cobertura": 0.533,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc441.pdf",
+          "paginas": 213,
+          "pagina_pdf": 206,
+          "cobertura": 0.533,
+          "imagenes": 1,
+          "lineas": 1,
+          "tam_max": 9.0,
+          "texto": "Archivo GSS."
+        }
+      ]
+    },
+    {
+      "archivo": "cc442.pdf",
+      "paginas": 158,
+      "laminas": []
+    },
+    {
+      "archivo": "cc443.pdf",
+      "paginas": 294,
+      "laminas": []
+    },
+    {
+      "archivo": "cc444.pdf",
+      "paginas": 267,
+      "laminas": []
+    },
+    {
+      "archivo": "cc445.pdf",
+      "paginas": 308,
+      "laminas": []
+    },
+    {
+      "archivo": "cc446.pdf",
+      "paginas": 132,
+      "laminas": []
+    },
+    {
+      "archivo": "cc448.pdf",
+      "paginas": 128,
+      "laminas": []
+    },
+    {
+      "archivo": "cc450.pdf",
+      "paginas": 211,
+      "laminas": []
+    },
+    {
+      "archivo": "cc452.pdf",
+      "paginas": 214,
+      "laminas": []
+    },
+    {
+      "archivo": "cc453.pdf",
+      "paginas": 389,
+      "laminas": []
+    },
+    {
+      "archivo": "cc454.pdf",
+      "paginas": 120,
+      "laminas": [
+        {
+          "archivo": "cc454.pdf",
+          "paginas": 120,
+          "pagina_pdf": 112,
+          "cobertura": 0.526,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc454.pdf",
+          "paginas": 120,
+          "pagina_pdf": 113,
+          "cobertura": 0.525,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc454.pdf",
+          "paginas": 120,
+          "pagina_pdf": 115,
+          "cobertura": 0.538,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc454.pdf",
+          "paginas": 120,
+          "pagina_pdf": 116,
+          "cobertura": 0.538,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc454.pdf",
+          "paginas": 120,
+          "pagina_pdf": 117,
+          "cobertura": 0.538,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc454.pdf",
+          "paginas": 120,
+          "pagina_pdf": 118,
+          "cobertura": 0.538,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        }
+      ]
+    },
+    {
+      "archivo": "cc455.pdf",
+      "paginas": 273,
+      "laminas": []
+    },
+    {
+      "archivo": "cc456.pdf",
+      "paginas": 461,
+      "laminas": []
+    },
+    {
+      "archivo": "cc458.pdf",
+      "paginas": 128,
+      "laminas": []
+    },
+    {
+      "archivo": "cc459.pdf",
+      "paginas": 226,
+      "laminas": []
+    },
+    {
+      "archivo": "cc461.pdf",
+      "paginas": 262,
+      "laminas": [
+        {
+          "archivo": "cc461.pdf",
+          "paginas": 262,
+          "pagina_pdf": 22,
+          "cobertura": 0.59,
+          "imagenes": 1,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        }
+      ]
+    },
+    {
+      "archivo": "cc464.pdf",
+      "paginas": 154,
+      "laminas": []
+    },
+    {
+      "archivo": "cc470.pdf",
+      "paginas": 126,
+      "laminas": []
+    },
+    {
+      "archivo": "cc472.pdf",
+      "paginas": 246,
+      "laminas": []
+    },
+    {
+      "archivo": "cc473.pdf",
+      "paginas": 330,
+      "laminas": []
+    },
+    {
+      "archivo": "cc475.pdf",
+      "paginas": 181,
+      "laminas": []
+    },
+    {
+      "archivo": "cc476-1.pdf",
+      "paginas": 268,
+      "laminas": []
+    },
+    {
+      "archivo": "cc477.pdf",
+      "paginas": 201,
+      "laminas": []
+    },
+    {
+      "archivo": "cc481.pdf",
+      "paginas": 805,
+      "laminas": [
+        {
+          "archivo": "cc481.pdf",
+          "paginas": 805,
+          "pagina_pdf": 292,
+          "cobertura": 0.57,
+          "imagenes": 3,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        },
+        {
+          "archivo": "cc481.pdf",
+          "paginas": 805,
+          "pagina_pdf": 293,
+          "cobertura": 0.544,
+          "imagenes": 3,
+          "lineas": 0,
+          "tam_max": 0.0,
+          "texto": ""
+        }
+      ]
+    },
+    {
+      "archivo": "cc493.pdf",
+      "paginas": 264,
+      "laminas": []
+    },
+    {
+      "archivo": "cc495.pdf",
+      "paginas": 287,
+      "laminas": []
+    },
+    {
+      "archivo": "ccSN8.pdf",
+      "paginas": 134,
+      "laminas": []
+    },
+    {
+      "archivo": "Interiores-con-Forros-425-PDF-InteractivoF.pdf",
+      "paginas": 366,
+      "laminas": []
+    },
+    {
+      "archivo": "PDF-Diversidad-Productiva-de-Traspatio-y-Bienestar-Social-en-Comunidades-Rurales-Fundamentos-Evidencia-y-Capacitacion-para-el-Desarrollo-Sostenible.pdf",
+      "paginas": 124,
+      "laminas": []
+    }
+  ],
+  "errores": []
+}

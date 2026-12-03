@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "order": [
+    "title.html",
+    "disclaimer.html",
+    "title-2.html",
+    "legales.html",
+    "resumen.html",
+    "prefacio-zacatecas-mexico-2025.html",
+    "capitulo-1-conceptos-basicos-de-fisica-de-reactores.html",
+    "capitulo-2-ecuacion-de-transporte.html",
+    "capitulo-3-ecuacion-de-difusion-para-una-velocidad.html",
+    "capitulo-4-ecuacion-de-difusion-de-neutrones-en-un-reactor-nuclear.html",
+    "capitulo-5-cinetica-de-reactores-nucleares.html",
+    "capitulo-6-teoria-de-frenado.html",
+    "capitulo-7-teoria-de-multigrupos.html",
+    "capitulo-8-ecuacion-critica-de-un-reactor-nuclear.html",
+    "capitulo-9-ecuacion-de-difusion-en-una-celda-unitaria-cilindrica.html",
+    "referencias.html",
+    "problemas.html",
+    "anexos.html"
+  ]
+}

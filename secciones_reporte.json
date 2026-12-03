@@ -1,0 +1,947 @@
+{
+  "generado": "2026-11-04T23:33:38",
+  "carpeta": "C:\\xampp\\htdocs\\makerhtmlcaps\\ccpdfs",
+  "total_pdfs": 115,
+  "pdfs_con_secciones": 12,
+  "total_portadillas": 35,
+  "libros": [
+    {
+      "archivo": "030.-PDF-Politicas-publicas-para-el-desarrollo-sustentable.pdf",
+      "paginas": 123,
+      "portadillas": []
+    },
+    {
+      "archivo": "254.-PDF-INTERACTIVO-Politicas-publicas-para-el-desarrollo.pdf",
+      "paginas": 150,
+      "portadillas": []
+    },
+    {
+      "archivo": "293.-PDF-Educacion-medio-ambiente-cultura-y-agricultura.pdf",
+      "paginas": 386,
+      "portadillas": []
+    },
+    {
+      "archivo": "299-PDF-Topicos-selectos.pdf",
+      "paginas": 360,
+      "portadillas": [
+        {
+          "kind": "seccion",
+          "label": "Sección I",
+          "number": "1",
+          "title": "PRODUCCIÓN Y MANEJO DE CULTIVOS",
+          "page": 16,
+          "page_number": 17,
+          "label_size": 14.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "seccion",
+          "label": "Sección II",
+          "number": "2",
+          "title": "GENÉTICA Y MEJORAMIENTO DE CULTIVOS",
+          "page": 182,
+          "page_number": 183,
+          "label_size": 14.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "seccion",
+          "label": "Sección III",
+          "number": "3",
+          "title": "ESTADÍSTICA APLICADA A LA AGRICULTURA",
+          "page": 296,
+          "page_number": 297,
+          "label_size": 14.0,
+          "title_size": 16.0
+        }
+      ]
+    },
+    {
+      "archivo": "302_PDF_Interactivo.pdf",
+      "paginas": 186,
+      "portadillas": []
+    },
+    {
+      "archivo": "312.-PDF-INTERACTIVO-Evaluacion-de-la-violencia-escolar-en-las-primarias-.pdf",
+      "paginas": 109,
+      "portadillas": []
+    },
+    {
+      "archivo": "328.PDF_Salud-comunitaria.pdf",
+      "paginas": 274,
+      "portadillas": []
+    },
+    {
+      "archivo": "339-PDF-Arquitectura-digital.pdf",
+      "paginas": 505,
+      "portadillas": []
+    },
+    {
+      "archivo": "340-PDF_3_Dialogos-multidisciplinarios.pdf",
+      "paginas": 218,
+      "portadillas": [
+        {
+          "kind": "eje",
+          "label": "EJE 1",
+          "number": "1",
+          "title": "PEDAGOGÍA CRÍTICA Y FORMACIÓN DOCENTE",
+          "page": 20,
+          "page_number": 21,
+          "label_size": 16.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "eje",
+          "label": "EJE 2",
+          "number": "2",
+          "title": "METODOLOGÍAS ACTIVAS Y LA TECNOLOGÍA EDUCATIVA",
+          "page": 78,
+          "page_number": 79,
+          "label_size": 16.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "eje",
+          "label": "EJE 3",
+          "number": "3",
+          "title": "LECTURA, COMUNIDAD Y FORMACIÓN CULTURAL",
+          "page": 106,
+          "page_number": 107,
+          "label_size": 16.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "eje",
+          "label": "EJE 4",
+          "number": "4",
+          "title": "GÉNERO, LITERATURA Y REPRESENTACIONES",
+          "page": 154,
+          "page_number": 155,
+          "label_size": 16.0,
+          "title_size": 16.0
+        }
+      ]
+    },
+    {
+      "archivo": "341.-PDF-Transformar-la-educacion.pdf",
+      "paginas": 272,
+      "portadillas": [
+        {
+          "kind": "eje",
+          "label": "Eje 1",
+          "number": "1",
+          "title": "Políticas, currículo y prácticas docentes en transformación",
+          "page": 22,
+          "page_number": 23,
+          "label_size": 15.0,
+          "title_size": 15.0
+        },
+        {
+          "kind": "eje",
+          "label": "Eje 2",
+          "number": "2",
+          "title": "Educación inclusiva, salud emocional y trayectorias estudiantiles diversas",
+          "page": 90,
+          "page_number": 91,
+          "label_size": 15.0,
+          "title_size": 15.0
+        },
+        {
+          "kind": "eje",
+          "label": "Eje 3",
+          "number": "3",
+          "title": "Juventudes, mundo laboral y desafíos de la formación profesional",
+          "page": 142,
+          "page_number": 143,
+          "label_size": 15.0,
+          "title_size": 15.0
+        },
+        {
+          "kind": "eje",
+          "label": "Eje 4",
+          "number": "4",
+          "title": "Lenguaje, cultura y poder: discursos y narrativas críticas",
+          "page": 182,
+          "page_number": 183,
+          "label_size": 15.0,
+          "title_size": 15.0
+        }
+      ]
+    },
+    {
+      "archivo": "342.-PDF-Conductas-sostenibles.pdf",
+      "paginas": 270,
+      "portadillas": []
+    },
+    {
+      "archivo": "344.-PDF-Ciudades-saludables-en-pandemia.pdf",
+      "paginas": 162,
+      "portadillas": []
+    },
+    {
+      "archivo": "356-PDF-Arte-electronico-y-espectro-autista.pdf",
+      "paginas": 210,
+      "portadillas": []
+    },
+    {
+      "archivo": "359_PDF_ODS_Latam.pdf",
+      "paginas": 376,
+      "portadillas": []
+    },
+    {
+      "archivo": "361Interiores-con-forros.pdf",
+      "paginas": 182,
+      "portadillas": []
+    },
+    {
+      "archivo": "364_PDF_De-la-ciencia-a-la-accion.pdf",
+      "paginas": 224,
+      "portadillas": []
+    },
+    {
+      "archivo": "366.-PDF_Educar-desde-la-diferencia.pdf",
+      "paginas": 194,
+      "portadillas": []
+    },
+    {
+      "archivo": "368_PDF_El-envejecido-en-resistencia.pdf",
+      "paginas": 215,
+      "portadillas": []
+    },
+    {
+      "archivo": "373-PDF-Educacion-para-la-sustentabilidad.pdf",
+      "paginas": 374,
+      "portadillas": []
+    },
+    {
+      "archivo": "376.-PDF-Nuevas-miradas-en-educacion-pedagogias-experiencias-y-estrategias-educativas.pdf",
+      "paginas": 176,
+      "portadillas": []
+    },
+    {
+      "archivo": "377.-PDF-Estrategias-de-investigacion-educativa.pdf",
+      "paginas": 1023,
+      "portadillas": []
+    },
+    {
+      "archivo": "379-PDF-El-uso-de-la-inteligencia-artificial-generativa-IAG-en-los-estudiantes-de-nivel-superior-3.pdf",
+      "paginas": 378,
+      "portadillas": []
+    },
+    {
+      "archivo": "383_PDF_Innovacion-escolar-1.pdf",
+      "paginas": 258,
+      "portadillas": [
+        {
+          "kind": "seccion",
+          "label": "Sección I",
+          "number": "1",
+          "title": "INNOVACIONES DIDÁCTICAS Y TECNOLÓGICAS EMERGENTES",
+          "page": 26,
+          "page_number": 27,
+          "label_size": 14.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "seccion",
+          "label": "Sección II",
+          "number": "2",
+          "title": "HACIA UNA PEDAGOGÍA INNOVADORA DESDE LA EXPERIENCIA DOCENTE",
+          "page": 90,
+          "page_number": 91,
+          "label_size": 14.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "seccion",
+          "label": "Sección III",
+          "number": "3",
+          "title": "PROCESOS DE FORMACIÓN PARA LA INNOVACIÓN EDUCATIVA",
+          "page": 138,
+          "page_number": 139,
+          "label_size": 14.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "seccion",
+          "label": "Sección IV",
+          "number": "4",
+          "title": "FUNDAMENTOS Y REVISIONES SISTEMÁTICAS EN EL MARCO DE LA INNOVACIÓN EDUCATIVA",
+          "page": 202,
+          "page_number": 203,
+          "label_size": 14.0,
+          "title_size": 16.0
+        }
+      ]
+    },
+    {
+      "archivo": "384-PDF-Arquitectonica.-Lineas-de-investigacion-2025.pdf",
+      "paginas": 102,
+      "portadillas": []
+    },
+    {
+      "archivo": "385_PDF_Los-bancos-comerciales-y-las-cooperativas.pdf",
+      "paginas": 152,
+      "portadillas": []
+    },
+    {
+      "archivo": "386_PDF_Psicologia-para-el-bienestar.pdf",
+      "paginas": 266,
+      "portadillas": [
+        {
+          "kind": "seccion",
+          "label": "Sección I",
+          "number": "1",
+          "title": "ESTUDIOS EN EL ÁMBITO EDUCATIVO",
+          "page": 22,
+          "page_number": 23,
+          "label_size": 14.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "seccion",
+          "label": "Sección II",
+          "number": "2",
+          "title": "ESTUDIOS EN EL ÁMBITO DE LA SALUD Y EL BIENESTAR",
+          "page": 100,
+          "page_number": 101,
+          "label_size": 14.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "seccion",
+          "label": "Sección III",
+          "number": "3",
+          "title": "ESTUDIOS EN EL ÁMBITO SOCIAL",
+          "page": 176,
+          "page_number": 177,
+          "label_size": 14.0,
+          "title_size": 16.0
+        }
+      ]
+    },
+    {
+      "archivo": "388-PDF-Un-modelo-de-transformacion-cientifica.pdf",
+      "paginas": 266,
+      "portadillas": []
+    },
+    {
+      "archivo": "389_Construyendo-paz_INTERIORES.pdf",
+      "paginas": 222,
+      "portadillas": [
+        {
+          "kind": "seccion",
+          "label": "Sección I",
+          "number": "1",
+          "title": "ESTUDIOS EN EL NIVEL BÁSICO",
+          "page": 18,
+          "page_number": 19,
+          "label_size": 14.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "seccion",
+          "label": "Sección II",
+          "number": "2",
+          "title": "ESTUDIOS EN EL NIVEL MEDIO SUPERIOR Y SUPERIOR",
+          "page": 112,
+          "page_number": 113,
+          "label_size": 14.0,
+          "title_size": 16.0
+        }
+      ]
+    },
+    {
+      "archivo": "393.-PDF-Los-espectros-diagnosticos-en-salud-mentalF.pdf",
+      "paginas": 192,
+      "portadillas": []
+    },
+    {
+      "archivo": "394-PDF-INTERACTIVO-Bioindicadores-de-los-sistemas-acuaticos-mexiquenses-.pdf",
+      "paginas": 86,
+      "portadillas": []
+    },
+    {
+      "archivo": "395.-PDF-Interactivo.pdf",
+      "paginas": 165,
+      "portadillas": []
+    },
+    {
+      "archivo": "397.-PDF-Interactivo.pdf",
+      "paginas": 273,
+      "portadillas": []
+    },
+    {
+      "archivo": "399_PDF_Innovaciones-y-estrategias-para-el-aprendizaje.pdf",
+      "paginas": 172,
+      "portadillas": []
+    },
+    {
+      "archivo": "402.-PDF-Interactivo.pdf",
+      "paginas": 270,
+      "portadillas": []
+    },
+    {
+      "archivo": "405-Interiores-con-Forros-Interactivo.pdf",
+      "paginas": 188,
+      "portadillas": []
+    },
+    {
+      "archivo": "410-PDF-El-programa-Produccion-para-el-Bienestar-en-el-Estado-de-VeracF.pdf",
+      "paginas": 160,
+      "portadillas": []
+    },
+    {
+      "archivo": "412.-Interiores-con-Forros-PDF.pdf",
+      "paginas": 238,
+      "portadillas": []
+    },
+    {
+      "archivo": "414_PDF_Environmental-Management-1.pdf",
+      "paginas": 214,
+      "portadillas": []
+    },
+    {
+      "archivo": "419.-Interiores-con-Forros.pdf",
+      "paginas": 72,
+      "portadillas": []
+    },
+    {
+      "archivo": "420.-PDF-INTERACTIVO-Gestion-ambiental-y-justicia-climatica.-Desafios-y-oportunidades-para-la-sostenibilidad-desde-un-enfoque-multidisciplinario.pdf",
+      "paginas": 208,
+      "portadillas": []
+    },
+    {
+      "archivo": "427-PDF-Ingenieria-en-Agronomia-.pdf",
+      "paginas": 202,
+      "portadillas": []
+    },
+    {
+      "archivo": "437.-PDF-Interactivo.pdf",
+      "paginas": 147,
+      "portadillas": []
+    },
+    {
+      "archivo": "457.pdf",
+      "paginas": 179,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc251.pdf",
+      "paginas": 207,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc252.pdf",
+      "paginas": 334,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc315.pdf",
+      "paginas": 267,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc324.pdf",
+      "paginas": 360,
+      "portadillas": [
+        {
+          "kind": "parte",
+          "label": "Parte I",
+          "number": "1",
+          "title": "PERSPECTIVA GENERAL",
+          "page": 16,
+          "page_number": 17,
+          "label_size": 14.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "parte",
+          "label": "Parte II",
+          "number": "2",
+          "title": "PERSPECTIVA ECONÓMICA",
+          "page": 104,
+          "page_number": 105,
+          "label_size": 14.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "parte",
+          "label": "Parte III",
+          "number": "3",
+          "title": "PERSPECTIVA SOCIAL",
+          "page": 210,
+          "page_number": 211,
+          "label_size": 14.0,
+          "title_size": 16.0
+        }
+      ]
+    },
+    {
+      "archivo": "cc338.pdf",
+      "paginas": 64,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc355.pdf",
+      "paginas": 405,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc357.pdf",
+      "paginas": 163,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc363.pdf",
+      "paginas": 170,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc365.pdf",
+      "paginas": 505,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc367.pdf",
+      "paginas": 130,
+      "portadillas": []
+    },
+    {
+      "archivo": "CC369.pdf",
+      "paginas": 241,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc370.pdf",
+      "paginas": 278,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc372.pdf",
+      "paginas": 206,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc375.pdf",
+      "paginas": 130,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc380.pdf",
+      "paginas": 325,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc381.pdf",
+      "paginas": 270,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc382.pdf",
+      "paginas": 198,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc387.pdf",
+      "paginas": 299,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc390.pdf",
+      "paginas": 150,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc391.pdf",
+      "paginas": 186,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc392.pdf",
+      "paginas": 213,
+      "portadillas": [
+        {
+          "kind": "seccion",
+          "label": "Sección 1",
+          "number": "1",
+          "title": "INVESTIGACIÓN SOCIAL",
+          "page": 12,
+          "page_number": 13,
+          "label_size": 14.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "seccion",
+          "label": "Sección 2",
+          "number": "2",
+          "title": "INVESTIGACIÓN EXPERIMENTAL",
+          "page": 100,
+          "page_number": 101,
+          "label_size": 14.0,
+          "title_size": 16.0
+        }
+      ]
+    },
+    {
+      "archivo": "cc396.pdf",
+      "paginas": 144,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc398.pdf",
+      "paginas": 124,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc400.pdf",
+      "paginas": 148,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc401.pdf",
+      "paginas": 204,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc408.pdf",
+      "paginas": 133,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc409.pdf",
+      "paginas": 270,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc413.pdf",
+      "paginas": 112,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc415.pdf",
+      "paginas": 177,
+      "portadillas": [
+        {
+          "kind": "parte",
+          "label": "Parte I",
+          "number": "1",
+          "title": "TRIVIUM, LAS VERSIONES PALEOGRÁFICAS",
+          "page": 20,
+          "page_number": 21,
+          "label_size": 14.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "parte",
+          "label": "Parte II",
+          "number": "2",
+          "title": "QUADRIVIUM, DEL DOCUMENTO AL DATO. INGENIERÍA COMPUTACIONAL Y DE SIG PARA EL ANÁLISIS DE TEXTOS HISTÓRICOS",
+          "page": 126,
+          "page_number": 127,
+          "label_size": 14.0,
+          "title_size": 16.0
+        }
+      ]
+    },
+    {
+      "archivo": "cc418.pdf",
+      "paginas": 127,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc421.pdf",
+      "paginas": 379,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc422.pdf",
+      "paginas": 282,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc423.pdf",
+      "paginas": 298,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc424.pdf",
+      "paginas": 11,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc426.pdf",
+      "paginas": 290,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc428.pdf",
+      "paginas": 245,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc429.pdf",
+      "paginas": 170,
+      "portadillas": [
+        {
+          "kind": "seccion",
+          "label": "Sección I",
+          "number": "1",
+          "title": "PENSAMIENTO MARXISTA: TECNOLOGÍA, DOMINACIÓN E IDEOLOGÍA",
+          "page": 14,
+          "page_number": 15,
+          "label_size": 14.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "seccion",
+          "label": "Sección II",
+          "number": "2",
+          "title": "EL PERIODO TRUMP",
+          "page": 104,
+          "page_number": 105,
+          "label_size": 14.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "seccion",
+          "label": "Sección III",
+          "number": "3",
+          "title": "NOTAS TEÓRICO-METODOLÓGICAS SOBRE EL POPULISMO",
+          "page": 144,
+          "page_number": 145,
+          "label_size": 14.0,
+          "title_size": 16.0
+        }
+      ]
+    },
+    {
+      "archivo": "cc430.pdf",
+      "paginas": 164,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc431.pdf",
+      "paginas": 190,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc432.pdf",
+      "paginas": 312,
+      "portadillas": [
+        {
+          "kind": "seccion",
+          "label": "Primera Sección",
+          "number": "1",
+          "title": "HUERTOS TERAPÉUTICOS",
+          "page": 20,
+          "page_number": 21,
+          "label_size": 14.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "seccion",
+          "label": "Segunda Sección",
+          "number": "2",
+          "title": "HUERTOS EDUCATIVOS",
+          "page": 168,
+          "page_number": 169,
+          "label_size": 14.0,
+          "title_size": 16.0
+        }
+      ]
+    },
+    {
+      "archivo": "cc433.pdf",
+      "paginas": 159,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc434.pdf",
+      "paginas": 203,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc439.pdf",
+      "paginas": 106,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc440.pdf",
+      "paginas": 202,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc441.pdf",
+      "paginas": 213,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc442.pdf",
+      "paginas": 158,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc443.pdf",
+      "paginas": 294,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc444.pdf",
+      "paginas": 267,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc445.pdf",
+      "paginas": 308,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc446.pdf",
+      "paginas": 132,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc448.pdf",
+      "paginas": 128,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc450.pdf",
+      "paginas": 211,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc452.pdf",
+      "paginas": 214,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc453.pdf",
+      "paginas": 389,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc454.pdf",
+      "paginas": 120,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc455.pdf",
+      "paginas": 273,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc456.pdf",
+      "paginas": 461,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc458.pdf",
+      "paginas": 128,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc459.pdf",
+      "paginas": 226,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc464.pdf",
+      "paginas": 154,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc470.pdf",
+      "paginas": 126,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc472.pdf",
+      "paginas": 246,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc473.pdf",
+      "paginas": 330,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc475.pdf",
+      "paginas": 181,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc476-1.pdf",
+      "paginas": 268,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc477.pdf",
+      "paginas": 201,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc481.pdf",
+      "paginas": 805,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc493.pdf",
+      "paginas": 264,
+      "portadillas": []
+    },
+    {
+      "archivo": "cc495.pdf",
+      "paginas": 287,
+      "portadillas": []
+    },
+    {
+      "archivo": "ccSN8.pdf",
+      "paginas": 134,
+      "portadillas": []
+    },
+    {
+      "archivo": "Interiores-con-Forros-425-PDF-InteractivoF.pdf",
+      "paginas": 366,
+      "portadillas": []
+    },
+    {
+      "archivo": "PDF-Diversidad-Productiva-de-Traspatio-y-Bienestar-Social-en-Comunidades-Rurales-Fundamentos-Evidencia-y-Capacitacion-para-el-Desarrollo-Sostenible.pdf",
+      "paginas": 124,
+      "portadillas": [
+        {
+          "kind": "parte",
+          "label": "PARTE I",
+          "number": "1",
+          "title": "FUNDAMENTOS TEÓRICOS Y CONTEXTUALES",
+          "page": 14,
+          "page_number": 15,
+          "label_size": 16.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "parte",
+          "label": "PARTE II",
+          "number": "2",
+          "title": "EVIDENCIA EMPÍRICA Y ANÁLISIS",
+          "page": 30,
+          "page_number": 31,
+          "label_size": 16.0,
+          "title_size": 16.0
+        },
+        {
+          "kind": "parte",
+          "label": "PARTE III",
+          "number": "3",
+          "title": "MANUAL PRÁCTICO DE CAPACITACIÓN A SUJETOS AGRARIOS (PROGRAMA DE FORTALECIMIENTO DE SEGURIDAD ALIMENTARIA MEDIANTE ACTIVIDADES DE TRASPATIO [FSAAT])",
+          "page": 62,
+          "page_number": 63,
+          "label_size": 16.0,
+          "title_size": 16.0
+        }
+      ]
+    }
+  ],
+  "errores": []
+}

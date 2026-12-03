@@ -1,0 +1,8 @@
+streamlit>=1.64
+pymupdf>=1.28
+pymupdf-layout>=1.28
+pillow>=10
+lxml>=5
+lingua-language-detector>=2.0
+spylls>=0.1.7
+wordfreq>=3.1

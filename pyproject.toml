@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "makerhtmlcaps"
+version = "0.5.0"
+description = "Conversión de PDF a HTML accesible y de HTML a EPUB 3."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "streamlit>=1.64,<2",
+  "pymupdf>=1.28,<2",
+  "pymupdf-layout>=1.28,<2",
+  "pillow>=10,<13",
+  "lxml>=5,<7",
+  "lingua-language-detector>=2,<3",
+]
+
+[project.optional-dependencies]
+lexical = [
+  "spylls>=0.1.7",
+  "wordfreq>=3.1",
+]
+dev = [
+  "pytest>=8",
+  "pytest-cov>=5",
+  "ruff>=0.6",
+  "mypy>=1.10",
+]
+
+[tool.setuptools]
+py-modules = [
+  "a11y_validate",
+  "anchor_roles",
+  "aria_validate",
+  "dictionary_manager",
+  "epub_builder",
+  "epub_service",
+  "epub_semantics",
+  "epub_spec_validate",
+  "epub_validate",
+  "extractor",
+  "html_contract",
+  "html_notes",
+  "language_tagger",
+  "language_ui",
+  "mathml_builder",
+  "normalizer",
+  "pdf_math_extract",
+  "pdf_page_utils",
+  "pdf_service",
+  "rules",
+  "safe_zip",
+  "word_language",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+# Empezamos por errores de sintaxis/nombres indefinidos. El resto se puede
+# activar de forma incremental sin bloquear el desarrollo actual.
+select = ["E9", "F63", "F7", "F82"]
+
+[tool.mypy]
+python_version = "3.11"
+check_untyped_defs = false
+warn_unused_ignores = true
+warn_redundant_casts = true

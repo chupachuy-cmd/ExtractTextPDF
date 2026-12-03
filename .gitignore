@@ -14,6 +14,9 @@ htmlcov/
 *_epub/
 *.epub
 *.zip
+301_html/
+cc390/
+cc448/
 
 # Documentos fuente y reportes (no versionar)
 *.pdf

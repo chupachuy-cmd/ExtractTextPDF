@@ -28,6 +28,8 @@ class SemanticTerm:
     role_elements: frozenset[str] = frozenset()
     requires_name: bool = False
     note: str = ""
+    deprecated: bool = False
+    replacement: str = ""
 
 
 def _s(*elements: str) -> frozenset[str]:
@@ -213,8 +215,14 @@ SEMANTICS: dict[str, SemanticTerm] = {
     "endnote": SemanticTerm(
         "endnote", _s("li", "div", "p"), _s("li", "div"),
         note="No aplicar doc-endnote dentro de doc-endnotes.",
+        deprecated=True,
+        replacement="endnotes",
     ),
-    "rearnotes": SemanticTerm("rearnotes", _s("section", "div"), _s("section", "div")),
+    "rearnotes": SemanticTerm(
+        "rearnotes", _s("section", "div"), _s("section", "div"),
+        deprecated=True,
+        replacement="endnotes",
+    ),
     "footnote": SemanticTerm(
         "footnote", _s("aside", "div", "p", "li"), _s("aside", "div", "li"),
         role="doc-footnote", role_elements=_s("aside", "div", "li"),
@@ -268,6 +276,20 @@ def requires_name(term: str) -> bool:
     return bool(semantic and semantic.requires_name)
 
 
+def is_deprecated(term: str) -> bool:
+    semantic = get_semantic(term)
+    return bool(semantic and semantic.deprecated)
+
+
+def replacement_for(term: str) -> str:
+    semantic = get_semantic(term)
+    return semantic.replacement if semantic and semantic.deprecated else ""
+
+
+def deprecated_terms() -> frozenset[str]:
+    return frozenset(term for term, semantic in SEMANTICS.items() if semantic.deprecated)
+
+
 def validate_semantic(term: str, element: str, mode: str = "html") -> list[str]:
     """Devuelve los problemas de aplicar `term` a `element` en `mode`."""
     semantic = get_semantic(term)
@@ -275,13 +297,20 @@ def validate_semantic(term: str, element: str, mode: str = "html") -> list[str]:
         return ["Término EPUB desconocido: %s" % term]
     if mode not in ("html", "xhtml"):
         raise ValueError("modo inválido: %s" % mode)
+    problems: list[str] = []
+    if semantic.deprecated:
+        replacement = semantic.replacement or "el término vigente"
+        problems.append(
+            "El término %s está deprecado en EPUB SSV 1.1; usar %s."
+            % (term, replacement)
+        )
     allowed = semantic.html_elements if mode == "html" else semantic.xhtml_elements
     if element not in allowed:
-        return [
+        problems.append(
             "El término %s no está previsto para <%s> en %s"
             % (term, element, mode)
-        ]
-    return []
+        )
+    return problems
 
 
 def semantic_attrs(term: str, element: str, mode: str = "html") -> dict[str, str]:

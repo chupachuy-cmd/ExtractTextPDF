@@ -20,6 +20,7 @@ from epub_builder import (
     build_epub_folder,
     build_folder_zip_bytes,
 )
+from aria_validate import validate_aria_folder
 from epub_validate import (
     EpubCheckResult,
     run_epubcheck,
@@ -129,6 +130,7 @@ def build_epub(book: BookInfo, options: EpubBuildOptions) -> EpubBuildResult:
 
         validation = list(validate_folder(folder))
         validation.extend(validate_epub_file(tmp_epub))
+        validation.extend(validate_aria_folder(folder))
 
         epubcheck_result = None
         if options.epubcheck:

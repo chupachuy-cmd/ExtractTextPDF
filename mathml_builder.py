@@ -122,6 +122,8 @@ def math_block_html(
     *,
     number: str = "",
     eq_id: str = "",
+    scrollable: bool = False,
+    label: str = "",
 ) -> str:
     """Envuelve un MathML de bloque con su número de ecuación."""
     attrs = ' class="math-block"'
@@ -130,6 +132,10 @@ def math_block_html(
     attrs += ' role="group"'
     if number:
         attrs += ' aria-label="Ecuación (%s)"' % number
+    elif scrollable:
+        attrs += ' aria-label="%s"' % (label or "Fórmula desplegada")
+    if scrollable:
+        attrs += ' tabindex="0"'
     if eq_id:
         attrs += ' id="%s"' % eq_id
     number_html = ""
@@ -179,5 +185,6 @@ def strip_equation_number(mathml: str, number: str) -> str:
     return etree.tostring(root, encoding="unicode", method="xml")
 
 
-def math_inline_html(mathml: str) -> str:
-    return '<span class="math-inline">%s</span>' % mathml
+def math_inline_html(mathml: str, formula_id: str = "") -> str:
+    attr = ' data-formula-id="%s"' % formula_id if formula_id else ""
+    return '<span class="math-inline"%s>%s</span>' % (attr, mathml)

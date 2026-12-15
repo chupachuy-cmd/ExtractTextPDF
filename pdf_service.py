@@ -15,6 +15,7 @@ def process_files(
     alt_policy="always",
     tag_words=False,
     word_options=None,
+    tag_acronyms=True,
 ):
     """Procesa ``[(nombre, bytes), ...]`` y devuelve resultados por archivo.
 
@@ -40,6 +41,7 @@ def process_files(
                 alt_policy=alt_policy,
                 tag_words=tag_words,
                 word_options=word_options,
+                tag_acronyms=tag_acronyms,
             )
         except Exception as exc:  # noqa: BLE001
             out.append((name, None, None, exc))

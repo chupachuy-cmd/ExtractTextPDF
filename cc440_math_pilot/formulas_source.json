@@ -1,0 +1,222 @@
+{
+  "book": "cc440",
+  "title": "Matemáticas discretas: comprensión fácil y paso a paso",
+  "formulas": [
+    {
+      "id": "cc440-p040-f01",
+      "page": 40,
+      "topic": "Conjuntos",
+      "kind": "display",
+      "bbox": [120.5, 314.5, 257.9, 381.5],
+      "latex": "A \\cup B = \\{x \\mid x \\in A \\text{ o } x \\in B\\}",
+      "alt": "A unión B es el conjunto de los x tales que x pertenece a A o x pertenece a B"
+    },
+    {
+      "id": "cc440-p046-f01",
+      "page": 46,
+      "topic": "Conjuntos",
+      "kind": "display",
+      "bbox": [120.5, 98.2, 234.3, 165.2],
+      "latex": "A \\cup B = \\{1,2,3\\} = B \\cup A",
+      "alt": "A unión B es igual al conjunto 1, 2, 3, que es igual a B unión A"
+    },
+    {
+      "id": "cc440-p046-f02",
+      "page": 46,
+      "topic": "Conjuntos",
+      "kind": "display",
+      "bbox": [120.5, 144.0, 217.2, 160.2],
+      "latex": "A \\cap B = \\{2\\} = B \\cap A",
+      "alt": "A intersección B es igual al conjunto 2, que es igual a B intersección A"
+    },
+    {
+      "id": "cc440-p046-f03",
+      "page": 46,
+      "topic": "Conjuntos",
+      "kind": "display",
+      "bbox": [120.5, 216.0, 270.0, 282.9],
+      "latex": "(A \\cup B) \\cup C = A \\cup (B \\cup C)",
+      "alt": "La unión es asociativa: A unión B, unido con C, es igual a A unión B unión C"
+    },
+    {
+      "id": "cc440-p046-f04",
+      "page": 46,
+      "topic": "Conjuntos",
+      "kind": "display",
+      "bbox": [120.5, 480.3, 337.5, 547.2],
+      "latex": "A \\cup (B \\cap C) = (A \\cup B) \\cap (A \\cup C)",
+      "alt": "La unión se distribuye sobre la intersección: A unión, B intersección C, es igual a A unión B, intersección A unión C"
+    },
+    {
+      "id": "cc440-p047-f01",
+      "page": 47,
+      "topic": "Conjuntos",
+      "kind": "display",
+      "bbox": [120.5, 119.3, 172.3, 186.3],
+      "latex": "A \\cap A^{c} = \\varnothing",
+      "alt": "La intersección de A con su complemento es el conjunto vacío"
+    },
+    {
+      "id": "cc440-p047-f02",
+      "page": 47,
+      "topic": "Conjuntos",
+      "kind": "display",
+      "bbox": [120.5, 535.5, 266.5, 602.4],
+      "latex": "(A \\cup B)^{c} = A^{c} \\cap B^{c}",
+      "alt": "Primera ley de De Morgan: el complemento de A unión B es igual a A complemento intersección B complemento"
+    },
+    {
+      "id": "cc440-p068-f01",
+      "page": 68,
+      "topic": "Relaciones",
+      "kind": "display",
+      "bbox": [120.5, 285.5, 259.5, 352.0],
+      "latex": "\\forall a \\in A,\\ (a,a) \\in R",
+      "alt": "Una relación es reflexiva si para todo a en A, el par a, a pertenece a R"
+    },
+    {
+      "id": "cc440-p068-f02",
+      "page": 68,
+      "topic": "Relaciones",
+      "kind": "display",
+      "bbox": [120.5, 514.4, 368.2, 614.8],
+      "latex": "\\forall a,b \\in A,\\ (a,b) \\in R \\Rightarrow (b,a) \\in R",
+      "alt": "Una relación es simétrica si para todo a y b en A, cuando el par a, b pertenece a R, entonces el par b, a también pertenece a R"
+    },
+    {
+      "id": "cc440-p099-f01",
+      "page": 99,
+      "topic": "Lógica",
+      "kind": "display",
+      "bbox": [85.1, 181.9, 234.5, 248.8],
+      "latex": "\\neg(\\forall x \\in \\mathbb{R},\\ x^{2} \\ge 0) \\equiv \\exists x \\in \\mathbb{R},\\ x^{2} < 0",
+      "alt": "La negación de que para todo x real se cumple x al cuadrado mayor o igual que cero equivale a que existe un x real con x al cuadrado menor que cero"
+    },
+    {
+      "id": "cc440-p105-f01",
+      "page": 105,
+      "topic": "Álgebra booleana",
+      "kind": "display",
+      "bbox": [291.5, 104.3, 323.7, 173.2],
+      "latex": "\\overline{\\overline{x}} = x",
+      "alt": "Ley de involución: el complemento del complemento de x es igual a x"
+    },
+    {
+      "id": "cc440-p106-f01",
+      "page": 106,
+      "topic": "Álgebra booleana",
+      "kind": "display",
+      "bbox": [90.5, 196.9, 204.5, 258.5],
+      "latex": "\\overline{x \\cdot y \\cdot z} = \\overline{x} + \\overline{y} + \\cdots + \\overline{z}",
+      "alt": "Ley de De Morgan: el complemento de x por y por z es igual a x complemento más y complemento, hasta z complemento"
+    },
+    {
+      "id": "cc440-p108-f01",
+      "page": 108,
+      "topic": "Álgebra booleana",
+      "kind": "display",
+      "bbox": [120.5, 403.5, 315.8, 470.5],
+      "latex": "A\\overline{B}C = A\\overline{B}C(D + \\overline{C}) = A\\overline{B}CD + A\\overline{B}C\\overline{C}",
+      "alt": "Expansión booleana: A por B complemento por C es igual a A por B complemento por C, por D más C complemento, y también a A B complemento C D más A B complemento C C complemento"
+    },
+    {
+      "id": "cc440-p111-f01",
+      "page": 111,
+      "topic": "Álgebra booleana",
+      "kind": "display",
+      "bbox": [120.5, 628.0, 458.7, 695.0],
+      "latex": "F = A\\overline{B}\\overline{C} + A\\overline{B}C + AB\\overline{C} + ABC + \\overline{A}\\overline{B}C",
+      "alt": "Forma canónica de F como suma de minitérminos: A B complemento C complemento, más A B complemento C, más A B C complemento, más A B C, más A complemento B complemento C"
+    },
+    {
+      "id": "cc440-p153-f01",
+      "page": 153,
+      "topic": "Conteo",
+      "kind": "display",
+      "bbox": [120.5, 333.6, 442.3, 400.6],
+      "latex": "\\left|A \\cup B\\right| = \\left|A\\right| + \\left|B\\right| - \\left|A \\cap B\\right|",
+      "alt": "Principio de inclusión-exclusión para dos conjuntos: el cardinal de A unión B es igual al cardinal de A más el cardinal de B menos el cardinal de A intersección B"
+    },
+    {
+      "id": "cc440-p153-f02",
+      "page": 153,
+      "topic": "Conteo",
+      "kind": "display",
+      "bbox": [120.5, 396.1, 413.2, 463.1],
+      "latex": "\\left|A \\cup B \\cup C\\right| = \\left|A\\right| + \\left|B\\right| + \\left|C\\right| - \\left|A \\cap B\\right| - \\left|A \\cap C\\right| - \\left|B \\cap C\\right| + \\left|A \\cap B \\cap C\\right|",
+      "alt": "Principio de inclusión-exclusión para tres conjuntos: se suman los cardinales individuales, se restan las intersecciones dobles y se suma la intersección triple"
+    },
+    {
+      "id": "cc440-p152-f01",
+      "page": 152,
+      "topic": "Conteo",
+      "kind": "display",
+      "bbox": [227.9, 69.5, 387.2, 153.7],
+      "latex": "P(5,3) = \\frac{5!}{(5-3)!} = \\frac{120}{2} = 60",
+      "alt": "Permutaciones de 5 tomando 3 es igual a 5 factorial entre 5 menos 3 factorial, igual a 120 entre 2, igual a 60"
+    },
+    {
+      "id": "cc440-p152-f02",
+      "page": 152,
+      "topic": "Conteo",
+      "kind": "display",
+      "bbox": [220.0, 490.0, 360.0, 545.0],
+      "latex": "C(n,r) = \\frac{n!}{r!(n-r)!}",
+      "alt": "Combinaciones de n tomando r es igual a n factorial entre r factorial por n menos r factorial"
+    },
+    {
+      "id": "cc440-p159-f01",
+      "page": 159,
+      "topic": "Inducción",
+      "kind": "display",
+      "bbox": [140.0, 160.0, 400.0, 230.0],
+      "latex": "S_n = \\sum_{i=1}^{n} i = \\frac{n(n+1)}{2}",
+      "alt": "La suma de los enteros desde 1 hasta n es igual a n por n más 1, entre 2"
+    },
+    {
+      "id": "cc440-p160-f01",
+      "page": 160,
+      "topic": "Inducción",
+      "kind": "display",
+      "bbox": [225.0, 130.0, 400.0, 215.0],
+      "latex": "S_k = \\sum_{i=1}^{k} i^{2} = \\frac{k(k+1)(2k+1)}{6}",
+      "alt": "La suma de los cuadrados desde 1 hasta k es igual a k por k más 1 por 2k más 1, entre 6"
+    },
+    {
+      "id": "cc440-p046-i01",
+      "page": 46,
+      "topic": "Conjuntos",
+      "kind": "inline",
+      "bbox": [120.5, 98.2, 234.3, 165.2],
+      "latex": "A \\cup B",
+      "alt": "A unión B"
+    },
+    {
+      "id": "cc440-p047-i01",
+      "page": 47,
+      "topic": "Conjuntos",
+      "kind": "inline",
+      "bbox": [120.5, 119.3, 172.3, 186.3],
+      "latex": "A^{c}",
+      "alt": "A complemento"
+    },
+    {
+      "id": "cc440-p068-i01",
+      "page": 68,
+      "topic": "Relaciones",
+      "kind": "inline",
+      "bbox": [120.5, 514.4, 368.2, 614.8],
+      "latex": "(a,b) \\in R",
+      "alt": "el par a, b pertenece a R"
+    },
+    {
+      "id": "cc440-p099-i01",
+      "page": 99,
+      "topic": "Lógica",
+      "kind": "inline",
+      "bbox": [85.1, 181.9, 234.5, 248.8],
+      "latex": "x^{2} \\ge 0",
+      "alt": "x al cuadrado mayor o igual que cero"
+    }
+  ]
+}

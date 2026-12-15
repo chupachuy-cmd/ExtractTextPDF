@@ -7,8 +7,11 @@ import unittest
 from epub_semantics import (
     SEMANTICS,
     allowed_terms,
+    deprecated_terms,
     elements_for,
     get_semantic,
+    is_deprecated,
+    replacement_for,
     requires_name,
     role_for,
     semantic_attrs,
@@ -74,6 +77,20 @@ class TestEpubSemantics(unittest.TestCase):
     def test_semantic_attrs_rejects_wrong_element(self):
         with self.assertRaises(ValueError):
             semantic_attrs("pagebreak", "p", "html")
+
+    def test_deprecated_notes_terms(self):
+        self.assertTrue(is_deprecated("rearnotes"))
+        self.assertTrue(is_deprecated("endnote"))
+        self.assertEqual(replacement_for("rearnotes"), "endnotes")
+        self.assertEqual(replacement_for("endnote"), "endnotes")
+        self.assertIn("rearnotes", deprecated_terms())
+        self.assertIn("endnote", deprecated_terms())
+        self.assertTrue(any("deprecado" in p for p in validate_semantic("rearnotes", "section", "html")))
+        self.assertFalse(validate_semantic("endnotes", "section", "html"))
+
+    def test_semantic_attrs_rejects_deprecated_term(self):
+        with self.assertRaises(ValueError):
+            semantic_attrs("rearnotes", "section", "html")
 
 
 if __name__ == "__main__":

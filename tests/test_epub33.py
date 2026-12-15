@@ -115,6 +115,7 @@ class TestEpub33(unittest.TestCase):
             self.assertTrue(opf.xpath("//dc:identifier[@id='isbn-id']", namespaces=NS))
             self.assertTrue(opf.xpath("//opf:meta[@property='identifier-type']", namespaces=NS))
 
+    @unittest.skipUnless(SOURCE.is_dir(), "Se necesita la muestra cc448")
     def test_accessibility_discovery_metadata(self):
         with tempfile.TemporaryDirectory() as tmp:
             book = analyze_folder(SOURCE)
@@ -129,6 +130,52 @@ class TestEpub33(unittest.TestCase):
             self.assertTrue(opf.xpath("//opf:meta[@property='schema:accessibilityFeature']", namespaces=NS))
             self.assertTrue(opf.xpath("//opf:meta[@property='schema:accessibilityHazard']", namespaces=NS))
             self.assertTrue(opf.xpath("//opf:meta[@property='schema:accessibilitySummary']", namespaces=NS))
+
+    def test_accessibility_reading_modes_and_display_transformability(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            source = _write_source(
+                Path(tmp),
+                '<p>Texto de prueba <img src="image/foo bar.png" alt="Imagen de prueba"></p>',
+            )
+            book = analyze_folder(source)
+            folder, _epub, _issues = build_book(
+                book,
+                Path(tmp) / "out_epub",
+                Path(tmp) / "out.epub",
+                overwrite=True,
+            )
+            opf = etree.parse(str(folder / "OEBPS" / "content.opf")).getroot()
+            sufficient = opf.xpath(
+                "//opf:meta[@property='schema:accessModeSufficient']/text()",
+                namespaces=NS,
+            )
+            self.assertEqual(sufficient, ["textual"])
+            features = opf.xpath(
+                "//opf:meta[@property='schema:accessibilityFeature']/text()",
+                namespaces=NS,
+            )
+            self.assertIn("displayTransformability", features)
+            self.assertIn("alternativeText", features)
+            summary = opf.xpath(
+                "//opf:meta[@property='schema:accessibilitySummary']/text()",
+                namespaces=NS,
+            )[0]
+            self.assertIn("reflowable", summary)
+            self.assertIn("síntesis de voz", summary)
+
+            book.visual_essential = True
+            folder, _epub, _issues = build_book(
+                book,
+                Path(tmp) / "out_epub2",
+                Path(tmp) / "out2.epub",
+                overwrite=True,
+            )
+            opf = etree.parse(str(folder / "OEBPS" / "content.opf")).getroot()
+            sufficient = opf.xpath(
+                "//opf:meta[@property='schema:accessModeSufficient']/text()",
+                namespaces=NS,
+            )
+            self.assertEqual(sufficient, ["textual,visual"])
 
     def test_inline_svg_sets_manifest_property(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -174,6 +221,11 @@ class TestEpub33(unittest.TestCase):
             ]
             self.assertTrue(items)
             self.assertIn("mathml", (items[0].get("properties") or "").split())
+            features = opf.xpath(
+                "//opf:meta[@property='schema:accessibilityFeature']/text()",
+                namespaces=NS,
+            )
+            self.assertIn("MathML", features)
             self.assertEqual(
                 [i for i in validate_epub_spec(folder) if i.level == "error"], []
             )

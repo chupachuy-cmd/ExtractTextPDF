@@ -1,0 +1,22 @@
+{
+  "profiles": {
+    "comunicacion_cientifica": {
+      "label": "Ediciones Comunicación Científica",
+      "default_legal_page": 6,
+      "match": [
+        "ediciones comunicacion cientifica",
+        "comunicacion cientifica"
+      ]
+    },
+    "auto": {
+      "label": "Otra editorial · detectar automáticamente",
+      "default_legal_page": null,
+      "match": []
+    },
+    "custom": {
+      "label": "Personalizada · usar página indicada",
+      "default_legal_page": null,
+      "match": []
+    }
+  }
+}

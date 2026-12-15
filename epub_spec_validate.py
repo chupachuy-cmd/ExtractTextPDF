@@ -13,6 +13,7 @@ from pathlib import Path
 
 from lxml import etree
 
+from acronyms import abbr_validation_issues
 from epub_builder import (
     CONTAINER_NS,
     DC_NS,
@@ -359,6 +360,8 @@ def validate_epub_spec(folder: Path | str) -> list[Issue]:
                 )
             if value and not xml_value:
                 add("warning", "Elemento con lang sin xml:lang: %s (%s)" % (value, href), href)
+        for level, message in abbr_validation_issues(root):
+            add(level, "%s (%s)" % (message, href), href)
         if not root.xpath("//x:title", namespaces=NS):
             add("error", "XHTML sin title: %s" % href, href)
         if root.xpath("//x:head//*[@epub:type]", namespaces=NS):

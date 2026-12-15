@@ -31,6 +31,7 @@ from lxml import etree, html as lxml_html
 from language_tagger import TagOptions, mirror_xml_lang, tag_tree
 from epub_semantics import role_for, validate_semantic
 from rules import ORDER_FILENAME, external_links_new_tab, merge_adjacent_em
+from ui_labels import ui_label
 
 XHTML_NS = "http://www.w3.org/1999/xhtml"
 EPUB_NS = "http://www.idpf.org/2007/ops"
@@ -119,6 +120,9 @@ class BookInfo:
     source_order: Path | None = None
     include_toc_in_spine: bool = True
     accessibility_conforms: bool = False
+    # Si es True, las imágenes son imprescindibles y se declara
+    # accessModeSufficient="textual,visual"; por defecto el texto + alt basta.
+    visual_essential: bool = False
     detect_languages: bool = True
     language_candidates: tuple[str, ...] = ("en", "fr", "it")
     tag_words: bool = False
@@ -319,44 +323,24 @@ def _detect_metadata(source: Path, html_files: dict[str, Path], language: str) -
 
     legales = html_files.get("legales.html")
     legales_text = _text_of(legales)
-    ficha = ""
-    if legales is not None and legales.is_file():
-        try:
-            doc = lxml_html.fromstring(_read_text(legales))
-            for p in doc.xpath("//p"):
-                text = re.sub(r"\s+", " ", p.text_content()).strip()
-                if " / " in text and re.search(r"\.\s*[—–-]\s*", text):
-                    ficha = text
-                    break
-        except Exception:
-            pass
+    if legales_text:
+        from metadata_extract import parse_legales_metadata
 
-    if ficha:
-        m = re.match(
-            r"^(.*?)\s*/\s*(coordinadores?|editores?|autores?|compiladores?)\s+"
-            r"(.+?)\.\s*[—–-]\s*(.*)$",
-            ficha,
-            re.IGNORECASE,
-        )
-        if m:
-            title_part = m.group(1).strip()
-            meta["role"] = m.group(2).strip()
-            meta["creators"] = _split_authors(m.group(3))
-            rest = m.group(4).strip()
-            if " : " in title_part:
-                meta["title"], meta["subtitle"] = title_part.split(" : ", 1)
-            else:
-                meta["title"] = title_part
-            # Editorial: el dato explícito suele estar en la propia ficha.
-            if re.search(r"Ediciones\s+Comunicaci[oó]n\s+Cient[ií]fica", legales_text, re.I):
-                meta["publisher"] = "Ediciones Comunicación Científica"
-            elif rest:
-                meta["publisher"] = rest.split(",", 1)[0].strip()
-
-    # Colección: "(Colección Ciencia e Investigación)".
-    mcol = re.search(r"\(Colecci[oó]n\s+([^)]+)\)", legales_text, re.I)
-    if mcol:
-        meta["collection"] = mcol.group(1).strip().rstrip(".")
+        extracted = parse_legales_metadata(legales_text)
+        for key in (
+            "title",
+            "subtitle",
+            "creators",
+            "role",
+            "publisher",
+            "date",
+            "doi",
+            "isbn",
+            "rights",
+            "collection",
+        ):
+            if extracted.get(key):
+                meta[key] = extracted[key]
 
     # Título/subtítulo/autores de las páginas de título, si existen.
     title_doc = html_files.get("title.html")
@@ -408,24 +392,6 @@ def _detect_metadata(source: Path, html_files: dict[str, Path], language: str) -
             (_html_title(p) for p in html_files.values() if _html_title(p)),
             source.name,
         )
-
-    # DOI, ISBN, fecha y derechos.
-    md = re.search(r"DOI\s*:?\s*(10\.\d{4,9}/[^\s<]+)", legales_text, re.I)
-    if md:
-        meta["doi"] = md.group(1).rstrip(".")
-    mi = re.search(r"ISBN\s*:?\s*([0-9][0-9\-\s]{8,}[0-9Xx])", legales_text, re.I)
-    if mi:
-        meta["isbn"] = re.sub(r"\s+", "", mi.group(1).split()[0])
-    my = re.search(r"(?:©|Primera edici[oó]n|Ediciones\s+Comunicaci[oó]n\s+Cient[ií]fica,)[^0-9]{0,60}((?:19|20)\d{2})", legales_text, re.I)
-    if not my:
-        my = re.search(r"\b((?:19|20)\d{2})\b", legales_text)
-    if my:
-        meta["date"] = my.group(1)
-    mr = re.search(r"Creative\s+Commons\s+([A-Z0-9.\- ]+?)\s+Internacional", legales_text, re.I)
-    if not mr:
-        mr = re.search(r"Creative\s+Commons\s+([A-Z0-9.\- ]+)", legales_text, re.I)
-    if mr:
-        meta["rights"] = "CC " + mr.group(1).strip(" .")
 
     return meta
 
@@ -589,7 +555,7 @@ def analyze_folder(source: Path | str) -> BookInfo:
     used: set[str] = set()
 
     if cover is not None:
-        documents.append(DocInfo(href="cover.xhtml", kind="cover", title="Portada", order=FRONT_MATTER_ORDER["cover"]))
+        documents.append(DocInfo(href="cover.xhtml", kind="cover", title=ui_label(language, "cover"), order=FRONT_MATTER_ORDER["cover"]))
         used.add("cover")
 
     # Portadilla: se usa title.html si existe; si no, se genera al construir.
@@ -1066,9 +1032,16 @@ def convert_html_to_xhtml(
         parent = table.getparent()
         if parent is None:
             continue
+        caption = table.find("caption")
+        # Tablas heredadas o partidas entre páginas sin caption: se añade un
+        # caption genérico localizado para que la tabla tenga nombre accesible.
+        if caption is None:
+            caption = etree.Element("caption")
+            caption.text = ui_label(lang or "es", "table")
+            table.insert(0, caption)
+            issues.append(Issue("info", "Tabla sin caption: añadido caption genérico"))
         if parent.get("class") and "table-scroll" in parent.get("class").split():
             continue
-        caption = table.find("caption")
         label = "Tabla"
         if caption is not None:
             label = re.sub(r"\s+", " ", caption.text_content()).strip() or label
@@ -1280,10 +1253,10 @@ def build_cover_xhtml(book: BookInfo) -> str:
     figure.set(EPUB + "type", "cover")
     img = etree.SubElement(figure, XHTML + "img")
     img.set("src", _image_href(book, book.cover))
-    img.set("alt", "Portada de %s" % (book.title or book.source_dir.name))
+    img.set("alt", ui_label(book.language, "cover_alt", book.title or book.source_dir.name))
     img.set("role", "doc-cover")
     return _xhtml_document(
-        "Portada", [figure], css_href="css/styles.css", lang=book.language,
+        ui_label(book.language, "cover"), [figure], css_href="css/styles.css", lang=book.language,
         detect_languages=book.detect_languages,
         language_candidates=book.language_candidates,
         tag_words=book.tag_words,
@@ -1431,7 +1404,7 @@ def build_toc_xhtml(book: BookInfo) -> str:
     )
     nav.set(EPUB + "type", "toc")
     h1 = etree.SubElement(nav, XHTML + "h1", {"id": "toc-title"})
-    h1.text = "Índice"
+    h1.text = ui_label(book.language, "toc")
     nav.append(_render_toc_items(items))
 
     page_items = _page_list_items(book)
@@ -1446,7 +1419,7 @@ def build_toc_xhtml(book: BookInfo) -> str:
         for item in page_items:
             li = etree.SubElement(pol, XHTML + "li")
             a = etree.SubElement(li, XHTML + "a", href=_rewrite_href(item.href or ""))
-            a.set("aria-label", "Página %s" % item.text)
+            a.set("aria-label", ui_label(book.language, "page", item.text))
             a.text = item.text
 
     landmarks = etree.Element(XHTML + "nav", {"hidden": "hidden"})
@@ -1456,24 +1429,24 @@ def build_toc_xhtml(book: BookInfo) -> str:
         li = etree.SubElement(lol, XHTML + "li")
         a = etree.SubElement(li, XHTML + "a", href="cover.xhtml")
         a.set(EPUB + "type", "cover")
-        a.text = "Portada"
+        a.text = ui_label(book.language, "cover")
     li = etree.SubElement(lol, XHTML + "li")
     a = etree.SubElement(li, XHTML + "a", href="toc.xhtml")
     a.set(EPUB + "type", "toc")
-    a.text = "Índice"
+    a.text = ui_label(book.language, "toc")
     first_body = next((d for d in book.documents if d.kind == "body"), None)
     if first_body is not None:
         li = etree.SubElement(lol, XHTML + "li")
         a = etree.SubElement(li, XHTML + "a", href=first_body.href)
         a.set(EPUB + "type", "bodymatter")
-        a.text = "Inicio"
+        a.text = ui_label(book.language, "start")
 
     children = [nav]
     if page_list is not None:
         children.append(page_list)
     children.append(landmarks)
     return _xhtml_document(
-        "Índice", children, css_href="css/styles.css", lang=book.language,
+        ui_label(book.language, "toc"), children, css_href="css/styles.css", lang=book.language,
         detect_languages=book.detect_languages,
         language_candidates=book.language_candidates,
         tag_words=book.tag_words,
@@ -1650,15 +1623,24 @@ def build_opf(book: BookInfo) -> str:
     for mode in access_modes:
         meta = etree.SubElement(metadata, OPF + "meta", property="schema:accessMode")
         meta.text = mode
-    if len(access_modes) > 1:
-        meta = etree.SubElement(
-            metadata, OPF + "meta", property="schema:accessModeSufficient"
-        )
-        meta.text = "textual,visual"
+    # El texto estructurado y el texto alternativo bastan para leer la obra
+    # con síntesis de voz o braille; solo se exige modo visual si el editor lo
+    # marca expresamente (mapas, gráficos imprescindibles, etc.).
+    meta = etree.SubElement(
+        metadata, OPF + "meta", property="schema:accessModeSufficient"
+    )
+    meta.text = "textual,visual" if book.visual_essential else "textual"
 
-    features = ["readingOrder", "structuralNavigation", "tableOfContents"]
+    features = [
+        "readingOrder",
+        "structuralNavigation",
+        "tableOfContents",
+        "displayTransformability",
+    ]
     if book.images or book.cover is not None:
         features.append("alternativeText")
+    if any("mathml" in (doc.properties or set()) for doc in book.documents):
+        features.append("MathML")
     for feature in features:
         meta = etree.SubElement(metadata, OPF + "meta", property="schema:accessibilityFeature")
         meta.text = feature
@@ -1667,9 +1649,12 @@ def build_opf(book: BookInfo) -> str:
     meta.text = "none"
     meta = etree.SubElement(metadata, OPF + "meta", property="schema:accessibilitySummary")
     meta.text = (
-        "Publicación con texto estructurado, orden de lectura, índice navegable, "
-        "tablas con encabezados y texto alternativo en las imágenes. "
-        "Las figuras complejas pueden requerir una descripción ampliada."
+        "Publicación EPUB reflowable con texto estructurado, orden de lectura, "
+        "índice navegable y texto alternativo en las imágenes; el tamaño y tipo "
+        "de letra, el espaciado y los colores pueden ajustarse desde el lector. "
+        "El contenido textual y las alternativas textuales pueden leerse con "
+        "síntesis de voz o braille cuando el lector lo permite. Las figuras "
+        "complejas pueden requerir una descripción ampliada."
     )
     if book.accessibility_conforms:
         meta = etree.SubElement(metadata, OPF + "meta", property="dcterms:conformsTo")
@@ -1750,11 +1735,11 @@ def build_opf(book: BookInfo) -> str:
 
     guide = etree.SubElement(root, OPF + "guide")
     if book.cover is not None:
-        etree.SubElement(guide, OPF + "reference", type="cover", href="cover.xhtml", title="Portada")
-    etree.SubElement(guide, OPF + "reference", type="toc", href="toc.xhtml", title="Índice")
+        etree.SubElement(guide, OPF + "reference", type="cover", href="cover.xhtml", title=ui_label(book.language, "cover"))
+    etree.SubElement(guide, OPF + "reference", type="toc", href="toc.xhtml", title=ui_label(book.language, "toc"))
     first_body = next((d for d in book.documents if d.kind == "body"), None)
     if first_body is not None:
-        etree.SubElement(guide, OPF + "reference", type="text", href=first_body.href, title="Inicio")
+        etree.SubElement(guide, OPF + "reference", type="text", href=first_body.href, title=ui_label(book.language, "start"))
 
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + etree.tostring(root, encoding="unicode", method="xml") + "\n"
 
@@ -1892,7 +1877,7 @@ def build_epub_folder(book: BookInfo, out_dir: Path | str, *, overwrite: bool = 
     if book.cover is None:
         book.documents = [d for d in book.documents if d.kind != "cover"]
     elif not any(d.kind == "cover" for d in book.documents):
-        book.documents.insert(0, DocInfo(href="cover.xhtml", kind="cover", title="Portada", order=0))
+        book.documents.insert(0, DocInfo(href="cover.xhtml", kind="cover", title=ui_label(book.language, "cover"), order=0))
 
     _assign_image_hrefs(book)
     refresh_metadata_warnings(book)

@@ -15,7 +15,8 @@ import unicodedata
 import pymupdf
 from PIL import Image, ImageFilter
 
-from mathml_builder import math_block_html
+from code_blocks import render_code_html, split_code_blocks
+from mathml_builder import math_block_html, math_inline_html
 from language_tagger import TagOptions, tag_html
 from html_notes import (
     _author_line,
@@ -3524,7 +3525,115 @@ def _is_formula_only_block(block):
     return bool(text) and not _MATH_WORD_RE.search(text)
 
 
+def _bbox_overlap_ratio(inner, outer) -> float:
+    if not inner or not outer or len(inner) < 4 or len(outer) < 4:
+        return 0.0
+    x0 = max(float(inner[0]), float(outer[0]))
+    y0 = max(float(inner[1]), float(outer[1]))
+    x1 = min(float(inner[2]), float(outer[2]))
+    y1 = min(float(inner[3]), float(outer[3]))
+    inter = max(0.0, x1 - x0) * max(0.0, y1 - y0)
+    area = max(0.0, (float(inner[2]) - float(inner[0])) * (float(inner[3]) - float(inner[1])))
+    return inter / area if area > 0 else 0.0
+
+
+def _approved_display_math_blocks(blocks, math_formulas, eq_ids=None):
+    """Sustituye fórmulas aprobadas por página/bbox por su MathML.
+
+    Se usa para libros sin MathML nativo (inventario ``formulas.json``). Elimina
+    las líneas del PDF que caen dentro del bbox de la fórmula y coloca el
+    bloque MathML en esa misma posición vertical.
+    """
+    approved = [
+        f for f in (math_formulas or [])
+        if f.get("status", "approved") == "approved"
+        and f.get("kind") == "display"
+        and f.get("mathml")
+        and f.get("bbox")
+        and len(f.get("bbox") or []) >= 4
+    ]
+    if not approved:
+        return [], blocks
+    if eq_ids is None:
+        eq_ids = set()
+    fragments = []
+    remove_blocks: set[int] = set()
+    for formula in sorted(approved, key=lambda f: float(f["bbox"][1])):
+        bbox = [float(v) for v in formula["bbox"][:4]]
+        y0_formula = bbox[1]
+        for block_index, block in enumerate(blocks):
+            if block_index in remove_blocks:
+                continue
+            kept = []
+            removed = False
+            removed_y0 = None
+            for line in block.get("lines", []):
+                line_bbox = line.get("bbox")
+                inside = False
+                if line_bbox and len(line_bbox) >= 4:
+                    ratio = _bbox_overlap_ratio(line_bbox, bbox)
+                    center_x = (float(line_bbox[0]) + float(line_bbox[2])) / 2
+                    center_y = (float(line_bbox[1]) + float(line_bbox[3])) / 2
+                    center_inside = (
+                        bbox[0] - 2 <= center_x <= bbox[2] + 2
+                        and bbox[1] - 2 <= center_y <= bbox[3] + 2
+                    )
+                    inside = ratio >= 0.45 or center_inside
+                if inside:
+                    removed = True
+                    if removed_y0 is None:
+                        removed_y0 = float(line_bbox[1]) if line_bbox else y0_formula
+                else:
+                    kept.append(line)
+            if removed:
+                if kept:
+                    block["lines"] = kept
+                    xs0 = [l["bbox"][0] for l in kept if l.get("bbox")]
+                    ys0 = [l["bbox"][1] for l in kept if l.get("bbox")]
+                    xs1 = [l["bbox"][2] for l in kept if l.get("bbox")]
+                    ys1 = [l["bbox"][3] for l in kept if l.get("bbox")]
+                    if xs0:
+                        block["bbox"] = (
+                            min(xs0), min(ys0), max(xs1), max(ys1)
+                        )
+                else:
+                    remove_blocks.add(block_index)
+                if removed_y0 is not None:
+                    y0_formula = min(y0_formula, removed_y0)
+        eq_id = re.sub(r"[^A-Za-z0-9_.-]+", "-", str(formula.get("id") or "formula"))
+        unique_id = eq_id
+        suffix = 2
+        while unique_id in eq_ids:
+            unique_id = "%s-%d" % (eq_id, suffix)
+            suffix += 1
+        eq_ids.add(unique_id)
+        fragments.append(
+            (
+                y0_formula,
+                math_block_html(
+                    formula["mathml"],
+                    eq_id=unique_id,
+                    scrollable=len(str(formula.get("latex") or "")) > 60,
+                    label=str(formula.get("alt") or "Fórmula desplegada"),
+                ),
+            )
+        )
+    remaining = [block for i, block in enumerate(blocks) if i not in remove_blocks]
+    return fragments, remaining
+
+
 def _math_formula_blocks(blocks, math_formulas, chapter_id="seccion", eq_ids=None):
+    """Sustituye fórmulas MathML nativas y aprobadas del inventario."""
+    approved_frags, remaining = _approved_display_math_blocks(
+        blocks, math_formulas, eq_ids
+    )
+    native_frags, remaining = _native_math_formula_blocks(
+        remaining, math_formulas, chapter_id, eq_ids
+    )
+    return approved_frags + native_frags, remaining
+
+
+def _native_math_formula_blocks(blocks, math_formulas, chapter_id="seccion", eq_ids=None):
     """Sustituye líneas de ecuación numeradas por MathML extraído del PDF.
 
     Se eliminan las líneas puramente matemáticas y, si el bloque mezcla prosa
@@ -3622,6 +3731,40 @@ def _math_formula_blocks(blocks, math_formulas, chapter_id="seccion", eq_ids=Non
     return fragments, remaining
 
 
+def _apply_inline_math_fragments(fragments, math_formulas):
+    """Sustituye fórmulas inline aprobadas por su MathML en los fragmentos HTML."""
+    inline_formulas = [
+        f for f in (math_formulas or [])
+        if f.get("status", "approved") == "approved"
+        and f.get("kind") == "inline"
+        and f.get("mathml")
+        and (f.get("source_text") or f.get("text"))
+    ]
+    if not inline_formulas:
+        return fragments
+    result = list(fragments)
+    for formula in inline_formulas:
+        needle_raw = str(formula.get("source_text") or formula.get("text") or "")
+        if not needle_raw.strip():
+            continue
+        needle = _escape(needle_raw)
+        replacement = math_inline_html(
+            formula["mathml"], str(formula.get("id") or "")
+        )
+        for index, (y, html) in enumerate(result):
+            if needle in html:
+                result[index] = (y, html.replace(needle, replacement, 1))
+                break
+            flexible = re.compile(
+                r"\s+".join(re.escape(part) for part in needle_raw.split())
+            )
+            new_html, count = flexible.subn(lambda _m: replacement, html, count=1)
+            if count:
+                result[index] = (y, new_html)
+                break
+    return result
+
+
 def render_page(page, note_ids, pending_block=None, body_size=None, image_stem=None, images_list=None, fig_counter=None, chapter_id="seccion", counters=None, biblio=None, math_formulas=None, eq_ids=None, note_back_ids=None, table_counter=None, context=None, language="es", alt_policy=ALT_POLICY, chapter_start=False, page_number=None, pagination=None):
     """Devuelve (fragmentos HTML, bloque pendiente) en orden de lectura.
 
@@ -3662,6 +3805,23 @@ def render_page(page, note_ids, pending_block=None, body_size=None, image_stem=N
                 span["_origin_y"] = span["origin"][1]
     blocks = [b for b in data.get("blocks", []) if b.get("type", 0) == 0]
     blocks = [b for b in blocks if b["bbox"][3] >= HEADER_BAND and b["bbox"][1] <= page_height - FOOTER_MARGIN]
+    # Listados de código (p. ej. VHDL): se separan antes de unir párrafos para
+    # no mezclarlos con la prosa y se emiten como <pre><code> accesible.
+    code_regions, blocks = split_code_blocks(blocks)
+    code_frags = []
+    chapter_slug = re.sub(r"[^A-Za-z0-9_.-]+", "-", chapter_id or "seccion")
+    for code_index, region in enumerate(code_regions, start=1):
+        code_id = "codigo-%s-%s-%d" % (chapter_slug, page_number or 0, code_index)
+        code_frags.append(
+            (
+                float(region["bbox"][1]),
+                render_code_html(
+                    region.get("text") or "",
+                    language=region.get("language") or "",
+                    block_id=code_id,
+                ),
+            )
+        )
     blocks = _merge_blocks(blocks)
     blocks = _split_bibliography_heading(blocks)
     math_frags, blocks = _math_formula_blocks(blocks, math_formulas, chapter_id, eq_ids)
@@ -3828,8 +3988,10 @@ def render_page(page, note_ids, pending_block=None, body_size=None, image_stem=N
     fragments.extend(table_frags)
     fragments.extend(figure_frags)
     fragments.extend(math_frags)
+    fragments.extend(code_frags)
     fragments.sort(key=lambda item: item[0])
 
+    fragments = _apply_inline_math_fragments(fragments, math_formulas)
     return [html for _y, html in fragments], deferred_block
 
 
@@ -4411,13 +4573,21 @@ def title2_html(doc, title, page_index=None, css_href=None, image_stem="title-2"
 
 
 def legales_html(doc, title, css_href=None, language="es", detect_languages=True,
-                 language_candidates=("en", "fr", "it")):
+                 language_candidates=("en", "fr", "it"), page_number=None):
     """Genera el HTML de la página de legales (créditos + ficha catalográfica).
 
     Devuelve un documento HTML completo con el contenido envuelto en
     <section class="legales">, sin título <h1> ni notas (es front matter).
+    ``page_number`` es la página visible 1-based; por defecto, la histórica
+    ``LEGALES_PAGE`` (página 6).
     """
-    page = doc[LEGALES_PAGE]
+    if page_number is not None:
+        page_index = int(page_number) - 1
+        if page_index < 0 or page_index >= doc.page_count:
+            raise ValueError("Página de legales fuera de rango: %s" % page_number)
+    else:
+        page_index = LEGALES_PAGE
+    page = doc[page_index]
     page_height = page.rect.height
 
     blocks = [b for b in _page_dict(page).get("blocks", []) if b.get("type", 0) == 0]

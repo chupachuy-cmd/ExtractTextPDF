@@ -180,6 +180,11 @@ def validate_aria_document(path: Path | str) -> list[Issue]:
                 if token not in ids:
                     add("error", "%s apunta a un ID inexistente: %s" % (attr, token))
         for attr in _IDREF_SINGLE_ATTRS:
+            # MathML <mo form="prefix|postfix|infix"> no es el atributo HTML
+            # form (IDREF); no debe validarse contra los IDs del documento.
+            namespace = etree.QName(el).namespace if isinstance(el.tag, str) else ""
+            if attr == "form" and namespace == "http://www.w3.org/1998/Math/MathML":
+                continue
             value = (el.get(attr) or "").strip()
             if value and value not in ids:
                 add("error", "%s apunta a un ID inexistente: %s" % (attr, value))

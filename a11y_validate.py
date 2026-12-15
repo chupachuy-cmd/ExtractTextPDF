@@ -15,6 +15,7 @@ from pathlib import Path
 
 from lxml import etree, html as lxml_html
 
+from acronyms import abbr_validation_issues
 from epub_builder import Issue, XHTML_NS
 
 NS = {"x": XHTML_NS}
@@ -112,6 +113,10 @@ def validate_document(path: Path) -> list[Issue]:
             )
         if path.suffix.lower() in (".xhtml", ".xml") and value and not xml_value:
             add("warning", "Elemento con lang sin xml:lang: %s" % value)
+
+    # Siglas y acrónimos: <abbr> con expansión válida y fuera de contextos prohibidos.
+    for level, message in abbr_validation_issues(root):
+        add(level, message)
 
     # 2.4.2 Page Titled.
     titles = root.xpath("//x:title", namespaces=NS)

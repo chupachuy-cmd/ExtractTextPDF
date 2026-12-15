@@ -1,0 +1,7 @@
+# Dependencias opcionales para el flujo MathML/OCR.
+# La conversión LaTeX -> MathML del piloto usa latex2mathml.
+latex2mathml>=3.81
+
+# OCR local (pesado, instalar solo si se autoriza):
+# pix2tex
+# torch

@@ -671,6 +671,13 @@ math {
 	font-size: 1.05em;
 }
 
+/* Barras de negación booleana: menclose se usa porque Chrome no estira
+   el acento horizontal de mover sobre toda la expresión. */
+math menclose {
+	border-top: .08em solid currentColor;
+	padding-top: .12em;
+}
+
 /* Fórmulas en línea: permanecen dentro del párrafo y comparten la línea base. */
 .math-inline {
 	display: inline;
@@ -899,4 +906,55 @@ math {
 	.table-scroll { overflow: visible; }
 
 	.imagen { break-inside: avoid; }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Código y listados                                                          */
+/* -------------------------------------------------------------------------- */
+
+pre {
+	margin: 0;
+	padding: 1rem;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	tab-size: 2;
+	font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+	font-size: .9em;
+	line-height: 1.5;
+	border: 1px solid #d0d7de;
+	border-radius: 4px;
+	background: #f6f8fa;
+	color: #1f2328;
+	text-align: left;
+	text-indent: 0;
+}
+
+code {
+	font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+	font-size: .92em;
+}
+
+pre code {
+	font-family: inherit;
+	font-size: inherit;
+}
+
+figure.codigo {
+	margin: 1.5rem 0;
+}
+
+figure.codigo figcaption {
+	margin-bottom: .4rem;
+	font-size: .9em;
+	font-style: italic;
+}
+
+.code-scroll {
+	max-width: 100%;
+	overflow-x: auto;
+}
+
+.code-scroll:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
 }

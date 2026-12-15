@@ -44,6 +44,16 @@ class TestAppSmoke(unittest.TestCase):
             self.assertIn("epub_detected_language", app.session_state)
             self.assertTrue(app.session_state["epub_detected_language"])
 
+    def test_pdf_to_epub_direct_panel_renders(self):
+        app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120)
+        app.run()
+        self.assertEqual(app.selectbox[0].value, "pdf_to_epub")
+        app.selectbox[0].set_value("pdf_to_epub").run()
+        self.assertEqual(list(app.exception), [])
+        self.assertTrue(any("PDF a EPUB accesible" in title.value for title in app.title))
+        self.assertIn("pdf_language", app.session_state)
+        self.assertIn("direct_tag_acronyms", app.session_state)
+
 
 if __name__ == "__main__":
     unittest.main()

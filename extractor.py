@@ -5,11 +5,13 @@ import re
 import unicodedata
 from collections import Counter
 from functools import wraps
+from pathlib import Path
 
 import pymupdf
 
 from epub_semantics import semantic_attrs
 from language_tagger import TagOptions, tag_html
+from ui_labels import ui_label
 from rules import (
     ALT_POLICY,
     BACKMATTER_KEYS,
@@ -1006,23 +1008,29 @@ def build_toc_html(books, css_href=None, language="es", detect_languages=True,
         "<!DOCTYPE html>\n<html lang=\"%s\">\n<head>\n" % _escape(language or "es"),
         "<meta charset=\"utf-8\">\n",
         '<meta name="viewport" content="width=device-width, initial-scale=1">\n',
-        "<title>Índice</title>\n",
+        "<title>%s</title>\n" % _escape(ui_label(language, "toc")),
     ]
     if css_href:
         parts.append('<link rel="stylesheet" href="%s">\n' % _escape(css_href))
-    parts.append("</head>\n<body>\n<main class=\"toc\">\n<h1>Índice</h1>\n")
+    parts.append(
+        "</head>\n<body>\n<main class=\"toc\">\n<h1>%s</h1>\n"
+        % _escape(ui_label(language, "toc"))
+    )
     nav_attrs = semantic_attrs("toc", "nav", "html")
     nav_attr_string = " ".join(
         '%s="%s"' % (key, _escape(value)) for key, value in nav_attrs.items()
     )
-    parts.append('<nav %s aria-label="Índice de capítulos">\n' % nav_attr_string)
+    parts.append(
+        '<nav %s aria-label="%s">\n'
+        % (nav_attr_string, _escape(ui_label(language, "toc_nav")))
+    )
 
     if len(books) == 1:
         parts.append(_render_book_toc(books[0]["results"]))
     else:
         for book in books:
             parts.append('<section class="toc-obra">\n')
-            parts.append('<h2>%s</h2>\n' % _escape(book.get("name") or "Obra"))
+            parts.append('<h2>%s</h2>\n' % _escape(book.get("name") or ui_label(language, "work")))
             parts.append(_render_book_toc(book["results"]))
             parts.append("</section>\n")
 
@@ -1069,7 +1077,9 @@ def process_pdf(data, name=None, only_with_doi=True, css_href=None, strategy="au
                 language="es", detect_languages=True,
                 language_candidates=("en", "fr", "it"),
                 generate_sections=True, alt_policy=ALT_POLICY,
-                tag_words=False, word_options=None):
+                tag_words=False, word_options=None, tag_acronyms=True,
+                legal_page=None, legal_page_profile_page=None,
+                math_inventory_path=None):
     """Procesa un PDF y devuelve una lista de secciones con HTML y nombre de archivo.
 
     Estrategia automática:
@@ -1105,6 +1115,10 @@ def process_pdf(data, name=None, only_with_doi=True, css_href=None, strategy="au
             alt_policy=alt_policy,
             tag_words=tag_words,
             word_options=word_options,
+            tag_acronyms=tag_acronyms,
+            legal_page=legal_page,
+            legal_page_profile_page=legal_page_profile_page,
+            math_inventory_path=math_inventory_path,
         )
 
 
@@ -1184,9 +1198,44 @@ def _page_has_section_heading(page):
     return False
 
 
-def _special_front_pages(doc):
+def _resolve_legal_page(doc, manual_page=None, profile_page=None):
+    """Resuelve la página de legales (1-based) con regla automática u override."""
+    from metadata_extract import (
+        DEFAULT_LEGAL_PAGE,
+        SEARCH_END_PAGE,
+        detect_legal_page,
+    )
+
+    total = int(doc.page_count)
+    manual_number = None
+    if manual_page not in (None, ""):
+        try:
+            manual_number = int(manual_page)
+        except (TypeError, ValueError):
+            manual_number = -1
+    default_page = int(profile_page) if profile_page else DEFAULT_LEGAL_PAGE
+    max_page = max(SEARCH_END_PAGE, manual_number or 0, default_page)
+    max_page = min(total, max_page)
+    texts = [doc[index].get_text() for index in range(max_page)]
+    return detect_legal_page(
+        texts,
+        manual_page=manual_number,
+        default_page=default_page,
+        total_pages=total,
+    )
+
+
+def _special_front_pages(doc, legal_page_index=None):
     """Páginas cubiertas por title/legales/disclaimer (no son capítulos)."""
     reserved = {TITLE_PAGE}
+    if legal_page_index is None:
+        try:
+            legal_info = _resolve_legal_page(doc)
+            legal_page_index = legal_info.get("page_index")
+        except Exception:  # noqa: BLE001
+            legal_page_index = LEGALES_PAGE
+    if legal_page_index is not None:
+        reserved.add(int(legal_page_index))
     for page_index, keys in (
         (LEGALES_PAGE, LEGALES_DETECT_KEYS),
         (DISCLAIMER_PAGE, DISCLAIMER_DETECT_KEYS),
@@ -1206,7 +1255,7 @@ def _special_front_pages(doc):
     return reserved
 
 
-def _front_matter_entries(doc, entries):
+def _front_matter_entries(doc, entries, legal_page_index=None):
     """Añade secciones de materia frontal que no están en el TOC.
 
     Cubre Agradecimientos, Prólogo, Presentación, Comité editorial, Créditos,
@@ -1219,7 +1268,7 @@ def _front_matter_entries(doc, entries):
     if first_start <= 0:
         return entries
 
-    reserved = _special_front_pages(doc)
+    reserved = _special_front_pages(doc, legal_page_index)
     starts = {e["start"] for e in entries}
     found = []
     for page_index in range(first_start):
@@ -1259,14 +1308,46 @@ def _process_pdf(data, name=None, only_with_doi=True, css_href=None, strategy="a
                  language="es", detect_languages=True,
                  language_candidates=("en", "fr", "it"),
                  generate_sections=True, alt_policy=ALT_POLICY,
-                 tag_words=False, word_options=None):
+                 tag_words=False, word_options=None, tag_acronyms=True,
+                 legal_page=None, legal_page_profile_page=None,
+                 math_inventory_path=None):
     doc = open_pdf(data, name)
 
     from normalizer import clear_sc_cache
     from pdf_math_extract import extract_math_formulas
 
     clear_sc_cache()
+    try:
+        legal_info = _resolve_legal_page(
+            doc, legal_page, profile_page=legal_page_profile_page
+        )
+    except Exception:  # noqa: BLE001
+        legal_info = {"page_number": None, "page_index": None, "source": None}
+    legal_page_index = legal_info.get("page_index")
     math_formulas = extract_math_formulas(doc)
+    # Fórmulas MathML aprobadas de un inventario editorial (PDFs sin MathML nativo).
+    inventory_path = None
+    if math_inventory_path is False:
+        inventory_path = None
+    elif math_inventory_path:
+        inventory_path = Path(math_inventory_path).expanduser()
+        if not inventory_path.is_file():
+            raise FileNotFoundError(
+                "No existe el inventario MathML: %s" % inventory_path
+            )
+    elif name:
+        candidate = (
+            Path(__file__).resolve().parent
+            / "math"
+            / Path(name).stem.lower()
+            / "formulas.json"
+        )
+        if candidate.is_file():
+            inventory_path = candidate
+    if inventory_path is not None:
+        from math_inventory import approved_formulas
+
+        math_formulas = list(math_formulas) + approved_formulas(inventory_path)
 
     if strategy == "auto":
         strategy = detect_strategy(doc)
@@ -1283,7 +1364,9 @@ def _process_pdf(data, name=None, only_with_doi=True, css_href=None, strategy="a
     # Materia frontal (Agradecimientos, Prólogo, Comité editorial…) que no
     # figura en el TOC y quedaría fuera de todo capítulo.
     if strategy != "headings" and entries:
-        entries = _front_matter_entries(doc, entries)
+        entries = _front_matter_entries(
+            doc, entries, legal_page_index=legal_page_index
+        )
 
     # Clasificar cada entrada por DOI y posición: capítulo, materia o sección.
     entries = _annotate_partitions(entries)
@@ -1298,7 +1381,7 @@ def _process_pdf(data, name=None, only_with_doi=True, css_href=None, strategy="a
     selected = _select_entries(entries, only_with_doi, has_chapter_doi)
     # No duplicar title/legales/disclaimer con una entrada de materia que cae
     # en su misma página.
-    special_pages = _special_front_pages(doc)
+    special_pages = _special_front_pages(doc, legal_page_index)
     selected = [
         e for e in selected
         if not (
@@ -1517,24 +1600,28 @@ def _process_pdf(data, name=None, only_with_doi=True, css_href=None, strategy="a
         })
 
     # Página de legales (créditos / ficha catalográfica, front matter).
-    if doc.page_count > LEGALES_PAGE:
-        legales_page = doc[LEGALES_PAGE]
-        text = _normalized(legales_page.get_text())
-        if any(_normalized(k) in text for k in LEGALES_DETECT_KEYS):
-            from normalizer import legales_html
-            doi = extract_doi(legales_page)
-            results.append({
-                "filename": LEGALES_FILENAME,
-                "title": LEGALES_TITLE,
-                "doi": doi,
-                "start": LEGALES_PAGE,
-                "end": LEGALES_PAGE,
-                "html": legales_html(
-                    doc, LEGALES_TITLE, css_href=css_href,
-                    language=language, detect_languages=detect_languages,
-                    language_candidates=language_candidates,
-                ),
-            })
+    # La página puede ser la histórica 6, detectada automáticamente o indicada
+    # por el usuario (1-based).
+    if legal_page_index is not None and 0 <= int(legal_page_index) < doc.page_count:
+        legales_page = doc[int(legal_page_index)]
+        from normalizer import legales_html
+
+        doi = extract_doi(legales_page)
+        results.append({
+            "filename": LEGALES_FILENAME,
+            "title": LEGALES_TITLE,
+            "doi": doi,
+            "start": int(legal_page_index),
+            "end": int(legal_page_index),
+            "html": legales_html(
+                doc, LEGALES_TITLE, css_href=css_href,
+                language=language, detect_languages=detect_languages,
+                language_candidates=language_candidates,
+                page_number=legal_info.get("page_number"),
+            ),
+            "legal_page": legal_info.get("page_number"),
+            "legal_page_source": legal_info.get("source"),
+        })
 
     # Página de disclaimer (presentación editorial, front matter).
     if doc.page_count > DISCLAIMER_PAGE:
@@ -1571,10 +1658,64 @@ def _process_pdf(data, name=None, only_with_doi=True, css_href=None, strategy="a
             word_options,
         )
 
+    # Marcado de siglas aprobadas, después del idioma y antes del EPUB.
+    if tag_acronyms:
+        book_key = ""
+        source_name = name or getattr(doc, "name", "")
+        if source_name:
+            book_key = Path(source_name).stem.lower()
+        apply_acronym_tags_to_results(results, book_key=book_key)
+
     # El índice (toc.html) se genera una sola vez en app.py, después de
     # reunir los resultados de todos los PDFs.
     doc.close()
     return results, images
+
+
+def apply_acronym_tags_to_results(results, book_key=""):
+    """Marca siglas aprobadas en los HTML ya generados.
+
+    Lee ``acronyms/global.json`` y, si existe, el override
+    ``acronyms/books/<book_key>.json``. No falla la extracción si el HTML de
+    un documento no se puede analizar: lo deja sin marcar y registra el error
+    en ``result["acronyms"]``.
+    """
+    root = Path(__file__).resolve().parent
+    db_path = root / "acronyms" / "global.json"
+    if not db_path.is_file():
+        return {"total": 0, "files": 0, "applied": {}}
+    book_path = None
+    if book_key:
+        candidate = root / "acronyms" / "books" / f"{book_key}.json"
+        if candidate.is_file():
+            book_path = candidate
+    try:
+        from acronyms import load_entries, tag_html
+    except Exception:  # noqa: BLE001
+        return {"total": 0, "files": 0, "applied": {}}
+    entries = load_entries(db_path, book_path)
+    if not entries:
+        return {"total": 0, "files": 0, "applied": {}}
+    total = 0
+    files = 0
+    applied: Counter = Counter()
+    used: set[str] = set()
+    for result in results:
+        html = result.get("html")
+        if not html:
+            continue
+        try:
+            tagged, report = tag_html(html, entries, used=used)
+        except Exception as exc:  # noqa: BLE001
+            result["acronyms"] = {"error": str(exc)}
+            continue
+        if report["total"]:
+            result["html"] = tagged
+            result["acronyms"] = report
+            total += report["total"]
+            files += 1
+            applied.update(report["applied"])
+    return {"total": total, "files": files, "applied": dict(applied)}
 
 
 def apply_word_tags_to_results(

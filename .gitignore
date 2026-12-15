@@ -17,6 +17,8 @@ htmlcov/
 301_html/
 cc390/
 cc448/
+cc440_math_pilot/
+cc448_abbr/
 
 # Documentos fuente y reportes (no versionar)
 *.pdf

@@ -24,7 +24,8 @@ body {
 	width: 100%;
 	margin: 0;
 	padding: 0;
-	line-height: 1.5;
+	font-size: .9rem;
+	line-height: 1.55;
 	overflow-wrap: break-word;
 }
 
@@ -51,7 +52,7 @@ a {
 }
 
 p {
-	font-size: 1.1em;
+	font-size: 1em;
 	text-indent: 1.5em;
 	margin: 0 0 .7em;
 	text-align: justify;
@@ -84,44 +85,61 @@ aside {
 /* Encabezados                                                                */
 /* -------------------------------------------------------------------------- */
 
-h1 {
-	font-size: clamp(1.7rem, 1.35rem + 1.6vw, 2.55rem);
-	line-height: 1.2;
-	margin: 2rem 0 1.2rem;
-	text-align: center;
+h1, h2, h3, h4, h5, h6 {
+	font-family: sans-serif;
+	break-after: avoid;
 	overflow-wrap: break-word;
 }
 
-h1, h2, h3, h4, h5, h6 {
-	font-family: sans-serif;
+h1 {
+	font-size: clamp(1.6rem, 1.3rem + 1.4vw, 2.25rem);
+	line-height: 1.15;
+	margin: 1.75rem 0 .9rem;
+	text-align: center;
+	text-wrap: balance;
 }
 
 h2 {
-	font-size: clamp(1.35rem, 1.15rem + .9vw, 1.85rem);
-	line-height: 1.25;
-	margin: 1.8rem 0 .7rem;
+	font-size: clamp(1.3rem, 1.15rem + .7vw, 1.75rem);
+	line-height: 1.2;
+	margin: 1.5rem 0 .6rem;
+	text-wrap: balance;
 }
 
 h3 {
 	font-size: clamp(1.15rem, 1.05rem + .4vw, 1.4rem);
 	line-height: 1.3;
-	margin: 1.4rem 0 .55rem;
+	margin: 1.25rem 0 .5rem;
+	text-wrap: balance;
 }
 
 h4 {
-	margin: 1.2em 0 .5em;
+	font-size: 1.1rem;
+	line-height: 1.35;
+	margin: 1.1rem 0 .4rem;
 	font-style: italic;
 }
 
-h2, h3, h4 {
-	break-after: avoid;
+h5 {
+	font-size: 1rem;
+	line-height: 1.35;
+	margin: 1rem 0 .35rem;
+}
+
+h6 {
+	font-size: .95rem;
+	line-height: 1.35;
+	margin: .9rem 0 .3rem;
+	font-weight: 700;
+	letter-spacing: .03em;
+	text-transform: uppercase;
 }
 
 h1 small {
-	font-size: 1.2rem;
+	font-size: 1.1rem;
 }
 
-h1 + p, h2 + p, h3 + p, h4 + p {
+h1 + p, h2 + p, h3 + p, h4 + p, h5 + p, h6 + p {
 	text-indent: 0;
 }
 
@@ -134,7 +152,7 @@ ol, ul {
 }
 
 li {
-	font-size: 1.1rem;
+	font-size: 1em;
 }
 
 ol.incisos {
@@ -201,7 +219,8 @@ p.doi {
 
 .legales h1,
 .disclaimer h1 {
-	font-size: 1.5rem;
+	font-size: 1.6rem;
+	line-height: 1.2;
 	margin-bottom: 2rem;
 	text-align: left;
 }
@@ -309,7 +328,7 @@ p.doi {
 }
 
 .comite li {
-	font-size: 1rem;
+	font-size: 1em;
 	margin: 0.35rem 0;
 }
 
@@ -329,8 +348,8 @@ p.doi {
 }
 
 .portadilla-seccion h1 {
-	font-size: 2em;
-	line-height: 1.25;
+	font-size: 2.25rem;
+	line-height: 1.2;
 	margin: 0;
 }
 
@@ -358,7 +377,7 @@ p.doi {
 /* -------------------------------------------------------------------------- */
 
 p.fuente {
-	font-size: .9em;
+	font-size: .95em;
 	margin-bottom: 2rem;
 	text-indent: 0;
 }
@@ -368,7 +387,7 @@ p.fuente {
 	padding: .6em .8em;
 	border-left: 2px solid #ddd;
 	background: #fafafa;
-	font-size: .85em;
+	font-size: .9em;
 	text-indent: 0;
 }
 
@@ -389,7 +408,7 @@ p.fuente {
 	margin: 0;
 	text-indent: 0;
 	font-style: italic;
-	font-size: 1rem;
+	font-size: 1em;
 	text-align: left;
 }
 
@@ -397,7 +416,7 @@ p.fuente {
 	margin: .6em 0 0;
 	text-indent: 0;
 	text-align: right;
-	font-size: .9rem;
+	font-size: .9em;
 	font-style: normal;
 }
 
@@ -417,7 +436,7 @@ p.fuente {
 /* -------------------------------------------------------------------------- */
 
 .notas {
-	font-size: .8em;
+	font-size: .92em;
 }
 
 .notas p {
@@ -460,7 +479,7 @@ a.header-notes {
 	text-indent: -2rem;
 	margin-left: 2rem;
 	overflow-wrap: break-word;
-	font-size: 1rem;
+	font-size: 1em;
 }
 
 /* Cada referencia individual (salida actual del normalizador). */
@@ -468,7 +487,7 @@ p.referencia {
 	text-indent: -2rem;
 	margin: 0 0 .6rem 2rem;
 	overflow-wrap: break-word;
-	font-size: 1rem;
+	font-size: 1em;
 }
 
 .bibliografia-lista {
@@ -493,7 +512,7 @@ p.referencia {
 }
 
 .figure > figcaption {
-	font-size: .9em;
+	font-size: .95em;
 	text-align: left;
 	text-indent: 0;
 	margin: .35em 0 0;
@@ -513,7 +532,7 @@ p.referencia {
 }
 
 .imagen figcaption {
-	font-size: .9em;
+	font-size: .95em;
 	text-align: center;
 	text-indent: 0;
 	margin: .5rem 0;
@@ -525,7 +544,7 @@ p.referencia {
 
 .imagen > .fuente {
 	margin: .25em 0 0;
-	font-size: .85em;
+	font-size: .9em;
 	text-align: left;
 }
 
@@ -562,12 +581,12 @@ p.referencia {
 	.imagen figcaption,
 	.imagen-pagina figcaption,
 	.figure > figcaption {
-		font-size: .82em;
+		font-size: .9em;
 		text-align: left;
 	}
 
 	.imagen > .fuente {
-		font-size: .8em;
+		font-size: .88em;
 	}
 
 	.imagen-pagina img {
@@ -576,7 +595,7 @@ p.referencia {
 }
 
 .imagen-pagina figcaption {
-	font-size: .9em;
+	font-size: .95em;
 	margin-top: .5rem;
 	text-align: center;
 	text-indent: 0;
@@ -599,7 +618,7 @@ table {
 	margin-bottom: 3rem;
 	border-collapse: collapse;
 	border-top: solid 1px #000;
-	font-size: .8em;
+	font-size: .9em;
 	text-indent: 0;
 }
 
@@ -612,7 +631,7 @@ caption {
 	caption-side: top;
 	text-align: left;
 	text-indent: 0;
-	font-size: .85em;
+	font-size: .9em;
 	padding: 0 0 .45em;
 }
 
@@ -648,7 +667,7 @@ table tr {
 }
 
 @media (max-width: 64em) {
-	table { font-size: .75em; }
+	table { font-size: .85em; }
 
 	th, td { padding: .4em .5em; }
 }
@@ -657,7 +676,7 @@ table tr {
 	.table { margin: 1em auto; }
 
 	caption {
-		font-size: .8em;
+		font-size: .88em;
 		line-height: 1.3;
 	}
 }
@@ -808,7 +827,7 @@ math menclose {
 
 @media (max-width: 40em) {
 	p {
-		font-size: 1rem;
+		font-size: 1em;
 		text-indent: 1.2em;
 		text-align: left;
 		hyphens: auto;
@@ -827,7 +846,7 @@ math menclose {
 		display: none;
 	}
 
-	li { font-size: 1rem; }
+	li { font-size: 1em; }
 
 	ol, ul { padding-left: 1.2em; }
 
@@ -840,7 +859,7 @@ math menclose {
 	.bibliografia p {
 		text-indent: -1.2rem;
 		margin-left: 1.2rem;
-		font-size: .95rem;
+		font-size: .95em;
 	}
 
 	.title-page {
@@ -867,10 +886,10 @@ math menclose {
 
 	.descripcion-larga {
 		padding: .5em .6em;
-		font-size: .82em;
+		font-size: .9em;
 	}
 
-	.notas { font-size: .85em; }
+	.notas { font-size: .95em; }
 
 	.toc {
 		padding-inline: 1rem;
@@ -889,11 +908,9 @@ math menclose {
 }
 
 @media (max-width: 26em) {
-	h1 { font-size: 1.5rem; }
-
 	.title-page .titulo-libro { font-size: 1.2rem; }
 
-	table { font-size: .72em; }
+	table { font-size: .8em; }
 
 	th, td { padding: .35em .4em; }
 }
@@ -945,7 +962,7 @@ figure.codigo {
 
 figure.codigo figcaption {
 	margin-bottom: .4rem;
-	font-size: .9em;
+	font-size: .95em;
 	font-style: italic;
 }
 

@@ -21,6 +21,7 @@ from epub_builder import (
     XHTML_NS,
     Issue,
 )
+from runtime_config import DEFAULT_EPUBCHECK_TIMEOUT, resolve_timeout
 
 NS = {
     "c": CONTAINER_NS,
@@ -52,10 +53,73 @@ def find_epubcheck_jar(explicit: str | Path | None = None) -> Path | None:
         candidates.append(Path(env).expanduser())
 
     home = Path.home()
-    for base in (home / "Desktop", home / "Downloads", home / "Escritorio", Path("C:/tools")):
+    source_dir = Path(__file__).resolve().parent
+    for base in (
+        source_dir,
+        source_dir.parent,
+        home / "Desktop",
+        home / "Downloads",
+        home / "Escritorio",
+        Path("C:/tools"),
+    ):
         if base.is_dir():
-            candidates.extend(sorted(base.glob("epubcheck-*/epubcheck.jar")))
+            candidates.extend(
+                sorted(base.glob("epubcheck-*/epubcheck.jar"), reverse=True)
+            )
             candidates.append(base / "epubcheck.jar")
+
+    for candidate in candidates:
+        if candidate.is_file():
+            return candidate
+    return None
+
+
+def find_java_executable() -> Path | None:
+    """Busca un ejecutable de Java en PATH, JAVA_HOME y ubicaciones habituales."""
+    exe_name = "java.exe" if os.name == "nt" else "java"
+    candidates: list[Path] = []
+
+    env = os.environ.get("JAVA_HOME")
+    if env:
+        candidates.append(Path(env).expanduser() / "bin" / exe_name)
+    which = shutil.which("java")
+    if which:
+        candidates.append(Path(which))
+
+    bases: list[Path] = [
+        Path(__file__).resolve().parent,
+        Path.home() / ".jdks",
+        Path.home() / ".sdkman" / "candidates" / "java",
+    ]
+    for env_name in ("ProgramFiles", "ProgramFiles(x86)", "ProgramData"):
+        value = os.environ.get(env_name)
+        if value:
+            bases.append(Path(value))
+
+    patterns = [
+        "Java/*/bin/" + exe_name,
+        "Eclipse Adoptium/*/bin/" + exe_name,
+        "Microsoft/*/bin/" + exe_name,
+        "Zulu/*/bin/" + exe_name,
+        "BellSoft/*/bin/" + exe_name,
+        "Amazon Corretto/*/bin/" + exe_name,
+        "Semeru/*/bin/" + exe_name,
+        "Common Files/Oracle/Java/javapath_target_*/" + exe_name,
+        ".jdks/*/bin/" + exe_name,
+        ".sdkman/candidates/java/*/bin/" + exe_name,
+        ".asdf/installs/java/*/bin/" + exe_name,
+        "jre/bin/" + exe_name,
+        "java/bin/" + exe_name,
+    ]
+    for base in bases:
+        if not base.is_dir():
+            continue
+        for pattern in patterns:
+            try:
+                matches = sorted(base.glob(pattern), reverse=True)
+            except OSError:
+                continue
+            candidates.extend(matches)
 
     for candidate in candidates:
         if candidate.is_file():
@@ -78,7 +142,12 @@ def _split_href(href: str) -> tuple[str, str]:
     return href, ""
 
 
-def validate_folder(folder: Path | str) -> list[Issue]:
+def validate_folder(
+    folder: Path | str,
+    *,
+    check_accessibility: bool = True,
+    check_spec: bool = True,
+) -> list[Issue]:
     """Comprueba estructura, XML, manifiesto, spine, enlaces e IDs."""
     folder = Path(folder)
     issues: list[Issue] = []
@@ -240,14 +309,16 @@ def validate_folder(folder: Path | str) -> list[Issue]:
         issues.extend(validate_epub_file(epub_path))
 
     # Accesibilidad WCAG 2.2 AA de los documentos XHTML.
-    from a11y_validate import validate_accessibility
+    if check_accessibility:
+        from a11y_validate import validate_accessibility
 
-    issues.extend(validate_accessibility(folder))
+        issues.extend(validate_accessibility(folder))
 
     # Invariantes específicas de EPUB 3.3 Core.
-    from epub_spec_validate import validate_epub_spec
+    if check_spec:
+        from epub_spec_validate import validate_epub_spec
 
-    issues.extend(validate_epub_spec(folder))
+        issues.extend(validate_epub_spec(folder))
 
     return issues
 
@@ -277,9 +348,12 @@ def run_epubcheck(
     target: Path | str,
     jar: Path | str | None = None,
     *,
-    timeout: int = 180,
+    timeout: int | str | None = None,
 ) -> EpubCheckResult:
     """Ejecuta EPUBCheck sobre una carpeta (-m exp) o un .epub."""
+    timeout = resolve_timeout(
+        timeout, "EPUBCHECK_TIMEOUT", DEFAULT_EPUBCHECK_TIMEOUT
+    )
     target = Path(target)
     jar_path = find_epubcheck_jar(jar)
     if jar_path is None:
@@ -289,16 +363,19 @@ def run_epubcheck(
             returncode=None,
             output="No se encontró epubcheck.jar. Define EPUBCHECK_JAR o indica la ruta.",
         )
-    java = shutil.which("java")
-    if not java:
+    java = find_java_executable()
+    if java is None:
         return EpubCheckResult(
             available=False,
             ok=False,
             returncode=None,
-            output="No se encontró Java en PATH.",
+            output=(
+                "No se encontró Java. Instala un JRE/JDK 11+ o define JAVA_HOME; "
+                "se buscó en PATH, JAVA_HOME y ubicaciones habituales."
+            ),
             command="java",
         )
-    command = [java, "-jar", str(jar_path)]
+    command = [str(java), "-jar", str(jar_path)]
     if target.is_dir():
         command += ["-m", "exp"]
     command.append(str(target))

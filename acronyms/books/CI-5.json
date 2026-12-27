@@ -1,0 +1,225 @@
+{
+  "book": "CI-5",
+  "entries": {
+    "CAMPO": {
+      "expansion": "Centro de Apoyo para el Movimiento Popular de Occidente",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "CEB": {
+      "expansion": "Comunidades Eclesi?sticas de Base",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "CNC": {
+      "expansion": "Confederaci?n Nacional Campesina",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "COPEVI": {
+      "expansion": "Centro Operacional de Vivienda y Poblamiento",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "DGFM": {
+      "expansion": "Direcci?n General para el Fortalecimiento Municipal",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "DIF": {
+      "expansion": "Desarrollo Integral de la Familia",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "DIRECTOR": {
+      "expansion": "",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "ignored",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": false
+    },
+    "GENERAL": {
+      "expansion": "",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "ignored",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": false
+    },
+    "IMDEC": {
+      "expansion": "Instituto Mexicano para el Desarrollo Comunitario",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "ITESO": {
+      "expansion": "Instituto Tecnol?gico de Estudios Superiores de Occidente",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "OC": {
+      "expansion": "Organizaciones Comunitarias",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "OCIJ": {
+      "expansion": "Organizaci?n Campesina Independiente de Jalisco",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "PAEZI": {
+      "expansion": "Programa Alimentario para la Zona Ind?gena",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "PAN": {
+      "expansion": "Partido Acci?n Nacional",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "PAZA": {
+      "expansion": "Programa Alimentario para la Zona del Altiplano",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "PPS": {
+      "expansion": "Partido Popular Socialista",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "PRD": {
+      "expansion": "Partido de la Revoluci?n Democr?tica",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "PRI": {
+      "expansion": "Partido Revolucionario Institucional",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "RAM": {
+      "expansion": "Red de Apoyo Municipal",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    },
+    "TVA": {
+      "expansion": "Tennessee Valley Authority",
+      "type": "sigla",
+      "language": "es",
+      "scope": "CI-5",
+      "status": "approved",
+      "source": "manual",
+      "reviewed_by": "revisión manual",
+      "reviewed_at": "2026-12-26",
+      "glossary": true
+    }
+  }
+}

@@ -102,6 +102,8 @@ def _has_accessible_name(el) -> bool:
         return True
     if (el.get("aria-labelledby") or "").strip():
         return True
+    if (el.get("title") or "").strip():
+        return True
     return bool(
         el.xpath(".//*[local-name()='h1' or local-name()='h2' or local-name()='h3'"
                  " or local-name()='h4' or local-name()='h5' or local-name()='h6']")

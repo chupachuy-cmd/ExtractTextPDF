@@ -739,7 +739,6 @@ def _tag_text_owner(owner, attr: str, base: str, options: TagOptions, report: Ta
     for segment, lang in segments:
         if not lang:
             continue
-        guess = LanguageGuess(lang, 1.0, 1.0)
         report.tags.append(
             LanguageTag(
                 lang=lang,

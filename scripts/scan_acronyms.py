@@ -17,7 +17,6 @@ import csv
 import hashlib
 import json
 import re
-import sys
 import unicodedata
 from collections import Counter
 from datetime import datetime, timezone

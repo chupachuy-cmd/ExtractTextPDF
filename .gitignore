@@ -14,6 +14,7 @@ htmlcov/
 *_epub/
 *.epub
 *.zip
+/epubs/
 301_html/
 cc390/
 cc448/
@@ -39,6 +40,8 @@ ccpdfs/
 *.md
 !README.md
 !PLAN_AUDITORIA_EPUB.md
+!PLAN_REMEDIACION_EPUB.md
+!PLAN_IDIOMAS_SIGLAS_EPUB.md
 !PROJECT-CONTEXT.md
 auditoria_bibliografia_detalle.csv
 auditoria_bibliografia_resumen.csv

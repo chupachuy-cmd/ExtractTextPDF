@@ -75,7 +75,11 @@ def _parse_document(path: Path):
 
 
 def _has_heading_or_label(el, root) -> bool:
-    if (el.get("aria-label") or "").strip() or (el.get("aria-labelledby") or "").strip():
+    if (
+        (el.get("aria-label") or "").strip()
+        or (el.get("aria-labelledby") or "").strip()
+        or (el.get("title") or "").strip()
+    ):
         return True
     return bool(el.xpath(".//x:h1 | .//x:h2 | .//x:h3 | .//x:h4 | .//x:h5 | .//x:h6", namespaces=NS))
 
@@ -224,7 +228,10 @@ def validate_document(path: Path) -> list[Issue]:
         if nav.get("hidden") is not None:
             continue
         if not _has_heading_or_label(nav, root):
-            add("warning", "nav sin aria-label/aria-labelledby ni encabezado.")
+            add(
+                "warning",
+                "nav sin aria-label/aria-labelledby/title ni encabezado.",
+            )
 
     for section in root.xpath("//x:section | //x:aside", namespaces=NS):
         if not _has_heading_or_label(section, root):

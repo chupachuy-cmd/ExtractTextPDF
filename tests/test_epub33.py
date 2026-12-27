@@ -232,12 +232,16 @@ class TestEpub33(unittest.TestCase):
 
     def test_optional_conformance_claim(self):
         with tempfile.TemporaryDirectory() as tmp:
-            book = analyze_folder(SOURCE)
+            source = _write_source(
+                Path(tmp),
+                '<p>Texto de prueba <img src="image/foo bar.png" alt="Imagen de prueba"></p>',
+            )
+            book = analyze_folder(source)
             book.accessibility_conforms = True
             folder, _epub, _issues = build_book(
                 book,
-                Path(tmp) / "cc448_epub",
-                Path(tmp) / "cc448.epub",
+                Path(tmp) / "out_epub",
+                Path(tmp) / "out.epub",
                 overwrite=True,
             )
             opf = etree.parse(str(folder / "OEBPS" / "content.opf")).getroot()

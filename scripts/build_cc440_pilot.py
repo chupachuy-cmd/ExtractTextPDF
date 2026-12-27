@@ -108,7 +108,6 @@ def build() -> None:
         blocks = []
         topic_formulas = [item for item in output if item["topic"] == topic]
         intro_html = intro
-        inline_ids = [item["id"] for item in topic_formulas if item["kind"] == "inline"]
         replacements = {
             "union": math_inline_html(mathml_by_id["cc440-p046-i01"], "cc440-p046-i01"),
             "complemento": math_inline_html(mathml_by_id["cc440-p047-i01"], "cc440-p047-i01"),

@@ -203,6 +203,15 @@ SEMANTICS: dict[str, SemanticTerm] = {
         "qna", _s("section", "ol", "ul"), _s("section", "ol", "ul"),
         role="doc-qna", role_elements=_s("section", "ol", "ul"),
     ),
+    # Términos reservados a superposiciones multimedia: no permitidos en HTML/XHTML.
+    "list": SemanticTerm(
+        "list", frozenset(), frozenset(),
+        note="Uso exclusivo en superposiciones multimedia; no permitido en HTML/XHTML.",
+    ),
+    "list-item": SemanticTerm(
+        "list-item", frozenset(), frozenset(),
+        note="Uso exclusivo en superposiciones multimedia; no permitido en HTML/XHTML.",
+    ),
     "example": SemanticTerm(
         "example", _s("section", "div", "aside", "p"), _s("section", "div", "aside", "p"),
         role="doc-example", role_elements=_s("section", "div", "aside", "p"),

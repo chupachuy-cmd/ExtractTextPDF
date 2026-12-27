@@ -86,6 +86,14 @@ def extract_zip_bytes(
 
 
 def cleanup_temp_root(path: Path | str | None) -> None:
-    """Borra un directorio temporal sin propagar errores."""
-    if path:
-        shutil.rmtree(path, ignore_errors=True)
+    """Borra un archivo o directorio temporal sin propagar errores."""
+    if not path:
+        return
+    candidate = Path(path)
+    try:
+        if candidate.is_file() or candidate.is_symlink():
+            candidate.unlink(missing_ok=True)
+        else:
+            shutil.rmtree(candidate, ignore_errors=True)
+    except OSError:
+        pass

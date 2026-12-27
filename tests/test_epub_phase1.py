@@ -11,7 +11,7 @@ from pathlib import Path
 
 from lxml import etree
 
-from epub_builder import MIMETYPE, analyze_folder, build_book, build_epub_bytes
+from epub_builder import MIMETYPE, analyze_folder, build_book
 
 OPF_NS = "http://www.idpf.org/2007/opf"
 DC_NS = "http://purl.org/dc/elements/1.1/"

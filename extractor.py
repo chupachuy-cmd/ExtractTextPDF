@@ -15,7 +15,6 @@ from ui_labels import ui_label
 from rules import (
     ALT_POLICY,
     BACKMATTER_KEYS,
-    BIBLIOGRAPHY_PREFIXES,
     CHAPTER_NUM_RE,
     CHAPTER_WORD_RE,
     DISCLAIMER_DETECT_KEYS,
@@ -41,7 +40,6 @@ from rules import (
     SECTION_TOP_ZONE,
     TITLE2_FILENAME,
     TITLE2_LABEL,
-    TITLE2_PAGE,
     TITLE_FILENAME,
     TITLE_LABEL,
     TITLE_MIN_SIZE,

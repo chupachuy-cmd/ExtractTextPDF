@@ -14,7 +14,6 @@ from acronyms import (
     build_glossary_html,
     find_unapproved_candidates,
     load_entries,
-    load_entry_records,
     tag_html,
     tag_html_files,
 )

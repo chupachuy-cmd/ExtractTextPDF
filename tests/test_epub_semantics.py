@@ -9,7 +9,6 @@ from epub_semantics import (
     allowed_terms,
     deprecated_terms,
     elements_for,
-    get_semantic,
     is_deprecated,
     replacement_for,
     requires_name,

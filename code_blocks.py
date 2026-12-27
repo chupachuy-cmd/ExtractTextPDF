@@ -386,7 +386,6 @@ def split_code_blocks(blocks: list[dict]) -> tuple[list[dict], list[dict]]:
         elif kept_lines:
             new_block = dict(block)
             new_block["lines"] = kept_lines
-            box = _bbox({"bbox": kept_lines[0].get("bbox")})
             boxes = [_bbox(line) for line in kept_lines if _bbox(line)]
             if boxes:
                 new_block["bbox"] = (

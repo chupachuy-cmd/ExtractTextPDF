@@ -413,7 +413,6 @@ def build_accessibility_profile(
 
 
 def _default_summary(features: list[dict], evidence: dict) -> str:
-    labels = [f["label"].lower() for f in features if f["status"] == "auto_verified"]
     parts = []
     if evidence.get("mathml"):
         parts.append("incluye matemáticas accesibles como MathML")

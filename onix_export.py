@@ -15,7 +15,6 @@ from pathlib import Path
 from lxml import etree
 
 from accessibility_profile import (
-    CODELIST_PATH,
     DESCRIPTION_REQUIRED,
     load_codelist_snapshot,
 )

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import io
+import os
 import stat
 import tempfile
 import unittest
@@ -90,6 +91,14 @@ class TestSafeZip(unittest.TestCase):
                 safe_zip.extract_zip_bytes(data)
         self.assertTrue(created)
         self.assertFalse(created[0].exists())
+
+    def test_cleanup_removes_temp_file(self):
+        fd, name = tempfile.mkstemp(suffix=".epub")
+        os.close(fd)
+        path = Path(name)
+        self.assertTrue(path.exists())
+        safe_zip.cleanup_temp_root(path)
+        self.assertFalse(path.exists())
 
 
 if __name__ == "__main__":

@@ -18,7 +18,6 @@ from normalizer import (
     _page_get_text,
     _render_figure,
     chapter_html,
-    detect_image_page,
 )
 
 ROOT = Path(__file__).resolve().parents[1]

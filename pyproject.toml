@@ -15,6 +15,7 @@ dependencies = [
   "pillow>=10,<13",
   "lxml>=5,<7",
   "lingua-language-detector>=2,<3",
+  "latex2mathml>=3.81",
 ]
 
 [project.optional-dependencies]

@@ -975,3 +975,14 @@ figure.codigo figcaption {
 	outline: 2px solid currentColor;
 	outline-offset: 2px;
 }
+
+.glosario .definicion {
+	display: block;
+	margin-top: .25rem;
+}
+
+.glosario .fuente {
+	display: block;
+	font-size: .9em;
+	font-style: italic;
+}

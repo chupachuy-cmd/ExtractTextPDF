@@ -1,0 +1,1443 @@
+{
+  "reviewed_at": "2026-12-27",
+  "reviewed_by": "curaduría editorial Fase 2 (revisión asistida)",
+  "count": 251,
+  "with_definition": 97,
+  "without_definition": 154,
+  "tiers": {
+    "acuerdo_fuentes": 37,
+    "curaduria_allow": 103,
+    "curaduria_resolve": 77,
+    "wikipedia_con_referencia": 34
+  },
+  "skipped": {
+    "conflicto_base_local": 199,
+    "deny": 12,
+    "estado_ambiguous": 500,
+    "estado_candidate": 31,
+    "estado_excluded": 11,
+    "estado_proposed": 1846
+  },
+  "local_conflicts": [
+    {
+      "sigla": "AA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "a aprender",
+      "expansion_externa": "Attribute Authority"
+    },
+    {
+      "sigla": "AC",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Análisis Conversacional",
+      "expansion_externa": "Access Control"
+    },
+    {
+      "sigla": "ACE",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "aprendizaje colaborativo por equipos",
+      "expansion_externa": "Access Control Entry"
+    },
+    {
+      "sigla": "ACM",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Análisis de Categorización de Membresía",
+      "expansion_externa": "Access Control Mechanism"
+    },
+    {
+      "sigla": "ADC",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Alfabetización Digital Crítica",
+      "expansion_externa": "application delivery controller"
+    },
+    {
+      "sigla": "ADHD",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Attention-Deficit/Hyperactivity Disorder",
+      "expansion_externa": "Attention-Deficit/Hyperactivity Disorder"
+    },
+    {
+      "sigla": "ADS",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Advanced Design System",
+      "expansion_externa": "Advanced Design System"
+    },
+    {
+      "sigla": "AE",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "aceites esenciales",
+      "expansion_externa": "Authenticated Encryption"
+    },
+    {
+      "sigla": "AF",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Análisis Funcional",
+      "expansion_externa": "Asset Framework"
+    },
+    {
+      "sigla": "AI",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Artificial Intelligence",
+      "expansion_externa": "Artificial Intelligence"
+    },
+    {
+      "sigla": "AMLO",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Andrés Manuel López Obrador",
+      "expansion_externa": "Andrés Manuel López Obrador"
+    },
+    {
+      "sigla": "AMM",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Asociación Médica Mundial",
+      "expansion_externa": "automated market maker"
+    },
+    {
+      "sigla": "ANUIES",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Asociación Nacional de Universidades e Instituciones de Educación Superior",
+      "expansion_externa": "Asociación Nacional de Universidades e Instituciones de Educación Superior"
+    },
+    {
+      "sigla": "AP",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "Aprendizaje permanente",
+      "expansion_externa": "Access Point"
+    },
+    {
+      "sigla": "APS",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Atención Primaria de Salud",
+      "expansion_externa": "Attribute Practice Statement"
+    },
+    {
+      "sigla": "AR",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Augmented Reality",
+      "expansion_externa": "augmented reality"
+    },
+    {
+      "sigla": "ASA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Aeropuertos y Servicios Auxiliares",
+      "expansion_externa": "Adaptive Security Appliance"
+    },
+    {
+      "sigla": "ASD",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Autism Spectrum Disorder",
+      "expansion_externa": "Autism Spectrum Disorder"
+    },
+    {
+      "sigla": "ASP",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Ausencia de sed prolongada",
+      "expansion_externa": "Active Server Pages"
+    },
+    {
+      "sigla": "BCD",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Binary-Coded Decimal",
+      "expansion_externa": "Binary-Coded Decimal"
+    },
+    {
+      "sigla": "BUAP",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Benemérita Universidad Autónoma de Puebla",
+      "expansion_externa": "Benemérita Universidad Autónoma de Puebla"
+    },
+    {
+      "sigla": "C.V",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Capital Variable",
+      "expansion_externa": "Capital Variable"
+    },
+    {
+      "sigla": "CA",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "Cuerpo Académico en Consolidación",
+      "expansion_externa": "Certificate Authority/Certificate Authorities"
+    },
+    {
+      "sigla": "CAE",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Coordinación de Atención a Estudiantes",
+      "expansion_externa": "National Centers of Academic Excellence in Cybersecurity"
+    },
+    {
+      "sigla": "CAM",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Centro de Atención Múltiple",
+      "expansion_externa": "Centro de Atención Múltiple"
+    },
+    {
+      "sigla": "CC",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "Cambio climático",
+      "expansion_externa": "Common Criteria for IT Security Evaluation"
+    },
+    {
+      "sigla": "CCB",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Coeficiente de Capital Básico",
+      "expansion_externa": "Change Control Board"
+    },
+    {
+      "sigla": "CCE",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Consejo Coordinador Empresarial",
+      "expansion_externa": "Consequence-Driven Cyber-Informed Engineering"
+    },
+    {
+      "sigla": "CD",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "Competencia Digital",
+      "expansion_externa": "Compact Disc"
+    },
+    {
+      "sigla": "CDMX",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Ciudad de México",
+      "expansion_externa": "Ciudad de México"
+    },
+    {
+      "sigla": "CE",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "clock enable",
+      "expansion_externa": "Cryptographic Erase"
+    },
+    {
+      "sigla": "CEPAL",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Comisión Económica para América Latina y el Caribe",
+      "expansion_externa": "Comisión Económica para América Latina y el Caribe"
+    },
+    {
+      "sigla": "CIMA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Centro de Investigación en Micología Aplicada",
+      "expansion_externa": "COMSEC Incident Monitoring Activity"
+    },
+    {
+      "sigla": "CMC",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Competencia matemática y competencias básicas en ciencia y tecnología",
+      "expansion_externa": "Chassis Management Controller"
+    },
+    {
+      "sigla": "CORDIC",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "COordinate Rotation DIgital Computer",
+      "expansion_externa": "COordinate Rotation DIgital Computer"
+    },
+    {
+      "sigla": "COSO",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Committee of Sponsoring Organizations of the Treadway Commission",
+      "expansion_externa": "Committee of Sponsoring Organizations of the Treadway Commission"
+    },
+    {
+      "sigla": "COVID-19",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "enfermedad por coronavirus 2019",
+      "expansion_externa": "enfermedad por coronavirus 2019"
+    },
+    {
+      "sigla": "CS",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Citrate Synthase",
+      "expansion_externa": "Ciphertext Stealing"
+    },
+    {
+      "sigla": "CSC",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Competencias sociales y cívicas",
+      "expansion_externa": "Critical Security Control"
+    },
+    {
+      "sigla": "CSN",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Conducta social negativa",
+      "expansion_externa": "Central Service Node"
+    },
+    {
+      "sigla": "CSR",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "corporate social responsibility",
+      "expansion_externa": "Certificate Signing Request"
+    },
+    {
+      "sigla": "CT",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Confort térmico",
+      "expansion_externa": "Computed Tomography"
+    },
+    {
+      "sigla": "CTE",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "Consejo Técnico Escolar",
+      "expansion_externa": "Cardholder to External System"
+    },
+    {
+      "sigla": "CTI",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Ciencia, Tecnología e Innovación",
+      "expansion_externa": "Cyber Threat Intelligence"
+    },
+    {
+      "sigla": "CTR",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "control en tiempo real",
+      "expansion_externa": "Counter Mode"
+    },
+    {
+      "sigla": "CVC",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "Coeficiente de Validez de Contenido",
+      "expansion_externa": "Card Verifiable Certificate"
+    },
+    {
+      "sigla": "DN",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Descarga nasal",
+      "expansion_externa": "Distinguished Name"
+    },
+    {
+      "sigla": "DOF",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Diario Oficial de la Federación",
+      "expansion_externa": "Diario Oficial de la Federación"
+    },
+    {
+      "sigla": "DP",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "despersonalización en el trato personal",
+      "expansion_externa": "digital policy"
+    },
+    {
+      "sigla": "DSM",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Diagnostic and Statistical Manual of Mental Disorders",
+      "expansion_externa": "Diagnostic and Statistical Manual of Mental Disorders"
+    },
+    {
+      "sigla": "DSM-5",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition",
+      "expansion_externa": "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition"
+    },
+    {
+      "sigla": "DUA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "diseño universal para el aprendizaje",
+      "expansion_externa": "Data Use Agreement"
+    },
+    {
+      "sigla": "EAT",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "estrategia de acompañamiento técnico",
+      "expansion_externa": "Entity Attestation Token"
+    },
+    {
+      "sigla": "EC",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Expresión de otras conductas",
+      "expansion_externa": "Elliptic Curve"
+    },
+    {
+      "sigla": "ECA",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Escuela de Ciencias Agrarias",
+      "expansion_externa": "Escuela de Ciencias Agrarias"
+    },
+    {
+      "sigla": "ECM",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Electronic Control Module",
+      "expansion_externa": "Endpoint Configuration Manager"
+    },
+    {
+      "sigla": "EE",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "educación emprendedora",
+      "expansion_externa": "End-Entity"
+    },
+    {
+      "sigla": "EEA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "European Environmental Agency",
+      "expansion_externa": "European Economic Area"
+    },
+    {
+      "sigla": "EM",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "algunas soluciones son necesarios varios pasos de minimización de energía",
+      "expansion_externa": "Element Manager"
+    },
+    {
+      "sigla": "ENPEM",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Escuelas Normales Públicas del Estado de México",
+      "expansion_externa": "Escuelas Normales Públicas del Estado de México"
+    },
+    {
+      "sigla": "ENT",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Escuela Normal de Tecámac",
+      "expansion_externa": "Escuela Normal de Tecámac"
+    },
+    {
+      "sigla": "EPA",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "Environmental Protection Agency",
+      "expansion_externa": "Environmental Protection Agency"
+    },
+    {
+      "sigla": "ESD",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Education for Sustainable Development",
+      "expansion_externa": "Emergency Shutdown"
+    },
+    {
+      "sigla": "ESG",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "environmental, social, and governance",
+      "expansion_externa": "Edge Services Gateway"
+    },
+    {
+      "sigla": "ESP",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "English for Specific purposes",
+      "expansion_externa": "EFI System Partition Storage"
+    },
+    {
+      "sigla": "ETC",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "electron transport chain",
+      "expansion_externa": "Ethereum Classic"
+    },
+    {
+      "sigla": "EV",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "electric vehicle",
+      "expansion_externa": "Expected Value"
+    },
+    {
+      "sigla": "FAO",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Food and Agriculture Organization of the United Nations",
+      "expansion_externa": "Food and Agriculture Organization of the United Nations"
+    },
+    {
+      "sigla": "FCC",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Fluid Catalytic Cracking",
+      "expansion_externa": "Federal Communications Commission"
+    },
+    {
+      "sigla": "FCE",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Fondo de Cultura Económica",
+      "expansion_externa": "Fondo de Cultura Económica"
+    },
+    {
+      "sigla": "FF",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "flip-flop",
+      "expansion_externa": "flip-flop"
+    },
+    {
+      "sigla": "FFT",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Fast Fourier Transform",
+      "expansion_externa": "Fast Fourier Transform"
+    },
+    {
+      "sigla": "FIR",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Finite Impulse Response",
+      "expansion_externa": "Finite Impulse Response"
+    },
+    {
+      "sigla": "FM",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Facilidad de movimiento",
+      "expansion_externa": "Frequency Modulation"
+    },
+    {
+      "sigla": "FSM",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Finite State Machine",
+      "expansion_externa": "Finite State Machine"
+    },
+    {
+      "sigla": "GDPR",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "General Data Protection Regulation",
+      "expansion_externa": "General Data Protection Regulation"
+    },
+    {
+      "sigla": "GNSS",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "global navigation satellite system",
+      "expansion_externa": "Global Navigation Satellite System"
+    },
+    {
+      "sigla": "GR",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Gestión del Riesgo",
+      "expansion_externa": "Graceful Restart"
+    },
+    {
+      "sigla": "HA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Hi + Cj + Ak +",
+      "expansion_externa": "High Availability"
+    },
+    {
+      "sigla": "HAU",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Huerto Agroecológico Universitario",
+      "expansion_externa": "Huerto Agroecológico Universitario"
+    },
+    {
+      "sigla": "HENO",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Huerto Etnoecológico de Narrativas y Observación",
+      "expansion_externa": "Huerto Etnoecológico de Narrativas y Observación"
+    },
+    {
+      "sigla": "HF",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Hartree Fock",
+      "expansion_externa": "High Frequency"
+    },
+    {
+      "sigla": "I2C",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Inter-Integrated Circuit",
+      "expansion_externa": "Inter-Integrated Circuit"
+    },
+    {
+      "sigla": "IA",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Inteligencia Artificial",
+      "expansion_externa": "Inteligencia Artificial"
+    },
+    {
+      "sigla": "IAG",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Inteligencia Artificial Generativa",
+      "expansion_externa": "Inteligencia Artificial Generativa"
+    },
+    {
+      "sigla": "IC",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "Ingeniería Civil",
+      "expansion_externa": "Intelligence Community"
+    },
+    {
+      "sigla": "ICD",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Índice de Competencias digitales",
+      "expansion_externa": "Intelligence Community Directive"
+    },
+    {
+      "sigla": "ICU",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "islas de calor urbanas",
+      "expansion_externa": "Interface Configuration Utility"
+    },
+    {
+      "sigla": "IDF",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "International Diabetes Federation",
+      "expansion_externa": "Intermediate distribution frame"
+    },
+    {
+      "sigla": "IEEE",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Institute of Electrical and Electronics Engineers",
+      "expansion_externa": "Institute of Electrical and Electronics Engineers"
+    },
+    {
+      "sigla": "IES",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Instituciones de Educación Superior",
+      "expansion_externa": "Instituciones de Educación Superior"
+    },
+    {
+      "sigla": "IIR",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Infinite Impulse Response",
+      "expansion_externa": "Infinite Impulse Response"
+    },
+    {
+      "sigla": "IIS",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Instituto de investigaciones Sociales",
+      "expansion_externa": "Internet Information Server"
+    },
+    {
+      "sigla": "IM",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Ingeniería Mecatrónica",
+      "expansion_externa": "Identity Manager"
+    },
+    {
+      "sigla": "INEGI",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Instituto Nacional de Estadística y Geografía",
+      "expansion_externa": "Instituto Nacional de Estadística y Geografía"
+    },
+    {
+      "sigla": "IPA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "International Psycho-analytical Association",
+      "expansion_externa": "Initial Privacy Assessment"
+    },
+    {
+      "sigla": "IPN",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Instituto Politécnico Nacional",
+      "expansion_externa": "Instituto Politécnico Nacional"
+    },
+    {
+      "sigla": "ISA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Ingeniería en Sistemas Automotrices",
+      "expansion_externa": "The International Society of Automation"
+    },
+    {
+      "sigla": "ISC",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Ingeniería en Sistemas Computacionales",
+      "expansion_externa": "Internet Systems Consortium"
+    },
+    {
+      "sigla": "ISO",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Organización Internacional de Normalización",
+      "expansion_externa": "Organización Internacional de Normalización"
+    },
+    {
+      "sigla": "ITESO",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Instituto Tecnológico y de Estudios Superiores de Occidente",
+      "expansion_externa": "Instituto Tecnológico y de Estudios Superiores de Occidente"
+    },
+    {
+      "sigla": "ITS",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Infecciones de transmisión sexual",
+      "expansion_externa": "Internal Trusted Storage"
+    },
+    {
+      "sigla": "IVA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "impuesto al valor agregado",
+      "expansion_externa": "Intelligent Virtual Assistant"
+    },
+    {
+      "sigla": "LEP",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Licenciatura en Educación Primaria",
+      "expansion_externa": "Licenciatura en Educación Primaria"
+    },
+    {
+      "sigla": "LMS",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Learning Management System",
+      "expansion_externa": "Learning Management System"
+    },
+    {
+      "sigla": "LP",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "licuado de petróleo",
+      "expansion_externa": "Local Preference"
+    },
+    {
+      "sigla": "LTE",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Ley de Transición Energética",
+      "expansion_externa": "Long Term Evolution"
+    },
+    {
+      "sigla": "MA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Medianamente adecuado",
+      "expansion_externa": "Major Application"
+    },
+    {
+      "sigla": "MATSA",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Maestría en Agroecología, Territorio y Soberanía Alimentaria",
+      "expansion_externa": "Maestría en Agroecología, Territorio y Soberanía Alimentaria"
+    },
+    {
+      "sigla": "MIPCE",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Maestría en Interculturalidad para la Paz y los Conflictos Escolares",
+      "expansion_externa": "Maestría en Interculturalidad para la Paz y los Conflictos Escolares"
+    },
+    {
+      "sigla": "MIPYMES",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Micro, Pequeñas y Medianas Empresas",
+      "expansion_externa": "Micro, Pequeñas y Medianas Empresas"
+    },
+    {
+      "sigla": "MME",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Maestría en Matemática Educativa",
+      "expansion_externa": "Mobility Management Entity"
+    },
+    {
+      "sigla": "MS",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "medio superior",
+      "expansion_externa": "Measured Service"
+    },
+    {
+      "sigla": "NASA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "National Aeronautics and Space Administration",
+      "expansion_externa": "National Aeronautics and Space Administration"
+    },
+    {
+      "sigla": "NCBI",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "National Center for Biotechnology Information",
+      "expansion_externa": "National Center for Biotechnology Information"
+    },
+    {
+      "sigla": "NEM",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Nueva Escuela Mexicana",
+      "expansion_externa": "Nueva Escuela Mexicana"
+    },
+    {
+      "sigla": "OCDE",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Organización para la Cooperación y el Desarrollo Económicos",
+      "expansion_externa": "Organización para la Cooperación y el Desarrollo Económicos"
+    },
+    {
+      "sigla": "ODM",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Objetivos de Desarrollo del Milenio",
+      "expansion_externa": "Original Design Manufacturer"
+    },
+    {
+      "sigla": "ODS",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Objetivos de Desarrollo Sostenible",
+      "expansion_externa": "Objetivos de Desarrollo Sostenible"
+    },
+    {
+      "sigla": "OECD",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Organisation for Economic Co-operation and Development",
+      "expansion_externa": "Organisation for Economic Co-operation and Development"
+    },
+    {
+      "sigla": "OMS",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Organización Mundial de la Salud",
+      "expansion_externa": "Organización Mundial de la Salud"
+    },
+    {
+      "sigla": "ONU",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Organización de las Naciones Unidas",
+      "expansion_externa": "Organización de las Naciones Unidas"
+    },
+    {
+      "sigla": "ORA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Orquestadores de redes de aprendizaje",
+      "expansion_externa": "Organizational Registration Authority"
+    },
+    {
+      "sigla": "OT",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Ordenamiento Territorial",
+      "expansion_externa": "Operations Technology"
+    },
+    {
+      "sigla": "PA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Phthalic anhydride",
+      "expansion_externa": "Palo Alto Networks"
+    },
+    {
+      "sigla": "PAM",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Personas Adultas Mayores. PPB_PDP-Programa Pensión",
+      "expansion_externa": "Privileged Access Management"
+    },
+    {
+      "sigla": "PAN",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Proceso de Atención Nutricional",
+      "expansion_externa": "Personal Area Network"
+    },
+    {
+      "sigla": "PC",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "pensamiento crítico",
+      "expansion_externa": "Personal Computer"
+    },
+    {
+      "sigla": "PCC",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Puntos cuánticos de carbono",
+      "expansion_externa": "Payload Control Center"
+    },
+    {
+      "sigla": "PDA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Procesos de Desarrollo de Aprendizaje",
+      "expansion_externa": "Personal Digital Assistant"
+    },
+    {
+      "sigla": "PDU",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Plan de De sarrollo Urbano",
+      "expansion_externa": "Protocol data unit"
+    },
+    {
+      "sigla": "PED",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Plan Estatal de Desarrollo",
+      "expansion_externa": "Personal Information Number Entry Device"
+    },
+    {
+      "sigla": "PES",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "PhiladelPhia Energy Solutions",
+      "expansion_externa": "IEEE Power & Energy Society"
+    },
+    {
+      "sigla": "PIB",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Producto Interno Bruto",
+      "expansion_externa": "Producto Interno Bruto"
+    },
+    {
+      "sigla": "PIN",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Producto interno neto",
+      "expansion_externa": "Personal Identification Number"
+    },
+    {
+      "sigla": "PMA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Países Menos Adelantados",
+      "expansion_externa": "President’s Management Agenda"
+    },
+    {
+      "sigla": "POSE",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Programa de Seguimiento de Egresados",
+      "expansion_externa": "Palm Operating System Emulator"
+    },
+    {
+      "sigla": "PPP",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Método Pariser-Parr-Pople",
+      "expansion_externa": "Point-to-Point Protocol"
+    },
+    {
+      "sigla": "PRODEP",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Programa para el Desarrollo Profesional Docente",
+      "expansion_externa": "Programa para el Desarrollo Profesional Docente"
+    },
+    {
+      "sigla": "PROFEPA",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Procuraduría Federal de Protección al Ambiente",
+      "expansion_externa": "Procuraduría Federal de Protección al Ambiente"
+    },
+    {
+      "sigla": "PSA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Peugeot Société Anonyme",
+      "expansion_externa": "Platform Security Architecture"
+    },
+    {
+      "sigla": "PSS",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "perceived stress sca le",
+      "expansion_externa": "Process Safety Shutdown"
+    },
+    {
+      "sigla": "PWM",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "modulación por ancho de pulso",
+      "expansion_externa": "modulación por ancho de pulso"
+    },
+    {
+      "sigla": "RA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Realidad aumentada",
+      "expansion_externa": "Risk Assessment"
+    },
+    {
+      "sigla": "RAM",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Random-Access Memory",
+      "expansion_externa": "Random-Access Memory"
+    },
+    {
+      "sigla": "RAN",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Registro Agrario Nacional",
+      "expansion_externa": "Radio Access Network"
+    },
+    {
+      "sigla": "RC",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "resistor-capacitor",
+      "expansion_externa": "Recover"
+    },
+    {
+      "sigla": "RF",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "radiofrecuencia",
+      "expansion_externa": "radiofrecuencia"
+    },
+    {
+      "sigla": "RME",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Residuos de manejo especial",
+      "expansion_externa": "Realm Management Extension"
+    },
+    {
+      "sigla": "RMP",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "relación médico-paciente",
+      "expansion_externa": "Risk Management Process"
+    },
+    {
+      "sigla": "ROE",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "Relación de onda estacionaria",
+      "expansion_externa": "Rules of Engagement"
+    },
+    {
+      "sigla": "ROM",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Read-Only Memory",
+      "expansion_externa": "Read-Only Memory"
+    },
+    {
+      "sigla": "RP",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "Residuos peligrosos",
+      "expansion_externa": "Resolvable Private Address"
+    },
+    {
+      "sigla": "RS",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Representaciones Sociales",
+      "expansion_externa": "Resource Server"
+    },
+    {
+      "sigla": "RSN",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Redes Semánticas Naturales",
+      "expansion_externa": "Robust Security Network"
+    },
+    {
+      "sigla": "RTL",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Register-Transfer Level",
+      "expansion_externa": "Register-Transfer Level"
+    },
+    {
+      "sigla": "S.A",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Sociedad Anónima",
+      "expansion_externa": "Sociedad Anónima"
+    },
+    {
+      "sigla": "SARS",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "síndrome respiratorio agudo grave",
+      "expansion_externa": "síndrome respiratorio agudo grave"
+    },
+    {
+      "sigla": "SAS",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Statistical Analysis System",
+      "expansion_externa": "Serial Attached SCSI"
+    },
+    {
+      "sigla": "SB",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Sustainable Behaviors",
+      "expansion_externa": "UEFI Secure Boot"
+    },
+    {
+      "sigla": "SC",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Suma de Cuadrados",
+      "expansion_externa": "Suma de Cuadrados"
+    },
+    {
+      "sigla": "SECIHTI",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
+      "expansion_externa": "Secretaría de Ciencia, Humanidades, Tecnología e Innovación"
+    },
+    {
+      "sigla": "SEL",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Single Environmental License",
+      "expansion_externa": "Secure Exception Level"
+    },
+    {
+      "sigla": "SEMARNAT",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Secretaría de Medio Ambiente y Recursos Naturales",
+      "expansion_externa": "Secretaría de Medio Ambiente y Recursos Naturales"
+    },
+    {
+      "sigla": "SEP",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Secretaría de Educación Pública",
+      "expansion_externa": "Secretaría de Educación Pública"
+    },
+    {
+      "sigla": "SEV",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Secretaría de Educación de Veracruz",
+      "expansion_externa": "Secured Encrypted Virtualization"
+    },
+    {
+      "sigla": "SGC",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Sistema de Gestión de la Calidad",
+      "expansion_externa": "Sistema de Gestión de la Calidad"
+    },
+    {
+      "sigla": "SIG",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Sistemas de Información Geográfica",
+      "expansion_externa": "Special Interest Group"
+    },
+    {
+      "sigla": "SIP",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Secretaría de Investigación y Posgrado",
+      "expansion_externa": "Session Initiation Protocol"
+    },
+    {
+      "sigla": "SNII",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Sistema Nacional de Investigadoras e Investigadores",
+      "expansion_externa": "Sistema Nacional de Investigadoras e Investigadores"
+    },
+    {
+      "sigla": "SNR",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Signal-to-Noise Ratio",
+      "expansion_externa": "Signal-to-Noise Ratio"
+    },
+    {
+      "sigla": "SPD",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "social product development",
+      "expansion_externa": "Space Policy Directive"
+    },
+    {
+      "sigla": "SPI",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Serial Peripheral Interface",
+      "expansion_externa": "Serial Peripheral Interface"
+    },
+    {
+      "sigla": "SPSS",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Statistical Package for the Social Sciences",
+      "expansion_externa": "Statistical Package for the Social Sciences"
+    },
+    {
+      "sigla": "SRA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Sistemas de recirculación acuícola",
+      "expansion_externa": "Sequence Read Archive"
+    },
+    {
+      "sigla": "SSP",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Secretaría de Seguridad Pública",
+      "expansion_externa": "System Security Plan"
+    },
+    {
+      "sigla": "TC",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "transferencia de conocimiento",
+      "expansion_externa": "Technical Committee"
+    },
+    {
+      "sigla": "TDA-A",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Trastorno por Déficit de Atención en Adultos",
+      "expansion_externa": "Trastorno por Déficit de Atención en Adultos"
+    },
+    {
+      "sigla": "TDAH",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Trastorno por Déficit de Atención con Hiperactividad",
+      "expansion_externa": "Trastorno por Déficit de Atención con Hiperactividad"
+    },
+    {
+      "sigla": "TEA",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Trastorno del Espectro Autista",
+      "expansion_externa": "Trastorno del Espectro Autista"
+    },
+    {
+      "sigla": "TIC",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Tecnologías de la Información y la Comunicación",
+      "expansion_externa": "Tecnologías de la Información y la Comunicación"
+    },
+    {
+      "sigla": "TS",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Transformación Sindical",
+      "expansion_externa": "Technical Specification"
+    },
+    {
+      "sigla": "UACH",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Universidad Autónoma Chapingo",
+      "expansion_externa": "Universidad Autónoma Chapingo"
+    },
+    {
+      "sigla": "UAM",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Universidad Autónoma Metropolitana",
+      "expansion_externa": "Universidad Autónoma Metropolitana"
+    },
+    {
+      "sigla": "UANL",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Universidad Autónoma de Nuevo León",
+      "expansion_externa": "Universidad Autónoma de Nuevo León"
+    },
+    {
+      "sigla": "UAQ",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Universidad Autónoma de Querétaro",
+      "expansion_externa": "Universidad Autónoma de Querétaro"
+    },
+    {
+      "sigla": "UART",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Universal Asynchronous Receiver-Transmitter",
+      "expansion_externa": "Universal Asynchronous Receiver-Transmitter"
+    },
+    {
+      "sigla": "UE",
+      "capa": "global.json",
+      "estado_local": "ambiguous",
+      "expansion_local": "Unión Europea",
+      "expansion_externa": "User Equipment"
+    },
+    {
+      "sigla": "UNAM",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Universidad Nacional Autónoma de México",
+      "expansion_externa": "Universidad Nacional Autónoma de México"
+    },
+    {
+      "sigla": "UNESCO",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura",
+      "expansion_externa": "Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura"
+    },
+    {
+      "sigla": "UNRC",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Universidad Nacional Rosario Castellanos",
+      "expansion_externa": "Universidad Nacional Rosario Castellanos"
+    },
+    {
+      "sigla": "USAER",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Unidad de Servicio de Apoyo a la Educación Regular",
+      "expansion_externa": "Unidad de Servicio de Apoyo a la Educación Regular"
+    },
+    {
+      "sigla": "UV",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Universidad Veracruzana",
+      "expansion_externa": "Universidad Veracruzana"
+    },
+    {
+      "sigla": "VA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "voluntades anticipadas",
+      "expansion_externa": "Department of Veterans Affairs"
+    },
+    {
+      "sigla": "VC",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Visión Cero",
+      "expansion_externa": "Validating Cache"
+    },
+    {
+      "sigla": "VHDL",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "VHSIC Hardware Description Language",
+      "expansion_externa": "VHSIC Hardware Description Language"
+    },
+    {
+      "sigla": "VNA",
+      "capa": "global.json",
+      "estado_local": "approved",
+      "expansion_local": "Vector Network Analyzer",
+      "expansion_externa": "Vector Network Analyzer"
+    },
+    {
+      "sigla": "VR",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "Virtual Reality",
+      "expansion_externa": "virtual reality"
+    },
+    {
+      "sigla": "WPA",
+      "capa": "global.json",
+      "estado_local": "proposed",
+      "expansion_local": "World Psychiatric Association",
+      "expansion_externa": "Wi-Fi Protected Access"
+    }
+  ],
+  "editorial_allow": 104,
+  "editorial_resolve": 81,
+  "editorial_deny": 12,
+  "index_counts": {
+    "ambiguous": 630,
+    "approved": 123,
+    "candidate": 31,
+    "excluded": 11,
+    "proposed": 2055
+  },
+  "attribution": "Wikipedia contributors, \"List of information technology initialisms\", Wikipedia, The Free Encyclopedia, oldid 1385907925, CC BY-SA 4.0",
+  "report": {
+    "tiers": {
+      "acuerdo_fuentes": 37,
+      "curaduria_allow": 103,
+      "curaduria_resolve": 77,
+      "wikipedia_con_referencia": 34
+    },
+    "skipped": {
+      "conflicto_base_local": 199,
+      "deny": 12,
+      "estado_ambiguous": 500,
+      "estado_candidate": 31,
+      "estado_excluded": 11,
+      "estado_proposed": 1846
+    }
+  }
+}

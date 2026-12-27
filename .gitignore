@@ -20,11 +20,26 @@ cc448/
 cc440_math_pilot/
 cc448_abbr/
 
+# Reportes generados en la raíz (no versionar)
+/auditoria_bibliografia*.jsonl
+/auditoria_bibliografia_*.csv
+/inventario_*.jsonl
+/laminas_reporte.csv
+/laminas_reporte.json
+/math_candidates.csv
+/math_candidates.json
+/recheck_falsos.jsonl
+/secciones_reporte.csv
+/secciones_reporte.json
+
 # Documentos fuente y reportes (no versionar)
 *.pdf
 *.PDF
 ccpdfs/
 *.md
+!README.md
+!PLAN_AUDITORIA_EPUB.md
+!PROJECT-CONTEXT.md
 auditoria_bibliografia_detalle.csv
 auditoria_bibliografia_resumen.csv
 toc.xhtml
@@ -33,5 +48,12 @@ toc.xhtml
 Thumbs.db
 .DS_Store
 
-# Workflows locales (no versionar)
-.github/workflows/
+# Workflows locales (no versionar; sí se versiona el CI)
+.github/workflows/*
+!.github/workflows/ci.yml
+
+# Herramientas locales descargadas (no versionar)
+epubcheck-*/
+
+# Cache bruto de fuentes externas de siglas (se regenera con scripts/import_acronym_sources.py)
+acronyms/sources/raw/

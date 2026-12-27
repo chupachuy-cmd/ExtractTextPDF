@@ -1400,7 +1400,7 @@ def build_toc_xhtml(book: BookInfo) -> str:
 
     nav = etree.Element(
         XHTML + "nav",
-        {"id": "toc", "role": "doc-toc", "aria-labelledby": "toc-title"},
+        {"id": "toc", "role": "doc-toc"},
     )
     nav.set(EPUB + "type", "toc")
     h1 = etree.SubElement(nav, XHTML + "h1", {"id": "toc-title"})

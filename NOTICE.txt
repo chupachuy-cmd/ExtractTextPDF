@@ -1,0 +1,43 @@
+AVISOS DE TERCEROS / THIRD-PARTY NOTICES
+========================================
+
+Este repositorio incluye índices derivados de las siguientes fuentes externas
+para la base de siglas y el glosario EPUB. Los archivos generados conservan su
+procedencia (lock, atribución y fuentes por entrada).
+
+1. NIST Computer Security Resource Center (CSRC) — Glossary
+------------------------------------------------------------
+Fuente:          https://csrc.nist.gov/glossary
+Export usado:    https://csrc.nist.gov/csrc/media/glossary/glossary-export.zip
+Metadatos:       https://csrc.nist.gov/csrc/media/glossary/glossary-export.meta
+Archivos:        acronyms/sources/nist-csrc.lock.json
+                 acronyms/nist/glossary.json
+                 acronyms/nist/acronyms.json
+                 acronyms/external/acronyms_index.json
+                 acronyms/domains/nist-csrc.json
+
+El propio glosario del NIST indica que es una agregación de términos y
+definiciones de sus publicaciones (NIST SP, FIPS, NISTIR, CNSSI 4009) y pide
+citar la publicación fuente, no la página web del glosario:
+"Cite the source publication, not this website."
+Cada entrada de nuestros archivos conserva sus fuentes y enlaces cuando el
+export los proporciona. Para antecedentes del glosario:
+NISTIR 7298 Rev. 3 — https://doi.org/10.6028/NIST.IR.7298r3
+
+2. Wikipedia — "List of information technology initialisms"
+-------------------------------------------------------------
+Fuente:      https://en.wikipedia.org/wiki/List_of_information_technology_initialisms
+Revisión:    oldid 1385907925 (fijada en acronyms/sources/wikipedia-it.lock.json)
+Licencia:    Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+Licencia URL: https://creativecommons.org/licenses/by-sa/4.0/
+Atribución:  Wikipedia contributors, "List of information technology initialisms",
+             Wikipedia, The Free Encyclopedia, oldid 1385907925, CC BY-SA 4.0
+Archivos:    acronyms/sources/wikipedia-it.lock.json
+             acronyms/wiki/initialisms.json
+             entradas derivadas en acronyms/external/acronyms_index.json y
+             acronyms/domains/nist-csrc.json (bloque "attribution")
+
+Las adaptaciones de la tabla de Wikipedia deben mantener esta atribución y la
+misma licencia CC BY-SA 4.0. Al actualizar la fuente con
+scripts/refresh_acronym_sources.py, el lock guarda la nueva revisión y la
+atribución se regenera automáticamente.

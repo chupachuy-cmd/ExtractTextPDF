@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "source": "nist-csrc",
+  "url": "https://csrc.nist.gov/csrc/media/glossary/glossary-export.zip",
+  "meta_url": "https://csrc.nist.gov/csrc/media/glossary/glossary-export.meta",
+  "fetched_at": "2026-12-27T03:09:53+00:00",
+  "last_modified": "2026-12-26T23:03:46.9520970-05:00",
+  "sha256": "bc2a9dc2eb325d195cf3160d2eeddce81d2847256a7ef85f0afd74e5f882bf4a",
+  "zip_size": 760906,
+  "json_size": 4893287,
+  "json_sha256": "bc2a9dc2eb325d195cf3160d2eeddce81d2847256a7ef85f0afd74e5f882bf4a",
+  "total_records": 9149,
+  "citation_policy": "Citar la publicación fuente (NIST SP/FIPS/CNSSI), no la web del glosario.",
+  "attribution": "NIST Computer Security Resource Center (CSRC) Glossary — https://csrc.nist.gov/glossary"
+}

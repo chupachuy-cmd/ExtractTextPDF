@@ -356,6 +356,31 @@ def get_used_entries(used_keys, entries: dict[str, str]) -> list[str]:
     return [key for key in sorted(set(used_keys), key=lambda k: k.casefold()) if key in entries]
 
 
+def _glossary_definition(record: dict) -> tuple[str, list[str]]:
+    """Devuelve ``(texto, fuentes)`` de la definición del registro, si existe."""
+    raw = record.get("definition")
+    if isinstance(raw, dict):
+        text = re.sub(r"\s+", " ", str(raw.get("text") or "")).strip()
+        raw_sources = raw.get("sources") or []
+    elif isinstance(raw, str):
+        text = re.sub(r"\s+", " ", raw).strip()
+        raw_sources = record.get("definition_sources") or []
+    else:
+        return "", []
+    sources: list[str] = []
+    for source in raw_sources:
+        if isinstance(source, dict):
+            label = str(source.get("text") or "")
+        else:
+            label = str(source)
+        label = re.sub(r"\s+", " ", label).strip()
+        if label and label not in sources:
+            sources.append(label)
+        if len(sources) >= 3:
+            break
+    return text, sources
+
+
 def build_glossary_html(
     entries: dict[str, str],
     used_keys,
@@ -417,9 +442,28 @@ def build_glossary_html(
                 _html_escape(key),
             )
         )
-        lines.append(
-            "<dd%s>%s</dd>" % (lang_attr, _html_escape(expansion))
-        )
+        definition_text, definition_sources = _glossary_definition(record)
+        if definition_text:
+            detail = [
+                '<span class="definicion">%s</span>'
+                % _html_escape(definition_text)
+            ]
+            if definition_sources:
+                detail.append(
+                    '<span class="fuente">%s: %s</span>'
+                    % (
+                        _html_escape(ui_label(base_lang, "glossary_source")),
+                        _html_escape("; ".join(definition_sources)),
+                    )
+                )
+            lines.append(
+                "<dd%s>%s %s</dd>"
+                % (lang_attr, _html_escape(expansion), " ".join(detail))
+            )
+        else:
+            lines.append(
+                "<dd%s>%s</dd>" % (lang_attr, _html_escape(expansion))
+            )
     lines += [
         "</dl>",
         "</section>",

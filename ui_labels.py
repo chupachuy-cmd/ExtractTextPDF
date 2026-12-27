@@ -19,6 +19,7 @@ LABELS: dict[str, dict[str, str]] = {
         "work": "Obra",
         "glossary": "Glosario",
         "glossary_title": "Siglas y abreviaturas",
+        "glossary_source": "Fuente",
         "table": "Tabla",
     },
     "en": {
@@ -31,6 +32,7 @@ LABELS: dict[str, dict[str, str]] = {
         "work": "Work",
         "glossary": "Glossary",
         "glossary_title": "Abbreviations",
+        "glossary_source": "Source",
         "table": "Table",
     },
     "fr": {
@@ -43,6 +45,7 @@ LABELS: dict[str, dict[str, str]] = {
         "work": "Ouvrage",
         "glossary": "Glossaire",
         "glossary_title": "Sigles et abréviations",
+        "glossary_source": "Source",
         "table": "Tableau",
     },
     "it": {
@@ -55,6 +58,7 @@ LABELS: dict[str, dict[str, str]] = {
         "work": "Opera",
         "glossary": "Glossario",
         "glossary_title": "Sigle e abbreviazioni",
+        "glossary_source": "Fonte",
         "table": "Tabella",
     },
     "pt": {
@@ -67,6 +71,7 @@ LABELS: dict[str, dict[str, str]] = {
         "work": "Obra",
         "glossary": "Glossário",
         "glossary_title": "Siglas e abreviaturas",
+        "glossary_source": "Fonte",
         "table": "Tabela",
     },
     "de": {
@@ -79,6 +84,7 @@ LABELS: dict[str, dict[str, str]] = {
         "work": "Werk",
         "glossary": "Glossar",
         "glossary_title": "Abkürzungen",
+        "glossary_source": "Quelle",
         "table": "Tabelle",
     },
     "ca": {
@@ -91,6 +97,7 @@ LABELS: dict[str, dict[str, str]] = {
         "work": "Obra",
         "glossary": "Glossari",
         "glossary_title": "Sigles i abreviatures",
+        "glossary_source": "Font",
         "table": "Taula",
     },
 }

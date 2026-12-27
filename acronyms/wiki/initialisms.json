@@ -1,0 +1,6178 @@
+{
+  "schema": 1,
+  "source": "wikipedia-it",
+  "generated_at": "2026-12-27T03:10:40+00:00",
+  "generated_by": "scripts/import_acronym_sources.py",
+  "lock": {
+    "schema": 1,
+    "source": "wikipedia-it",
+    "page": "List of information technology initialisms",
+    "pageid": 28499702,
+    "revid": 1385907925,
+    "oldid_url": "https://en.wikipedia.org/w/index.php?oldid=1385907925",
+    "permalink": "https://en.wikipedia.org/wiki/List_of_information_technology_initialisms?oldid=1385907925",
+    "fetched_at": "2026-12-27T03:09:33+00:00",
+    "wikitext_size": 24940,
+    "wikitext_sha256": "ccd0a99495ce43500294599b075bd54d3e00f96f2cc54b8e5f69513a35ae896a",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors, \"List of information technology initialisms\", Wikipedia, The Free Encyclopedia, oldid 1385907925, CC BY-SA 4.0"
+  },
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Wikipedia contributors, \"List of information technology initialisms\", Wikipedia, The Free Encyclopedia, oldid 1385907925, CC BY-SA 4.0",
+  "count": 162,
+  "stats": {
+    "rows": 163,
+    "rows_used": 163,
+    "skipped": 0,
+    "unique": 162,
+    "obsolete": 5,
+    "excluded": 12
+  },
+  "entries": {
+    "ACK": {
+      "key": "ACK",
+      "abbr_raw": "ACK",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Transport and other layers",
+      "reference_text": "TCP/IP, for example. RFC 793",
+      "references": [
+        "TCP/IP, for example. RFC 793"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Acknowledgement",
+          "normalized": "acknowledgement",
+          "variants": [
+            "Acknowledgement"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Acknowledgement",
+              "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "ACL": {
+      "key": "ACL",
+      "abbr_raw": "ACL",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Security, application layer",
+      "reference_text": "Access control list, Cisco overview",
+      "references": [
+        "Access control list, Cisco overview"
+      ],
+      "reference_links": [
+        {
+          "text": "Cisco overview",
+          "url": "http://www.cisco.com/en/US/docs/ios/11_3/security/configuration/guide/scacls.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Access_control_list",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Access control list",
+          "normalized": "access control list",
+          "variants": [
+            "Access control list"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Access control list",
+              "url": "https://en.wikipedia.org/wiki/Access_control_list"
+            }
+          ]
+        }
+      ]
+    },
+    "ADSL": {
+      "key": "ADSL",
+      "abbr_raw": "ADSL",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "ITU-T G.992.5 Annex M, for example",
+      "references": [
+        "ITU-T G.992.5 Annex M, for example"
+      ],
+      "reference_links": [
+        {
+          "text": "ITU-T G.992.5 Annex M",
+          "url": "http://www.itu.int/rec/T-REC-G.992.5/en"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/ADSL",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Asymmetric digital subscriber line",
+          "normalized": "asymmetric digital subscriber line",
+          "variants": [
+            "Asymmetric digital subscriber line"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Asymmetric digital subscriber line",
+              "url": "https://en.wikipedia.org/wiki/ADSL"
+            }
+          ]
+        }
+      ]
+    },
+    "AES": {
+      "key": "AES",
+      "abbr_raw": "AES",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Security",
+      "reference_text": "U.S. FIPS PUB 197",
+      "references": [
+        "U.S. FIPS PUB 197"
+      ],
+      "reference_links": [
+        {
+          "text": "U.S. FIPS PUB 197",
+          "url": "http://csrc.nist.gov/publications/fips/fips197/fips-197.pdf"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Advanced_Encryption_Standard",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Advanced Encryption Standard",
+          "normalized": "advanced encryption standard",
+          "variants": [
+            "Advanced Encryption Standard"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Advanced Encryption Standard",
+              "url": "https://en.wikipedia.org/wiki/Advanced_Encryption_Standard"
+            }
+          ]
+        }
+      ]
+    },
+    "ANSI": {
+      "key": "ANSI",
+      "abbr_raw": "ANSI",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Organization",
+      "reference_text": "ANSI",
+      "references": [
+        "ANSI"
+      ],
+      "reference_links": [
+        {
+          "text": "ANSI",
+          "url": "http://www.ansi.org/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/ANSI",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "American National Standards Institute",
+          "normalized": "american national standards institute",
+          "variants": [
+            "American National Standards Institute"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "American National Standards Institute",
+              "url": "https://en.wikipedia.org/wiki/ANSI"
+            }
+          ]
+        }
+      ]
+    },
+    "API": {
+      "key": "API",
+      "abbr_raw": "API",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Software",
+      "reference_text": "API",
+      "references": [
+        "API"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Application_programming_interface",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Application Programming Interface",
+          "normalized": "application programming interface",
+          "variants": [
+            "Application Programming Interface"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Application Programming Interface",
+              "url": "https://en.wikipedia.org/wiki/Application_programming_interface"
+            }
+          ]
+        }
+      ]
+    },
+    "ARP": {
+      "key": "ARP",
+      "abbr_raw": "ARP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "RFC 1122",
+      "references": [
+        "RFC 1122"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Address_Resolution_Protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Address Resolution Protocol",
+          "normalized": "address resolution protocol",
+          "variants": [
+            "Address Resolution Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Address Resolution Protocol",
+              "url": "https://en.wikipedia.org/wiki/Address_Resolution_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "ATM": {
+      "key": "ATM",
+      "abbr_raw": "ATM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "ATM cell description",
+      "references": [
+        "ATM cell description"
+      ],
+      "reference_links": [
+        {
+          "text": "ATM cell description",
+          "url": "https://web.archive.org/web/20160331225803/http://www.vceexamstest.com/cisco-real-questions.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Asynchronous_Transfer_Mode",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Asynchronous Transfer Mode",
+          "normalized": "asynchronous transfer mode",
+          "variants": [
+            "Asynchronous Transfer Mode"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Asynchronous Transfer Mode",
+              "url": "https://en.wikipedia.org/wiki/Asynchronous_Transfer_Mode"
+            }
+          ]
+        }
+      ]
+    },
+    "BGP": {
+      "key": "BGP",
+      "abbr_raw": "BGP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Application layer, Routers",
+      "reference_text": "RFC 4271",
+      "references": [
+        "RFC 4271"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/BGP",
+      "notes": "routing protocol",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Border Gateway Protocol",
+          "normalized": "border gateway protocol",
+          "variants": [
+            "Border Gateway Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Border Gateway Protocol",
+              "url": "https://en.wikipedia.org/wiki/BGP"
+            }
+          ]
+        }
+      ]
+    },
+    "BSS": {
+      "key": "BSS",
+      "abbr_raw": "BSS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Wireless",
+      "reference_text": "IEEE Std 802.11-2007",
+      "references": [
+        "IEEE Std 802.11-2007"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE Std 802.11-2007",
+          "url": "http://www.ieee802.org/11/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Basic_service_set",
+      "notes": "Wi-Fi",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Basic service set",
+          "normalized": "basic service set",
+          "variants": [
+            "Basic service set"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Basic service set",
+              "url": "https://en.wikipedia.org/wiki/Basic_service_set"
+            }
+          ]
+        }
+      ]
+    },
+    "CAT": {
+      "key": "CAT",
+      "abbr_raw": "CAT",
+      "excluded_reason": "generico",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Physical layer",
+      "reference_text": "ANSI/TIA/EIA-568-B.1-2001",
+      "references": [
+        "ANSI/TIA/EIA-568-B.1-2001"
+      ],
+      "reference_links": [
+        {
+          "text": "ANSI/TIA/EIA-568-B.1-2001",
+          "url": "http://www.tiaonline.org"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Category_5_cable",
+      "notes": "e.g. CAT-5 cable",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Category",
+          "normalized": "category",
+          "variants": [
+            "Category"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Category",
+              "url": "https://en.wikipedia.org/wiki/Category_5_cable"
+            }
+          ]
+        }
+      ]
+    },
+    "CCITT": {
+      "key": "CCITT",
+      "abbr_raw": "CCITT (obs.)",
+      "excluded_reason": "obsoleta",
+      "review_reason": "",
+      "obsolete": true,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Organization",
+      "reference_text": "ITU-T",
+      "references": [
+        "ITU-T"
+      ],
+      "reference_links": [
+        {
+          "text": "ITU-T",
+          "url": "http://www.itu.int"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/CCITT",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Standards organization that has been replaced by ITU-T",
+          "normalized": "standards organization that has been replaced by itu t",
+          "variants": [
+            "Standards organization that has been replaced by ITU-T"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Standards organization that has been replaced by ITU-T",
+              "url": "https://en.wikipedia.org/wiki/CCITT"
+            }
+          ]
+        }
+      ]
+    },
+    "CHAP": {
+      "key": "CHAP",
+      "abbr_raw": "CHAP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Security, telecom",
+      "reference_text": "RFC 1994",
+      "references": [
+        "RFC 1994"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Challenge-handshake_authentication_protocol",
+      "notes": "PPP",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Challenge-Handshake Authentication Protocol",
+          "normalized": "challenge handshake authentication protocol",
+          "variants": [
+            "Challenge-Handshake Authentication Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Challenge-Handshake Authentication Protocol",
+              "url": "https://en.wikipedia.org/wiki/Challenge-handshake_authentication_protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "CIDR": {
+      "key": "CIDR",
+      "abbr_raw": "CIDR",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Architecture",
+      "reference_text": "RFC 1518 RFC 1519",
+      "references": [
+        "RFC 1518 RFC 1519"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Classless Inter-Domain Routing",
+          "normalized": "classless inter domain routing",
+          "variants": [
+            "Classless Inter-Domain Routing"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Classless Inter-Domain Routing",
+              "url": "https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing"
+            }
+          ]
+        }
+      ]
+    },
+    "CIR": {
+      "key": "CIR",
+      "abbr_raw": "CIR",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "RFC 1490 RFC 1973 RFC 2427",
+      "references": [
+        "RFC 1490 RFC 1973 RFC 2427"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Committed_Information_Rate",
+      "notes": "Frame Relay",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Committed Information Rate",
+          "normalized": "committed information rate",
+          "variants": [
+            "Committed Information Rate"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Committed Information Rate",
+              "url": "https://en.wikipedia.org/wiki/Committed_Information_Rate"
+            }
+          ]
+        }
+      ]
+    },
+    "CLI": {
+      "key": "CLI",
+      "abbr_raw": "CLI",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Hardware",
+      "reference_text": "Catalyst 6500 Series Command Reference, 7.6, for example",
+      "references": [
+        "Catalyst 6500 Series Command Reference, 7.6, for example"
+      ],
+      "reference_links": [
+        {
+          "text": "Catalyst 6500 Series Command Reference, 7.6",
+          "url": "http://www.cisco.com/en/US/docs/switches/lan/catalyst6500/catos/7.x/command/reference/cli.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Command-line_interpreter",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Command line interpreter",
+          "normalized": "command line interpreter",
+          "variants": [
+            "Command line interpreter"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Command line interpreter",
+              "url": "https://en.wikipedia.org/wiki/Command-line_interpreter"
+            }
+          ]
+        }
+      ]
+    },
+    "CMOS": {
+      "key": "CMOS",
+      "abbr_raw": "CMOS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Utility",
+      "reference_text": "CMOS",
+      "references": [
+        "CMOS"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/CMOS",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Complementary metal-oxide semiconductor",
+          "normalized": "complementary metal oxide semiconductor",
+          "variants": [
+            "Complementary metal-oxide semiconductor"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Complementary metal-oxide semiconductor",
+              "url": "https://en.wikipedia.org/wiki/CMOS"
+            }
+          ]
+        }
+      ]
+    },
+    "CPE": {
+      "key": "CPE",
+      "abbr_raw": "CPE",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=6754"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Customer_premises_equipment",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Customer premises equipment",
+          "normalized": "customer premises equipment",
+          "variants": [
+            "Customer premises equipment"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Customer premises equipment",
+              "url": "https://en.wikipedia.org/wiki/Customer_premises_equipment"
+            }
+          ]
+        }
+      ]
+    },
+    "CPU": {
+      "key": "CPU",
+      "abbr_raw": "CPU",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Microprocessor",
+      "reference_text": "Wikipedia",
+      "references": [
+        "Wikipedia"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/CPU",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Central processing Unit",
+          "normalized": "central processing unit",
+          "variants": [
+            "Central processing Unit"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Central processing Unit",
+              "url": "https://en.wikipedia.org/wiki/CPU"
+            }
+          ]
+        }
+      ]
+    },
+    "CRC": {
+      "key": "CRC",
+      "abbr_raw": "CRC",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link and other layers",
+      "reference_text": "24 References here.",
+      "references": [
+        "24 References here."
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Cyclic_redundancy_check",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Cyclic redundancy check",
+          "normalized": "cyclic redundancy check",
+          "variants": [
+            "Cyclic redundancy check"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Cyclic redundancy check",
+              "url": "https://en.wikipedia.org/wiki/Cyclic_redundancy_check"
+            }
+          ]
+        }
+      ]
+    },
+    "CRC-16-CCITT": {
+      "key": "CRC-16-CCITT",
+      "abbr_raw": "CRC-16-CCITT",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layers",
+      "reference_text": "Reference on CRC page.",
+      "references": [
+        "Reference on CRC page."
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Cyclic_redundancy_check",
+      "notes": "X.25, HDLC",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Cyclic redundancy check",
+          "normalized": "cyclic redundancy check",
+          "variants": [
+            "Cyclic redundancy check"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Cyclic redundancy check",
+              "url": "https://en.wikipedia.org/wiki/Cyclic_redundancy_check"
+            }
+          ]
+        }
+      ]
+    },
+    "CRT": {
+      "key": "CRT",
+      "abbr_raw": "CRT",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Television set, Computer Monitor",
+      "reference_text": "Cathode ray tube",
+      "references": [
+        "Cathode ray tube"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Cathode_ray_tube",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Cathode Ray Tube",
+          "normalized": "cathode ray tube",
+          "variants": [
+            "Cathode Ray Tube"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Cathode Ray Tube",
+              "url": "https://en.wikipedia.org/wiki/Cathode_ray_tube"
+            }
+          ]
+        }
+      ]
+    },
+    "CSMA/CA": {
+      "key": "CSMA/CA",
+      "abbr_raw": "CSMA/CA",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Wireless",
+      "reference_text": "IEEE Std 802.11 Downloads",
+      "references": [
+        "IEEE Std 802.11 Downloads"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE Std 802.11",
+          "url": "http://www.ieee802.org/11/"
+        },
+        {
+          "text": "Downloads",
+          "url": "https://web.archive.org/web/20010703000642/http://standards.ieee.org/getieee802/802.11.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/CSMA/CA",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Carrier sense multiple access / collision avoidance",
+          "normalized": "carrier sense multiple access collision avoidance",
+          "variants": [
+            "Carrier sense multiple access / collision avoidance"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Carrier sense multiple access / collision avoidance",
+              "url": "https://en.wikipedia.org/wiki/CSMA/CA"
+            }
+          ]
+        }
+      ]
+    },
+    "CSMA/CD": {
+      "key": "CSMA/CD",
+      "abbr_raw": "CSMA/CD",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Physical layer",
+      "reference_text": "IEEE Std 802.3TM-2002",
+      "references": [
+        "IEEE Std 802.3TM-2002"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE Std 802.3TM-2002",
+          "url": "https://web.archive.org/web/20010526191257/http://standards.ieee.org/getieee802/802.3.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/CSMA/CD",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Carrier sense multiple access / collision detection",
+          "normalized": "carrier sense multiple access collision detection",
+          "variants": [
+            "Carrier sense multiple access / collision detection"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Carrier sense multiple access / collision detection",
+              "url": "https://en.wikipedia.org/wiki/CSMA/CD"
+            }
+          ]
+        }
+      ]
+    },
+    "CSU/DSU": {
+      "key": "CSU/DSU",
+      "abbr_raw": "CSU/DSU",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=6201"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/CSU/DSU",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Channel service unit / data service unit",
+          "normalized": "channel service unit data service unit",
+          "variants": [
+            "Channel service unit / data service unit"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Channel service unit / data service unit",
+              "url": "https://en.wikipedia.org/wiki/CSU/DSU"
+            }
+          ]
+        }
+      ]
+    },
+    "DAM": {
+      "key": "DAM",
+      "abbr_raw": "DAM",
+      "excluded_reason": "",
+      "review_reason": "múltiples acepciones en la misma página",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Security",
+      "reference_text": "Database activity monitoring",
+      "references": [
+        "Database activity monitoring",
+        "Digital asset management"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Database_activity_monitoring",
+      "notes": "",
+      "rows": 2,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Digital asset management",
+          "normalized": "digital asset management",
+          "variants": [
+            "Digital asset management"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Digital asset management",
+              "url": "https://en.wikipedia.org/wiki/Digital_asset_management"
+            }
+          ]
+        },
+        {
+          "expansion": "Database activity monitoring",
+          "normalized": "database activity monitoring",
+          "variants": [
+            "Database activity monitoring"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Database activity monitoring",
+              "url": "https://en.wikipedia.org/wiki/Database_activity_monitoring"
+            }
+          ]
+        }
+      ]
+    },
+    "DCE": {
+      "key": "DCE",
+      "abbr_raw": "DCE",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=7003"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Data_communications_equipment",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Data communications equipment",
+          "normalized": "data communications equipment",
+          "variants": [
+            "Data communications equipment"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Data communications equipment",
+              "url": "https://en.wikipedia.org/wiki/Data_communications_equipment"
+            }
+          ]
+        }
+      ]
+    },
+    "DEC": {
+      "key": "DEC",
+      "abbr_raw": "DEC (obs.)",
+      "excluded_reason": "obsoleta",
+      "review_reason": "",
+      "obsolete": true,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Organization",
+      "reference_text": "Digital Equipment Corporation formally Purchased by Compaq in 1998. Merged with Hewlett-Packard 2002.",
+      "references": [
+        "Digital Equipment Corporation formally Purchased by Compaq in 1998. Merged with Hewlett-Packard 2002."
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Digital_Equipment_Corporation",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Digital Equipment Corporation",
+          "normalized": "digital equipment corporation",
+          "variants": [
+            "Digital Equipment Corporation"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Digital Equipment Corporation",
+              "url": "https://en.wikipedia.org/wiki/Digital_Equipment_Corporation"
+            }
+          ]
+        }
+      ]
+    },
+    "DES": {
+      "key": "DES",
+      "abbr_raw": "DES",
+      "excluded_reason": "obsoleta",
+      "review_reason": "",
+      "obsolete": true,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Security",
+      "reference_text": "Federal Information Processing Standard (FIPS) FIPS-46-3",
+      "references": [
+        "Federal Information Processing Standard (FIPS) FIPS-46-3"
+      ],
+      "reference_links": [
+        {
+          "text": "Federal Information Processing Standard (FIPS) FIPS-46-3",
+          "url": "http://csrc.nist.gov/publications/fips/fips46-3/fips46-3.pdf"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Data_Encryption_Standard",
+      "notes": "obs. See AES",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Data Encryption Standard",
+          "normalized": "data encryption standard",
+          "variants": [
+            "Data Encryption Standard"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Data Encryption Standard",
+              "url": "https://en.wikipedia.org/wiki/Data_Encryption_Standard"
+            }
+          ]
+        }
+      ]
+    },
+    "DHCP": {
+      "key": "DHCP",
+      "abbr_raw": "DHCP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Application layer, Internet Layer",
+      "reference_text": "RFC 2131 and others",
+      "references": [
+        "RFC 2131 and others"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Dynamic Host Configuration Protocol",
+          "normalized": "dynamic host configuration protocol",
+          "variants": [
+            "Dynamic Host Configuration Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Dynamic Host Configuration Protocol",
+              "url": "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "DIMM": {
+      "key": "DIMM",
+      "abbr_raw": "DIMM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Hardware",
+      "reference_text": "DIMM",
+      "references": [
+        "DIMM"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/DIMM",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Dual In-line Memory Module",
+          "normalized": "dual in line memory module",
+          "variants": [
+            "Dual In-line Memory Module"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Dual In-line Memory Module",
+              "url": "https://en.wikipedia.org/wiki/DIMM"
+            }
+          ]
+        }
+      ]
+    },
+    "DMI": {
+      "key": "DMI",
+      "abbr_raw": "DMI",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Utility",
+      "reference_text": "Desktop Management Interface",
+      "references": [
+        "Desktop Management Interface"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Desktop_Management_Interface",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Desktop Management Interface",
+          "normalized": "desktop management interface",
+          "variants": [
+            "Desktop Management Interface"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Desktop Management Interface",
+              "url": "https://en.wikipedia.org/wiki/Desktop_Management_Interface"
+            }
+          ]
+        }
+      ]
+    },
+    "DNS": {
+      "key": "DNS",
+      "abbr_raw": "DNS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Application layer",
+      "reference_text": "Over 30 RFCs here.",
+      "references": [
+        "Over 30 RFCs here."
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Domain Name System",
+          "normalized": "domain name system",
+          "variants": [
+            "Domain Name System"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Domain Name System",
+              "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
+            }
+          ]
+        }
+      ]
+    },
+    "DRAM": {
+      "key": "DRAM",
+      "abbr_raw": "DRAM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Hardware",
+      "reference_text": "Dynamic random-access memory",
+      "references": [
+        "Dynamic random-access memory"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/DRAM",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Dynamic random-access memory",
+          "normalized": "dynamic random access memory",
+          "variants": [
+            "Dynamic random-access memory"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Dynamic random-access memory",
+              "url": "https://en.wikipedia.org/wiki/DRAM"
+            }
+          ]
+        }
+      ]
+    },
+    "DSL": {
+      "key": "DSL",
+      "abbr_raw": "DSL",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=7244"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Digital_subscriber_line",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Digital subscriber line",
+          "normalized": "digital subscriber line",
+          "variants": [
+            "Digital subscriber line"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Digital subscriber line",
+              "url": "https://en.wikipedia.org/wiki/Digital_subscriber_line"
+            }
+          ]
+        }
+      ]
+    },
+    "DSLAM": {
+      "key": "DSLAM",
+      "abbr_raw": "DSLAM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "Telecom Glossary (proposed)",
+      "references": [
+        "Telecom Glossary (proposed)"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary (proposed)",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=8598"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/DSLAM",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Digital subscriber line access multiplexer",
+          "normalized": "digital subscriber line access multiplexer",
+          "variants": [
+            "Digital subscriber line access multiplexer"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Digital subscriber line access multiplexer",
+              "url": "https://en.wikipedia.org/wiki/DSLAM"
+            }
+          ]
+        }
+      ]
+    },
+    "DTE": {
+      "key": "DTE",
+      "abbr_raw": "DTE",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=7452"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Data_terminal_equipment",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Data Terminal Equipment",
+          "normalized": "data terminal equipment",
+          "variants": [
+            "Data Terminal Equipment"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Data Terminal Equipment",
+              "url": "https://en.wikipedia.org/wiki/Data_terminal_equipment"
+            }
+          ]
+        }
+      ]
+    },
+    "EHA": {
+      "key": "EHA",
+      "abbr_raw": "EHA",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "IEEE Std 802",
+      "references": [
+        "IEEE Std 802"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE Std 802",
+          "url": "https://web.archive.org/web/20030429223052/http://standards.ieee.org/getieee802/download/802-2001.pdf"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Ethernet_Hardware_Address",
+      "notes": "MAC address",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Ethernet Hardware Address",
+          "normalized": "ethernet hardware address",
+          "variants": [
+            "Ethernet Hardware Address"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Ethernet Hardware Address",
+              "url": "https://en.wikipedia.org/wiki/Ethernet_Hardware_Address"
+            }
+          ]
+        }
+      ]
+    },
+    "EIA": {
+      "key": "EIA",
+      "abbr_raw": "EIA",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Organization",
+      "reference_text": "EIA",
+      "references": [
+        "EIA"
+      ],
+      "reference_links": [
+        {
+          "text": "EIA",
+          "url": "https://web.archive.org/web/20110529091409/http://www.ecaus.org/eia/site/index.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Electronic_Industries_Alliance",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Electronics Industry Alliance",
+          "normalized": "electronics industry alliance",
+          "variants": [
+            "Electronics Industry Alliance"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Electronics Industry Alliance",
+              "url": "https://en.wikipedia.org/wiki/Electronic_Industries_Alliance"
+            }
+          ]
+        }
+      ]
+    },
+    "EIGRP": {
+      "key": "EIGRP",
+      "abbr_raw": "EIGRP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Internet Layer",
+      "reference_text": "Cisco Doc ID: 16406",
+      "references": [
+        "Cisco Doc ID: 16406"
+      ],
+      "reference_links": [
+        {
+          "text": "Cisco Doc ID: 16406",
+          "url": "http://www.cisco.com/en/US/tech/tk365/technologies_white_paper09186a0080094cb7.shtml#feasibleandreported"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/EIGRP",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Enhanced Interior Gateway Routing Protocol",
+          "normalized": "enhanced interior gateway routing protocol",
+          "variants": [
+            "Enhanced Interior Gateway Routing Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Enhanced Interior Gateway Routing Protocol",
+              "url": "https://en.wikipedia.org/wiki/EIGRP"
+            }
+          ]
+        }
+      ]
+    },
+    "EMAC": {
+      "key": "EMAC",
+      "abbr_raw": "EMAC",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link Layer",
+      "reference_text": "",
+      "references": [],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Ethernet_Media_Access_Control",
+      "notes": "",
+      "rows": 1,
+      "has_definition": false,
+      "candidates": [
+        {
+          "expansion": "Ethernet Media Access Control",
+          "normalized": "ethernet media access control",
+          "variants": [
+            "Ethernet Media Access Control"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Ethernet Media Access Control",
+              "url": "https://en.wikipedia.org/wiki/Ethernet_Media_Access_Control"
+            }
+          ]
+        }
+      ]
+    },
+    "EOF": {
+      "key": "EOF",
+      "abbr_raw": "EOF",
+      "excluded_reason": "",
+      "review_reason": "significado dudoso: End of Frame frente a End of File",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "HDLC framing",
+      "references": [
+        "HDLC framing"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/End_of_frame",
+      "notes": "HDLC, etc.",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "End Of Frame",
+          "normalized": "end of frame",
+          "variants": [
+            "End Of Frame"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "End Of Frame",
+              "url": "https://en.wikipedia.org/wiki/End_of_frame"
+            }
+          ]
+        }
+      ]
+    },
+    "ESS": {
+      "key": "ESS",
+      "abbr_raw": "ESS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Wireless",
+      "reference_text": "IEEE Std 802.11-2007",
+      "references": [
+        "IEEE Std 802.11-2007"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE Std 802.11-2007",
+          "url": "http://www.ieee802.org/11/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Extended_Service_Set",
+      "notes": "Wi-Fi group",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Extended service set",
+          "normalized": "extended service set",
+          "variants": [
+            "Extended service set"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Extended service set",
+              "url": "https://en.wikipedia.org/wiki/Extended_Service_Set"
+            }
+          ]
+        }
+      ]
+    },
+    "FCC": {
+      "key": "FCC",
+      "abbr_raw": "FCC",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Organization",
+      "reference_text": "US FCC",
+      "references": [
+        "US FCC"
+      ],
+      "reference_links": [
+        {
+          "text": "US FCC",
+          "url": "http://www.fcc.gov/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Federal_Communications_Commission",
+      "notes": "US",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Federal Communications Commission",
+          "normalized": "federal communications commission",
+          "variants": [
+            "Federal Communications Commission"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Federal Communications Commission",
+              "url": "https://en.wikipedia.org/wiki/Federal_Communications_Commission"
+            }
+          ]
+        }
+      ]
+    },
+    "FCS": {
+      "key": "FCS",
+      "abbr_raw": "FCS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "Ethernet Frame IEEE Std 802.3",
+      "references": [
+        "Ethernet Frame IEEE Std 802.3"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE Std 802.3",
+          "url": "https://grouper.ieee.org/groups/802/3/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Frame_check_sequence",
+      "notes": "Ethernet",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Frame check sequence",
+          "normalized": "frame check sequence",
+          "variants": [
+            "Frame check sequence"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Frame check sequence",
+              "url": "https://en.wikipedia.org/wiki/Frame_check_sequence"
+            }
+          ]
+        }
+      ]
+    },
+    "FDDI": {
+      "key": "FDDI",
+      "abbr_raw": "FDDI",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "American National Standards Institute X3T9.5 (now X3T12), ISO/IEC 9314-x",
+      "references": [
+        "American National Standards Institute X3T9.5 (now X3T12), ISO/IEC 9314-x"
+      ],
+      "reference_links": [
+        {
+          "text": "American National Standards Institute",
+          "url": "http://www.ansi.org/"
+        },
+        {
+          "text": "ISO/IEC 9314-x",
+          "url": "http://www.iso.org/iso/catalogue_detail.htm?csnumber=16977"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/FDDI",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Fiber Distributed Data Interface",
+          "normalized": "fiber distributed data interface",
+          "variants": [
+            "Fiber Distributed Data Interface"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Fiber Distributed Data Interface",
+              "url": "https://en.wikipedia.org/wiki/FDDI"
+            }
+          ]
+        }
+      ]
+    },
+    "FTP": {
+      "key": "FTP",
+      "abbr_raw": "FTP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Application layer",
+      "reference_text": "RFC 959 and others",
+      "references": [
+        "RFC 959 and others"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/FTP",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "File Transfer Protocol",
+          "normalized": "file transfer protocol",
+          "variants": [
+            "File Transfer Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "File Transfer Protocol",
+              "url": "https://en.wikipedia.org/wiki/FTP"
+            }
+          ]
+        }
+      ]
+    },
+    "GBIC": {
+      "key": "GBIC",
+      "abbr_raw": "GBIC",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Hardware",
+      "reference_text": "Seagate Specification",
+      "references": [
+        "Seagate Specification"
+      ],
+      "reference_links": [
+        {
+          "text": "Seagate Specification",
+          "url": "http://ftp.seagate.com/sff/INF-8053.PDF"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/GBIC",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Gigabit interface converter",
+          "normalized": "gigabit interface converter",
+          "variants": [
+            "Gigabit interface converter"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Gigabit interface converter",
+              "url": "https://en.wikipedia.org/wiki/GBIC"
+            }
+          ]
+        }
+      ]
+    },
+    "gbps": {
+      "key": "gbps",
+      "abbr_raw": "gbps",
+      "excluded_reason": "unidad",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "unidad",
+      "language": "en",
+      "applicability": "Physical layer",
+      "reference_text": "Gigabit per second",
+      "references": [
+        "Gigabit per second"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/gbps",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Gigabit per second",
+          "normalized": "gigabit per second",
+          "variants": [
+            "Gigabit per second"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Gigabit per second",
+              "url": "https://en.wikipedia.org/wiki/gbps"
+            }
+          ]
+        }
+      ]
+    },
+    "GEPOF": {
+      "key": "GEPOF",
+      "abbr_raw": "GEPOF",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Physical layer",
+      "reference_text": "IEEE P802.3bv",
+      "references": [
+        "IEEE P802.3bv"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Plastic_optical_fiber",
+      "notes": "over",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Gigabit Ethernet Plastic Optical Fiber",
+          "normalized": "gigabit ethernet plastic optical fiber",
+          "variants": [
+            "Gigabit Ethernet Plastic Optical Fiber"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Gigabit Ethernet Plastic Optical Fiber",
+              "url": "https://en.wikipedia.org/wiki/Plastic_optical_fiber"
+            }
+          ]
+        }
+      ]
+    },
+    "GMAC": {
+      "key": "GMAC",
+      "abbr_raw": "GMAC",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link Layer",
+      "reference_text": "",
+      "references": [],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Gigabit_Ethernet_Media_Access_Control",
+      "notes": "",
+      "rows": 1,
+      "has_definition": false,
+      "candidates": [
+        {
+          "expansion": "Gigabit Ethernet Media Access Control",
+          "normalized": "gigabit ethernet media access control",
+          "variants": [
+            "Gigabit Ethernet Media Access Control"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Gigabit Ethernet Media Access Control",
+              "url": "https://en.wikipedia.org/wiki/Gigabit_Ethernet_Media_Access_Control"
+            }
+          ]
+        }
+      ]
+    },
+    "HDLC": {
+      "key": "HDLC",
+      "abbr_raw": "HDLC",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "ISO 13239",
+      "references": [
+        "ISO 13239"
+      ],
+      "reference_links": [
+        {
+          "text": "ISO 13239",
+          "url": "http://www.iso.org/iso/search.htm?qt=13239&published=on&active_tab=standards"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/HDLC",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "High-level Data Link Control",
+          "normalized": "high level data link control",
+          "variants": [
+            "High-level Data Link Control"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "High-level Data Link Control",
+              "url": "https://en.wikipedia.org/wiki/HDLC"
+            }
+          ]
+        }
+      ]
+    },
+    "HTTP": {
+      "key": "HTTP",
+      "abbr_raw": "HTTP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Application layer",
+      "reference_text": "W3C Change History for HTTP",
+      "references": [
+        "W3C Change History for HTTP"
+      ],
+      "reference_links": [
+        {
+          "text": "W3C Change History for HTTP",
+          "url": "http://www.w3.org/Protocols/History.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "HyperText Transfer Protocol",
+          "normalized": "hypertext transfer protocol",
+          "variants": [
+            "HyperText Transfer Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "HyperText Transfer Protocol",
+              "url": "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "HTTPS": {
+      "key": "HTTPS",
+      "abbr_raw": "HTTPS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Transport and other layers",
+      "reference_text": "SSL 3.0 Specification",
+      "references": [
+        "SSL 3.0 Specification"
+      ],
+      "reference_links": [
+        {
+          "text": "SSL 3.0 Specification",
+          "url": "http://tools.ietf.org/html/draft-ietf-tls-ssl-version3-00"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/HTTPS",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "HyperText Transfer Protocol Secure",
+          "normalized": "hypertext transfer protocol secure",
+          "variants": [
+            "HyperText Transfer Protocol Secure"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "HyperText Transfer Protocol Secure",
+              "url": "https://en.wikipedia.org/wiki/HTTPS"
+            }
+          ]
+        }
+      ]
+    },
+    "IaaS": {
+      "key": "IaaS",
+      "abbr_raw": "IaaS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Cloud Services",
+      "reference_text": "IaaS Microsoft Docs",
+      "references": [
+        "IaaS Microsoft Docs"
+      ],
+      "reference_links": [
+        {
+          "text": "Microsoft Docs",
+          "url": "https://azure.microsoft.com/en-us/overview/what-is-iaas/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Infrastructure_as_a_service",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Infrastructure as a service",
+          "normalized": "infrastructure as a service",
+          "variants": [
+            "Infrastructure as a service"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Infrastructure as a service",
+              "url": "https://en.wikipedia.org/wiki/Infrastructure_as_a_service"
+            }
+          ]
+        }
+      ]
+    },
+    "IANA": {
+      "key": "IANA",
+      "abbr_raw": "IANA",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Organization",
+      "reference_text": "IANA",
+      "references": [
+        "IANA"
+      ],
+      "reference_links": [
+        {
+          "text": "IANA",
+          "url": "https://web.archive.org/web/20170920185613/http://www.iana.org/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Internet_Assigned_Numbers_Authority",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Internet Assigned Number Authority",
+          "normalized": "internet assigned number authority",
+          "variants": [
+            "Internet Assigned Number Authority"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Internet Assigned Number Authority",
+              "url": "https://en.wikipedia.org/wiki/Internet_Assigned_Numbers_Authority"
+            }
+          ]
+        }
+      ]
+    },
+    "ICaaS": {
+      "key": "ICaaS",
+      "abbr_raw": "ICaaS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Organization",
+      "reference_text": "ICaaS",
+      "references": [
+        "ICaaS"
+      ],
+      "reference_links": [
+        {
+          "text": "ICaaS",
+          "url": "http://www.smarterintegration.cloud/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Integration_Capability_as_a_Service",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Integration Capability as a Service",
+          "normalized": "integration capability as a service",
+          "variants": [
+            "Integration Capability as a Service"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Integration Capability as a Service",
+              "url": "https://en.wikipedia.org/wiki/Integration_Capability_as_a_Service"
+            }
+          ]
+        }
+      ]
+    },
+    "ICMP": {
+      "key": "ICMP",
+      "abbr_raw": "ICMP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Internet Layer",
+      "reference_text": "RFC 792",
+      "references": [
+        "RFC 792"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Internet Control Message Protocol",
+          "normalized": "internet control message protocol",
+          "variants": [
+            "Internet Control Message Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Internet Control Message Protocol",
+              "url": "https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "IDF": {
+      "key": "IDF",
+      "abbr_raw": "IDF",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Physical layer",
+      "reference_text": "Structured cabling or Telecom Glossary",
+      "references": [
+        "Structured cabling or Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definitionsList.aspx?find=idf&kw=1"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Intermediate_distribution_frame",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Intermediate distribution frame",
+          "normalized": "intermediate distribution frame",
+          "variants": [
+            "Intermediate distribution frame"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Intermediate distribution frame",
+              "url": "https://en.wikipedia.org/wiki/Intermediate_distribution_frame"
+            }
+          ]
+        }
+      ]
+    },
+    "IDS": {
+      "key": "IDS",
+      "abbr_raw": "IDS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Security",
+      "reference_text": "Wikipedia",
+      "references": [
+        "Wikipedia"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Intrusion_Detection_System",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Intrusion Detection System",
+          "normalized": "intrusion detection system",
+          "variants": [
+            "Intrusion Detection System"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Intrusion Detection System",
+              "url": "https://en.wikipedia.org/wiki/Intrusion_Detection_System"
+            }
+          ]
+        }
+      ]
+    },
+    "IEEE": {
+      "key": "IEEE",
+      "abbr_raw": "IEEE",
+      "excluded_reason": "",
+      "review_reason": "erratas en el texto fuente; usar la expansión de global.json",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Organization",
+      "reference_text": "IEEE",
+      "references": [
+        "IEEE"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE",
+          "url": "https://web.archive.org/web/19970225054353/http://www.ieee.org/index.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/IEEE",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Institute for Electrical and Electronic Engineers",
+          "normalized": "institute for electrical and electronic engineers",
+          "variants": [
+            "Institute for Electrical and Electronic Engineers"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Institute for Electrical and Electronic Engineers",
+              "url": "https://en.wikipedia.org/wiki/IEEE"
+            }
+          ]
+        }
+      ]
+    },
+    "IETF": {
+      "key": "IETF",
+      "abbr_raw": "IETF",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Organization",
+      "reference_text": "IETF",
+      "references": [
+        "IETF"
+      ],
+      "reference_links": [
+        {
+          "text": "IETF",
+          "url": "http://www.ietf.org"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/IETF",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Internet Engineering Task Force",
+          "normalized": "internet engineering task force",
+          "variants": [
+            "Internet Engineering Task Force"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Internet Engineering Task Force",
+              "url": "https://en.wikipedia.org/wiki/IETF"
+            }
+          ]
+        }
+      ]
+    },
+    "IMAP": {
+      "key": "IMAP",
+      "abbr_raw": "IMAP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Application layer",
+      "reference_text": "RFC 3501",
+      "references": [
+        "RFC 3501"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/IMAP",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Internet Message Access Protocol",
+          "normalized": "internet message access protocol",
+          "variants": [
+            "Internet Message Access Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Internet Message Access Protocol",
+              "url": "https://en.wikipedia.org/wiki/IMAP"
+            }
+          ]
+        }
+      ]
+    },
+    "IP": {
+      "key": "IP",
+      "abbr_raw": "IP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Internet Layer",
+      "reference_text": "RFC 791 RFC 1606",
+      "references": [
+        "RFC 791 RFC 1606"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Internet_Protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Internet Protocol",
+          "normalized": "internet protocol",
+          "variants": [
+            "Internet Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Internet Protocol",
+              "url": "https://en.wikipedia.org/wiki/Internet_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "IPS": {
+      "key": "IPS",
+      "abbr_raw": "IPS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Security",
+      "reference_text": "\"NIST - Guide to Intrusion Detection and Prevention Systems (IDPS)\". 2007-02. Retrieved 2010-08-24.",
+      "references": [
+        "\"NIST - Guide to Intrusion Detection and Prevention Systems (IDPS)\". 2007-02. Retrieved 2010-08-24."
+      ],
+      "reference_links": [
+        {
+          "text": "\"NIST - Guide to Intrusion Detection and Prevention Systems (IDPS)\". 2007-02. Retrieved 2010-08-24.",
+          "url": "http://csrc.nist.gov/publications/nistpubs/800-94/SP800-94.pdf"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Intrusion_prevention_system",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Intrusion prevention system",
+          "normalized": "intrusion prevention system",
+          "variants": [
+            "Intrusion prevention system"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Intrusion prevention system",
+              "url": "https://en.wikipedia.org/wiki/Intrusion_prevention_system"
+            }
+          ]
+        }
+      ]
+    },
+    "IS-IS": {
+      "key": "IS-IS",
+      "abbr_raw": "IS-IS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Internet Layer",
+      "reference_text": "ISO/IEC 10589:2002",
+      "references": [
+        "ISO/IEC 10589:2002"
+      ],
+      "reference_links": [
+        {
+          "text": "ISO/IEC 10589:2002",
+          "url": "http://webstore.iec.ch/preview/info_isoiec10589%7Bed2.0%7Den.pdf"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/IS-IS",
+      "notes": "routing protocol",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Intermediate System to Intermediate System",
+          "normalized": "intermediate system to intermediate system",
+          "variants": [
+            "Intermediate System to Intermediate System"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Intermediate System to Intermediate System",
+              "url": "https://en.wikipedia.org/wiki/IS-IS"
+            }
+          ]
+        }
+      ]
+    },
+    "ISDN": {
+      "key": "ISDN",
+      "abbr_raw": "ISDN",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "IEC Area 716-xx",
+      "references": [
+        "IEC Area 716-xx"
+      ],
+      "reference_links": [
+        {
+          "text": "IEC Area 716-xx",
+          "url": "http://std.iec.ch/iev/iev.nsf/index?openform&part=716"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/ISDN",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Integrated Services Digital Network",
+          "normalized": "integrated services digital network",
+          "variants": [
+            "Integrated Services Digital Network"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Integrated Services Digital Network",
+              "url": "https://en.wikipedia.org/wiki/ISDN"
+            }
+          ]
+        }
+      ]
+    },
+    "ISP": {
+      "key": "ISP",
+      "abbr_raw": "ISP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=4378"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Internet_service_provider",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Internet service provider",
+          "normalized": "internet service provider",
+          "variants": [
+            "Internet service provider"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Internet service provider",
+              "url": "https://en.wikipedia.org/wiki/Internet_service_provider"
+            }
+          ]
+        }
+      ]
+    },
+    "ITU-T": {
+      "key": "ITU-T",
+      "abbr_raw": "ITU-T",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Organization",
+      "reference_text": "http://www.itu.int",
+      "references": [
+        "http://www.itu.int"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/ITU-T",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "International Telecommunication Union",
+          "normalized": "international telecommunication union",
+          "variants": [
+            "International Telecommunication Union"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "International Telecommunication Union",
+              "url": "https://en.wikipedia.org/wiki/ITU-T"
+            }
+          ]
+        }
+      ]
+    },
+    "kbps": {
+      "key": "kbps",
+      "abbr_raw": "kbps",
+      "excluded_reason": "unidad",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "unidad",
+      "language": "en",
+      "applicability": "Physical layer",
+      "reference_text": "Kilobit per second",
+      "references": [
+        "Kilobit per second"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Kilobit_per_second",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Kilobit per second",
+          "normalized": "kilobit per second",
+          "variants": [
+            "Kilobit per second"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Kilobit per second",
+              "url": "https://en.wikipedia.org/wiki/Kilobit_per_second"
+            }
+          ]
+        }
+      ]
+    },
+    "LACP": {
+      "key": "LACP",
+      "abbr_raw": "LACP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Data link layer",
+      "reference_text": "",
+      "references": [],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Link_Aggregation_Control_Protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": false,
+      "candidates": [
+        {
+          "expansion": "Link Aggregation Control Protocol",
+          "normalized": "link aggregation control protocol",
+          "variants": [
+            "Link Aggregation Control Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Link Aggregation Control Protocol",
+              "url": "https://en.wikipedia.org/wiki/Link_Aggregation_Control_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "LAN": {
+      "key": "LAN",
+      "abbr_raw": "LAN",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link and other layers",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=4066"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Local_area_network",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Local area network",
+          "normalized": "local area network",
+          "variants": [
+            "Local area network"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Local area network",
+              "url": "https://en.wikipedia.org/wiki/Local_area_network"
+            }
+          ]
+        }
+      ]
+    },
+    "LAPB": {
+      "key": "LAPB",
+      "abbr_raw": "LAPB",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "ITU-T Recommendation X.222",
+      "references": [
+        "ITU-T Recommendation X.222"
+      ],
+      "reference_links": [
+        {
+          "text": "ITU-T Recommendation X.222",
+          "url": "http://www.itu.int/rec/T-REC-X.222/en/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Link_Access_Procedure,_Balanced",
+      "notes": "x.25",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Link Access Procedure, Balanced",
+          "normalized": "link access procedure balanced",
+          "variants": [
+            "Link Access Procedure, Balanced"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Link Access Procedure, Balanced",
+              "url": "https://en.wikipedia.org/wiki/Link_Access_Procedure,_Balanced"
+            }
+          ]
+        }
+      ]
+    },
+    "LAPF": {
+      "key": "LAPF",
+      "abbr_raw": "LAPF",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "RFC 1490",
+      "references": [
+        "RFC 1490"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385907925",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Link-access procedure for Frame Relay",
+          "normalized": "link access procedure for frame relay",
+          "variants": [
+            "Link-access procedure for Frame Relay"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Link-access procedure for Frame Relay",
+              "url": "https://en.wikipedia.org/w/index.php?oldid=1385907925"
+            }
+          ]
+        }
+      ]
+    },
+    "LLC": {
+      "key": "LLC",
+      "abbr_raw": "LLC",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=4209"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Logical_link_control",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Logical link control",
+          "normalized": "logical link control",
+          "variants": [
+            "Logical link control"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Logical link control",
+              "url": "https://en.wikipedia.org/wiki/Logical_link_control"
+            }
+          ]
+        }
+      ]
+    },
+    "MAC": {
+      "key": "MAC",
+      "abbr_raw": "MAC",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "IEEE Std 802.3 and 802.11, for example",
+      "references": [
+        "IEEE Std 802.3 and 802.11, for example"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE Std 802.3",
+          "url": "https://grouper.ieee.org/groups/802/3/"
+        },
+        {
+          "text": "802.11",
+          "url": "https://grouper.ieee.org/groups/802/11/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Media_access_control",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Media access control",
+          "normalized": "media access control",
+          "variants": [
+            "Media access control"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Media access control",
+              "url": "https://en.wikipedia.org/wiki/Media_access_control"
+            }
+          ]
+        }
+      ]
+    },
+    "MAM": {
+      "key": "MAM",
+      "abbr_raw": "MAM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Internet layer",
+      "reference_text": "Wikipedia",
+      "references": [
+        "Wikipedia"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Digital_asset_management",
+      "notes": "related to Digital asset management",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Media access management",
+          "normalized": "media access management",
+          "variants": [
+            "Media access management"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Media access management",
+              "url": "https://en.wikipedia.org/wiki/Digital_asset_management"
+            }
+          ]
+        }
+      ]
+    },
+    "MAN": {
+      "key": "MAN",
+      "abbr_raw": "MAN",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=3922"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Metropolitan_area_network",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Metropolitan area network",
+          "normalized": "metropolitan area network",
+          "variants": [
+            "Metropolitan area network"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Metropolitan area network",
+              "url": "https://en.wikipedia.org/wiki/Metropolitan_area_network"
+            }
+          ]
+        }
+      ]
+    },
+    "Mbps": {
+      "key": "Mbps",
+      "abbr_raw": "Mbps",
+      "excluded_reason": "unidad",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "unidad",
+      "language": "en",
+      "applicability": "Physical layer",
+      "reference_text": "Megabit_per_second",
+      "references": [
+        "Megabit_per_second"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Mbps",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Megabits per second",
+          "normalized": "megabits per second",
+          "variants": [
+            "Megabits per second"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Megabits per second",
+              "url": "https://en.wikipedia.org/wiki/Mbps"
+            }
+          ]
+        }
+      ]
+    },
+    "MC": {
+      "key": "MC",
+      "abbr_raw": "MC",
+      "excluded_reason": "generico",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "IT Professional Certification",
+      "reference_text": "About certification exams",
+      "references": [
+        "About certification exams"
+      ],
+      "reference_links": [
+        {
+          "text": "About certification exams",
+          "url": "http://www.cisco.com/web/learning/le3/le11/learning_about_certification_exams.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385907925",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Multiple choice",
+          "normalized": "multiple choice",
+          "variants": [
+            "Multiple choice"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Multiple choice",
+              "url": "https://en.wikipedia.org/w/index.php?oldid=1385907925"
+            }
+          ]
+        }
+      ]
+    },
+    "MDF": {
+      "key": "MDF",
+      "abbr_raw": "MDF",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Physical layer",
+      "reference_text": "Glossary See also Structured cabling",
+      "references": [
+        "Glossary See also Structured cabling"
+      ],
+      "reference_links": [
+        {
+          "text": "Glossary",
+          "url": "http://www.atis.org/glossary/definitionsList.aspx?find=mdf&kw=1"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Main_distribution_frame",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Main distribution frame",
+          "normalized": "main distribution frame",
+          "variants": [
+            "Main distribution frame"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Main distribution frame",
+              "url": "https://en.wikipedia.org/wiki/Main_distribution_frame"
+            }
+          ]
+        }
+      ]
+    },
+    "MIB": {
+      "key": "MIB",
+      "abbr_raw": "MIB",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Application layer",
+      "reference_text": "RFC 3418",
+      "references": [
+        "RFC 3418"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Management_information_base",
+      "notes": "SNMP",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Management information base",
+          "normalized": "management information base",
+          "variants": [
+            "Management information base"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Management information base",
+              "url": "https://en.wikipedia.org/wiki/Management_information_base"
+            }
+          ]
+        }
+      ]
+    },
+    "MII": {
+      "key": "MII",
+      "abbr_raw": "MII",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "",
+      "references": [],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Media-independent_interface",
+      "notes": "",
+      "rows": 1,
+      "has_definition": false,
+      "candidates": [
+        {
+          "expansion": "Media-independent Interface",
+          "normalized": "media independent interface",
+          "variants": [
+            "Media-independent Interface"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Media-independent Interface",
+              "url": "https://en.wikipedia.org/wiki/Media-independent_interface"
+            }
+          ]
+        }
+      ]
+    },
+    "MoCA": {
+      "key": "MoCA",
+      "abbr_raw": "MoCA",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Organization",
+      "reference_text": "Multimedia over Coax Alliance",
+      "references": [
+        "Multimedia over Coax Alliance"
+      ],
+      "reference_links": [
+        {
+          "text": "Multimedia over Coax Alliance",
+          "url": "http://www.mocalliance.org"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Multimedia_over_Coax_Alliance",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Multimedia over Coax Alliance",
+          "normalized": "multimedia over coax alliance",
+          "variants": [
+            "Multimedia over Coax Alliance"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Multimedia over Coax Alliance",
+              "url": "https://en.wikipedia.org/wiki/Multimedia_over_Coax_Alliance"
+            }
+          ]
+        }
+      ]
+    },
+    "MPLS": {
+      "key": "MPLS",
+      "abbr_raw": "MPLS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "network technology",
+      "reference_text": "",
+      "references": [],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Multiprotocol_Label_Switching",
+      "notes": "",
+      "rows": 1,
+      "has_definition": false,
+      "candidates": [
+        {
+          "expansion": "Multiprotocol Label Switching",
+          "normalized": "multiprotocol label switching",
+          "variants": [
+            "Multiprotocol Label Switching"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Multiprotocol Label Switching",
+              "url": "https://en.wikipedia.org/wiki/Multiprotocol_Label_Switching"
+            }
+          ]
+        }
+      ]
+    },
+    "MTU": {
+      "key": "MTU",
+      "abbr_raw": "MTU",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Multiple layers",
+      "reference_text": "",
+      "references": [],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Maximum_transmission_unit",
+      "notes": "",
+      "rows": 1,
+      "has_definition": false,
+      "candidates": [
+        {
+          "expansion": "Maximum Transmission Unit",
+          "normalized": "maximum transmission unit",
+          "variants": [
+            "Maximum Transmission Unit"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Maximum Transmission Unit",
+              "url": "https://en.wikipedia.org/wiki/Maximum_transmission_unit"
+            }
+          ]
+        }
+      ]
+    },
+    "NAC": {
+      "key": "NAC",
+      "abbr_raw": "NAC",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link and other layers",
+      "reference_text": "IEEE 802.1x",
+      "references": [
+        "IEEE 802.1x"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE 802.1x",
+          "url": "https://web.archive.org/web/20060602062707/http://standards.ieee.org/getieee802/download/802.1X-2004.pdf"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Network_access_control",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Network access control",
+          "normalized": "network access control",
+          "variants": [
+            "Network access control"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Network access control",
+              "url": "https://en.wikipedia.org/wiki/Network_access_control"
+            }
+          ]
+        }
+      ]
+    },
+    "NAS": {
+      "key": "NAS",
+      "abbr_raw": "NAS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Hardware / Storage",
+      "reference_text": "Computer data storage",
+      "references": [
+        "Computer data storage"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Network-attached_storage",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Network-attached storage",
+          "normalized": "network attached storage",
+          "variants": [
+            "Network-attached storage"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Network-attached storage",
+              "url": "https://en.wikipedia.org/wiki/Network-attached_storage"
+            }
+          ]
+        }
+      ]
+    },
+    "NAT": {
+      "key": "NAT",
+      "abbr_raw": "NAT",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Internet Layer",
+      "reference_text": "Cisco Internet Protocol Journal: A look Inside Network Address Translators",
+      "references": [
+        "Cisco Internet Protocol Journal: A look Inside Network Address Translators"
+      ],
+      "reference_links": [
+        {
+          "text": "Cisco Internet Protocol Journal: A look Inside Network Address Translators",
+          "url": "http://www.cisco.com/web/about/ac123/ac147/archived_issues/ipj_7-3/anatomy.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Network_address_translation",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Network Address Translation",
+          "normalized": "network address translation",
+          "variants": [
+            "Network Address Translation"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Network Address Translation",
+              "url": "https://en.wikipedia.org/wiki/Network_address_translation"
+            }
+          ]
+        }
+      ]
+    },
+    "NBMA": {
+      "key": "NBMA",
+      "abbr_raw": "NBMA",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "See ATM, Frame Relay and X.25, for examples.",
+      "references": [
+        "See ATM, Frame Relay and X.25, for examples."
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/NBMA",
+      "notes": "e.g. Frame Relay ATM",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Non-Broadcast Multiple Access",
+          "normalized": "non broadcast multiple access",
+          "variants": [
+            "Non-Broadcast Multiple Access"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Non-Broadcast Multiple Access",
+              "url": "https://en.wikipedia.org/wiki/NBMA"
+            }
+          ]
+        }
+      ]
+    },
+    "NIC": {
+      "key": "NIC",
+      "abbr_raw": "NIC",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Physical layer",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=3535"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Network_Interface_Controller",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Network Interface Card",
+          "normalized": "network interface card",
+          "variants": [
+            "Network Interface Card"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Network Interface Card",
+              "url": "https://en.wikipedia.org/wiki/Network_Interface_Controller"
+            }
+          ]
+        }
+      ]
+    },
+    "NRZ": {
+      "key": "NRZ",
+      "abbr_raw": "NRZ",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Physical layer",
+      "reference_text": "Federal Standard 1037C",
+      "references": [
+        "Federal Standard 1037C"
+      ],
+      "reference_links": [
+        {
+          "text": "Federal Standard 1037C",
+          "url": "http://www.its.bldrdoc.gov/fs-1037/fs-1037c.htm"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Non-return-to-zero",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Non-return-to-zero",
+          "normalized": "non return to zero",
+          "variants": [
+            "Non-return-to-zero"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Non-return-to-zero",
+              "url": "https://en.wikipedia.org/wiki/Non-return-to-zero"
+            }
+          ]
+        }
+      ]
+    },
+    "NRZI": {
+      "key": "NRZI",
+      "abbr_raw": "NRZI",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Physical layer",
+      "reference_text": "Federal Standard 1037C",
+      "references": [
+        "Federal Standard 1037C"
+      ],
+      "reference_links": [
+        {
+          "text": "Federal Standard 1037C",
+          "url": "http://www.its.bldrdoc.gov/fs-1037/fs-1037c.htm"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/NRZI",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Non-return to zero inverted",
+          "normalized": "non return to zero inverted",
+          "variants": [
+            "Non-return to zero inverted"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Non-return to zero inverted",
+              "url": "https://en.wikipedia.org/wiki/NRZI"
+            }
+          ]
+        }
+      ]
+    },
+    "NVRAM": {
+      "key": "NVRAM",
+      "abbr_raw": "NVRAM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Hardware",
+      "reference_text": "Sample vendor data here",
+      "references": [
+        "Sample vendor data here"
+      ],
+      "reference_links": [
+        {
+          "text": "here",
+          "url": "http://www.st.com/stonline/products/families/memories/nvram/nv_ind.htm"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/NVRAM",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Non-volatile RAM",
+          "normalized": "non volatile ram",
+          "variants": [
+            "Non-volatile RAM"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Non-volatile RAM",
+              "url": "https://en.wikipedia.org/wiki/NVRAM"
+            }
+          ]
+        }
+      ]
+    },
+    "OSI": {
+      "key": "OSI",
+      "abbr_raw": "OSI",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Organization",
+      "reference_text": "ISO/IEC 9594-5:2005 Open Systems Interconnection Protocol Specifications",
+      "references": [
+        "ISO/IEC 9594-5:2005 Open Systems Interconnection Protocol Specifications"
+      ],
+      "reference_links": [
+        {
+          "text": "ISO/IEC 9594-5:2005",
+          "url": "http://www.iso.org/iso/iso_catalogue/catalogue_tc/catalogue_detail.htm?csnumber=43795"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Open_Systems_Interconnection",
+      "notes": "joint ISO and ITU standard",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Open System Interconnect",
+          "normalized": "open system interconnect",
+          "variants": [
+            "Open System Interconnect"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Open System Interconnect",
+              "url": "https://en.wikipedia.org/wiki/Open_Systems_Interconnection"
+            }
+          ]
+        }
+      ]
+    },
+    "OSPF": {
+      "key": "OSPF",
+      "abbr_raw": "OSPF",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Internet Layer",
+      "reference_text": "RFC 2238",
+      "references": [
+        "RFC 2238"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/OSPF",
+      "notes": "routing protocol",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Open Shortest Path First",
+          "normalized": "open shortest path first",
+          "variants": [
+            "Open Shortest Path First"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Open Shortest Path First",
+              "url": "https://en.wikipedia.org/wiki/OSPF"
+            }
+          ]
+        }
+      ]
+    },
+    "OUI": {
+      "key": "OUI",
+      "abbr_raw": "OUI",
+      "excluded_reason": "",
+      "review_reason": "erratas en el texto fuente ('Organization Unique Identifier')",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link and other layers",
+      "reference_text": "",
+      "references": [],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Organizationally_Unique_Identifier",
+      "notes": "",
+      "rows": 1,
+      "has_definition": false,
+      "candidates": [
+        {
+          "expansion": "Organization Unique Identifier",
+          "normalized": "organization unique identifier",
+          "variants": [
+            "Organization Unique Identifier"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Organization Unique Identifier",
+              "url": "https://en.wikipedia.org/wiki/Organizationally_Unique_Identifier"
+            }
+          ]
+        }
+      ]
+    },
+    "PaaS": {
+      "key": "PaaS",
+      "abbr_raw": "PaaS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Cloud Computing/Service",
+      "reference_text": "Platform as a service",
+      "references": [
+        "Platform as a service"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Platform_as_a_service",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Platform as a service",
+          "normalized": "platform as a service",
+          "variants": [
+            "Platform as a service"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Platform as a service",
+              "url": "https://en.wikipedia.org/wiki/Platform_as_a_service"
+            }
+          ]
+        }
+      ]
+    },
+    "PAP": {
+      "key": "PAP",
+      "abbr_raw": "PAP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Security",
+      "reference_text": "RFC 1334",
+      "references": [
+        "RFC 1334"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Password_authentication_protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Password authentication protocol",
+          "normalized": "password authentication protocol",
+          "variants": [
+            "Password authentication protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Password authentication protocol",
+              "url": "https://en.wikipedia.org/wiki/Password_authentication_protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "PAT": {
+      "key": "PAT",
+      "abbr_raw": "PAT",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Internet Layer",
+      "reference_text": "RFC 1918",
+      "references": [
+        "RFC 1918"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Port_address_translation",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Port address translation",
+          "normalized": "port address translation",
+          "variants": [
+            "Port address translation"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Port address translation",
+              "url": "https://en.wikipedia.org/wiki/Port_address_translation"
+            }
+          ]
+        }
+      ]
+    },
+    "PC": {
+      "key": "PC",
+      "abbr_raw": "PC",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Hardware",
+      "reference_text": "",
+      "references": [],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Personal_computer",
+      "notes": "host",
+      "rows": 1,
+      "has_definition": false,
+      "candidates": [
+        {
+          "expansion": "Personal computer",
+          "normalized": "personal computer",
+          "variants": [
+            "Personal computer"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Personal computer",
+              "url": "https://en.wikipedia.org/wiki/Personal_computer"
+            }
+          ]
+        }
+      ]
+    },
+    "PCM": {
+      "key": "PCM",
+      "abbr_raw": "PCM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Physical layer",
+      "reference_text": "ITU-T G.711",
+      "references": [
+        "ITU-T G.711"
+      ],
+      "reference_links": [
+        {
+          "text": "ITU-T G.711",
+          "url": "http://www.itu.int/net/itu-t/sigdb/speaudio/Gseries.htm"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Pulse-code_modulation",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Pulse-code modulation",
+          "normalized": "pulse code modulation",
+          "variants": [
+            "Pulse-code modulation"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Pulse-code modulation",
+              "url": "https://en.wikipedia.org/wiki/Pulse-code_modulation"
+            }
+          ]
+        }
+      ]
+    },
+    "PDU": {
+      "key": "PDU",
+      "abbr_raw": "PDU",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Multiple layers",
+      "reference_text": "Fed Std 1037C",
+      "references": [
+        "Fed Std 1037C"
+      ],
+      "reference_links": [
+        {
+          "text": "Fed Std 1037C",
+          "url": "http://www.its.bldrdoc.gov/fs-1037/fs-1037c.htm"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Protocol_data_unit",
+      "notes": "such as segment, packet, frame, etc.",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Protocol data unit",
+          "normalized": "protocol data unit",
+          "variants": [
+            "Protocol data unit"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Protocol data unit",
+              "url": "https://en.wikipedia.org/wiki/Protocol_data_unit"
+            }
+          ]
+        }
+      ]
+    },
+    "PIM": {
+      "key": "PIM",
+      "abbr_raw": "PIM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Software category",
+      "reference_text": "",
+      "references": [],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Personal_information_manager",
+      "notes": "",
+      "rows": 1,
+      "has_definition": false,
+      "candidates": [
+        {
+          "expansion": "Personal information manager",
+          "normalized": "personal information manager",
+          "variants": [
+            "Personal information manager"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Personal information manager",
+              "url": "https://en.wikipedia.org/wiki/Personal_information_manager"
+            }
+          ]
+        }
+      ]
+    },
+    "POP": {
+      "key": "POP",
+      "abbr_raw": "POP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=2926"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Point_of_presence",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Point of presence",
+          "normalized": "point of presence",
+          "variants": [
+            "Point of presence"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Point of presence",
+              "url": "https://en.wikipedia.org/wiki/Point_of_presence"
+            }
+          ]
+        }
+      ]
+    },
+    "POP3": {
+      "key": "POP3",
+      "abbr_raw": "POP3",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Application layer",
+      "reference_text": "RFC 1939",
+      "references": [
+        "RFC 1939"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/POP3",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Post Office Protocol, version 3",
+          "normalized": "post office protocol version 3",
+          "variants": [
+            "Post Office Protocol, version 3"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Post Office Protocol, version 3",
+              "url": "https://en.wikipedia.org/wiki/POP3"
+            }
+          ]
+        }
+      ]
+    },
+    "POST": {
+      "key": "POST",
+      "abbr_raw": "POST",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Hardware",
+      "reference_text": "Cisco Catalyst 2800 User Guide, for example",
+      "references": [
+        "Cisco Catalyst 2800 User Guide, for example"
+      ],
+      "reference_links": [
+        {
+          "text": "Cisco Catalyst 2800 User Guide",
+          "url": "https://www.cisco.com/en/US/docs/switches/lan/catalyst2800/ug/fs28inst.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Power-on_self-test",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Power-on self test",
+          "normalized": "power on self test",
+          "variants": [
+            "Power-on self test"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Power-on self test",
+              "url": "https://en.wikipedia.org/wiki/Power-on_self-test"
+            }
+          ]
+        }
+      ]
+    },
+    "POTS": {
+      "key": "POTS",
+      "abbr_raw": "POTS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=2902"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Plain_old_telephone_service",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Plain old telephone service",
+          "normalized": "plain old telephone service",
+          "variants": [
+            "Plain old telephone service"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Plain old telephone service",
+              "url": "https://en.wikipedia.org/wiki/Plain_old_telephone_service"
+            }
+          ]
+        }
+      ]
+    },
+    "PPP": {
+      "key": "PPP",
+      "abbr_raw": "PPP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "RFC 1661",
+      "references": [
+        "RFC 1661"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Point_to_point_protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Point-to-point Protocol",
+          "normalized": "point to point protocol",
+          "variants": [
+            "Point-to-point Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Point-to-point Protocol",
+              "url": "https://en.wikipedia.org/wiki/Point_to_point_protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "PPTP": {
+      "key": "PPTP",
+      "abbr_raw": "PPTP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "RFC 2637",
+      "references": [
+        "RFC 2637"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/PPTP",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Point-to-Point Tunneling Protocol",
+          "normalized": "point to point tunneling protocol",
+          "variants": [
+            "Point-to-Point Tunneling Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Point-to-Point Tunneling Protocol",
+              "url": "https://en.wikipedia.org/wiki/PPTP"
+            }
+          ]
+        }
+      ]
+    },
+    "PTT": {
+      "key": "PTT",
+      "abbr_raw": "PTT",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "Telecom Glossary or Free Dictionary",
+      "references": [
+        "Telecom Glossary or Free Dictionary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=2756"
+        },
+        {
+          "text": "Free Dictionary",
+          "url": "http://acronyms.thefreedictionary.com/Public+Telephone+%26+Telegraph"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Public_Telephone_and_Telegraph",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Public Telephone and Telegraph",
+          "normalized": "public telephone and telegraph",
+          "variants": [
+            "Public Telephone and Telegraph"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Public Telephone and Telegraph",
+              "url": "https://en.wikipedia.org/wiki/Public_Telephone_and_Telegraph"
+            }
+          ]
+        }
+      ]
+    },
+    "PVST": {
+      "key": "PVST",
+      "abbr_raw": "PVST",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "Cisco's introduction to Spanning Tree Protocol",
+      "references": [
+        "Cisco's introduction to Spanning Tree Protocol"
+      ],
+      "reference_links": [
+        {
+          "text": "Cisco's introduction to Spanning Tree Protocol",
+          "url": "http://www.cisco.com/en/US/tech/tk389/tk621/tsd_technology_support_protocol_home.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Spanning_Tree_Protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Per-VLAN Spanning Tree",
+          "normalized": "per vlan spanning tree",
+          "variants": [
+            "Per-VLAN Spanning Tree"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Per-VLAN Spanning Tree",
+              "url": "https://en.wikipedia.org/wiki/Spanning_Tree_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "RADIUS": {
+      "key": "RADIUS",
+      "abbr_raw": "RADIUS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Security",
+      "reference_text": "RFC 2865",
+      "references": [
+        "RFC 2865"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/RADIUS",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Remote Authentication Dial-In User Service",
+          "normalized": "remote authentication dial in user service",
+          "variants": [
+            "Remote Authentication Dial-In User Service"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Remote Authentication Dial-In User Service",
+              "url": "https://en.wikipedia.org/wiki/RADIUS"
+            }
+          ]
+        }
+      ]
+    },
+    "RAM": {
+      "key": "RAM",
+      "abbr_raw": "RAM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Physical layer",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=2187"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Random-access_memory",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Random Access Memory",
+          "normalized": "random access memory",
+          "variants": [
+            "Random Access Memory"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Random Access Memory",
+              "url": "https://en.wikipedia.org/wiki/Random-access_memory"
+            }
+          ]
+        }
+      ]
+    },
+    "RARP": {
+      "key": "RARP",
+      "abbr_raw": "RARP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "RFC 903",
+      "references": [
+        "RFC 903"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/RARP",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Reverse ARP",
+          "normalized": "reverse arp",
+          "variants": [
+            "Reverse ARP"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Reverse ARP",
+              "url": "https://en.wikipedia.org/wiki/RARP"
+            }
+          ]
+        }
+      ]
+    },
+    "RFC": {
+      "key": "RFC",
+      "abbr_raw": "RFC",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Multiple layers",
+      "reference_text": "IETF's RFC Index",
+      "references": [
+        "IETF's RFC Index"
+      ],
+      "reference_links": [
+        {
+          "text": "IETF's RFC Index",
+          "url": "http://www.ietf.org/download/rfc-index.txt"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Request_for_Comments",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Request for Comments",
+          "normalized": "request for comments",
+          "variants": [
+            "Request for Comments"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Request for Comments",
+              "url": "https://en.wikipedia.org/wiki/Request_for_Comments"
+            }
+          ]
+        }
+      ]
+    },
+    "RIMM": {
+      "key": "RIMM",
+      "abbr_raw": "RIMM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Hardware",
+      "reference_text": "Wikipedia",
+      "references": [
+        "Wikipedia"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/RDRAM",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Rambus In-line Memory Module",
+          "normalized": "rambus in line memory module",
+          "variants": [
+            "Rambus In-line Memory Module"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Rambus In-line Memory Module",
+              "url": "https://en.wikipedia.org/wiki/RDRAM"
+            }
+          ]
+        }
+      ]
+    },
+    "RIP": {
+      "key": "RIP",
+      "abbr_raw": "RIP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Internet Layer",
+      "reference_text": "RFC 2453, for RIP version 2",
+      "references": [
+        "RFC 2453, for RIP version 2"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Routing_Information_Protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Routing Information Protocol",
+          "normalized": "routing information protocol",
+          "variants": [
+            "Routing Information Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Routing Information Protocol",
+              "url": "https://en.wikipedia.org/wiki/Routing_Information_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "RLL": {
+      "key": "RLL",
+      "abbr_raw": "RLL",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Physical layer",
+      "reference_text": "RLL is used in a wide range of encodings.",
+      "references": [
+        "RLL is used in a wide range of encodings."
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Run_length_limited",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Run-Length Limited",
+          "normalized": "run length limited",
+          "variants": [
+            "Run-Length Limited"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Run-Length Limited",
+              "url": "https://en.wikipedia.org/wiki/Run_length_limited"
+            }
+          ]
+        }
+      ]
+    },
+    "ROM": {
+      "key": "ROM",
+      "abbr_raw": "ROM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Hardware",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=2069"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Read-only_memory",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Read-Only Memory",
+          "normalized": "read only memory",
+          "variants": [
+            "Read-Only Memory"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Read-Only Memory",
+              "url": "https://en.wikipedia.org/wiki/Read-only_memory"
+            }
+          ]
+        }
+      ]
+    },
+    "RSTP": {
+      "key": "RSTP",
+      "abbr_raw": "RSTP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "IEEE 802.1w - Rapid Reconfiguration of Spanning Tree",
+      "references": [
+        "IEEE 802.1w - Rapid Reconfiguration of Spanning Tree"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE 802.1w",
+          "url": "http://www.ieee802.org/1/pages/802.1w.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Spanning_Tree_Protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Rapid Spanning Tree Protocol",
+          "normalized": "rapid spanning tree protocol",
+          "variants": [
+            "Rapid Spanning Tree Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Rapid Spanning Tree Protocol",
+              "url": "https://en.wikipedia.org/wiki/Spanning_Tree_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "RTP": {
+      "key": "RTP",
+      "abbr_raw": "RTP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Application layer",
+      "reference_text": "RFC 3550",
+      "references": [
+        "RFC 3550"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Real-time_Transport_Protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Real-time Transport Protocol",
+          "normalized": "real time transport protocol",
+          "variants": [
+            "Real-time Transport Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Real-time Transport Protocol",
+              "url": "https://en.wikipedia.org/wiki/Real-time_Transport_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "S-HTTP": {
+      "key": "S-HTTP",
+      "abbr_raw": "S-HTTP",
+      "excluded_reason": "obsoleta",
+      "review_reason": "",
+      "obsolete": true,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Transport and other layers",
+      "reference_text": "RFC 2660 See also https",
+      "references": [
+        "RFC 2660 See also https"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/S-HTTP",
+      "notes": "rarely used",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Secure HTTP",
+          "normalized": "secure http",
+          "variants": [
+            "Secure HTTP"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Secure HTTP",
+              "url": "https://en.wikipedia.org/wiki/S-HTTP"
+            }
+          ]
+        }
+      ]
+    },
+    "SaaS": {
+      "key": "SaaS",
+      "abbr_raw": "SaaS",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Cloud Computing/Service",
+      "reference_text": "Software as a service Microsoft Docs",
+      "references": [
+        "Software as a service Microsoft Docs"
+      ],
+      "reference_links": [
+        {
+          "text": "Microsoft Docs",
+          "url": "https://azure.microsoft.com/en-us/overview/what-is-saas/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Software_as_a_service",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Software as a service",
+          "normalized": "software as a service",
+          "variants": [
+            "Software as a service"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Software as a service",
+              "url": "https://en.wikipedia.org/wiki/Software_as_a_service"
+            }
+          ]
+        }
+      ]
+    },
+    "SDLC": {
+      "key": "SDLC",
+      "abbr_raw": "SDLC",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "Cisco Technology Handbook: SDLC and Derivatives",
+      "references": [
+        "Cisco Technology Handbook: SDLC and Derivatives"
+      ],
+      "reference_links": [
+        {
+          "text": "Cisco Technology Handbook: SDLC and Derivatives",
+          "url": "http://www.cisco.com/en/US/docs/internetworking/technology/handbook/SDLC-etc.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Synchronous_Data_Link_Control",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Synchronous Data Link Control",
+          "normalized": "synchronous data link control",
+          "variants": [
+            "Synchronous Data Link Control"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Synchronous Data Link Control",
+              "url": "https://en.wikipedia.org/wiki/Synchronous_Data_Link_Control"
+            }
+          ]
+        }
+      ]
+    },
+    "SDN": {
+      "key": "SDN",
+      "abbr_raw": "SDN",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Architecture",
+      "reference_text": "Software-defined networking",
+      "references": [
+        "Software-defined networking"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Software-defined_networking",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Software-defined networking",
+          "normalized": "software defined networking",
+          "variants": [
+            "Software-defined networking"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Software-defined networking",
+              "url": "https://en.wikipedia.org/wiki/Software-defined_networking"
+            }
+          ]
+        }
+      ]
+    },
+    "SFD": {
+      "key": "SFD",
+      "abbr_raw": "SFD",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "IEEE 802.3 (Ethernet), or RFC 2687 (HDLC), for examples",
+      "references": [
+        "IEEE 802.3 (Ethernet), or RFC 2687 (HDLC), for examples"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE 802.3 (Ethernet)",
+          "url": "http://www.ieee802.org/3/index.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Ethernet",
+      "notes": "Ethernet, HDLC, etc.",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Start-of-frame delimiter",
+          "normalized": "start of frame delimiter",
+          "variants": [
+            "Start-of-frame delimiter"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Start-of-frame delimiter",
+              "url": "https://en.wikipedia.org/wiki/Ethernet"
+            }
+          ]
+        }
+      ]
+    },
+    "SFP": {
+      "key": "SFP",
+      "abbr_raw": "SFP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Hardware",
+      "reference_text": "Seagate Specification",
+      "references": [
+        "Seagate Specification"
+      ],
+      "reference_links": [
+        {
+          "text": "Seagate Specification",
+          "url": "http://ftp.seagate.com/sff/INF-8074.PDFS"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Small_Form-factor_Pluggable",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Small Form-factor Pluggable",
+          "normalized": "small form factor pluggable",
+          "variants": [
+            "Small Form-factor Pluggable"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Small Form-factor Pluggable",
+              "url": "https://en.wikipedia.org/wiki/Small_Form-factor_Pluggable"
+            }
+          ]
+        }
+      ]
+    },
+    "SIMM": {
+      "key": "SIMM",
+      "abbr_raw": "SIMM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Hardware",
+      "reference_text": "Wikipedia",
+      "references": [
+        "Wikipedia"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/SIMM",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Single In-line Memory Module",
+          "normalized": "single in line memory module",
+          "variants": [
+            "Single In-line Memory Module"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Single In-line Memory Module",
+              "url": "https://en.wikipedia.org/wiki/SIMM"
+            }
+          ]
+        }
+      ]
+    },
+    "SLARP": {
+      "key": "SLARP",
+      "abbr_raw": "SLARP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link and other layers",
+      "reference_text": "Archived Cisco Serial Line Encapsulation extension",
+      "references": [
+        "Archived Cisco Serial Line Encapsulation extension"
+      ],
+      "reference_links": [
+        {
+          "text": "Archived Cisco Serial Line Encapsulation extension",
+          "url": "http://securitydigest.org/tcp-ip/archive/1990/11#000068"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/SLARP",
+      "notes": "Address Resolution Protocol",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Serial Line ARP",
+          "normalized": "serial line arp",
+          "variants": [
+            "Serial Line ARP"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Serial Line ARP",
+              "url": "https://en.wikipedia.org/wiki/SLARP"
+            }
+          ]
+        }
+      ]
+    },
+    "SLIP": {
+      "key": "SLIP",
+      "abbr_raw": "SLIP",
+      "excluded_reason": "obsoleta",
+      "review_reason": "",
+      "obsolete": true,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "RFC 1055",
+      "references": [
+        "RFC 1055"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol",
+      "notes": "obs.",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Serial Line Internet Protocol",
+          "normalized": "serial line internet protocol",
+          "variants": [
+            "Serial Line Internet Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Serial Line Internet Protocol",
+              "url": "https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "SMTP": {
+      "key": "SMTP",
+      "abbr_raw": "SMTP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Application layer",
+      "reference_text": "RFC 5321",
+      "references": [
+        "RFC 5321"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/SMTP",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Simple Mail Transfer Protocol",
+          "normalized": "simple mail transfer protocol",
+          "variants": [
+            "Simple Mail Transfer Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Simple Mail Transfer Protocol",
+              "url": "https://en.wikipedia.org/wiki/SMTP"
+            }
+          ]
+        }
+      ]
+    },
+    "SNA": {
+      "key": "SNA",
+      "abbr_raw": "SNA",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Multiple layers",
+      "reference_text": "SNA Protocol Suite",
+      "references": [
+        "SNA Protocol Suite"
+      ],
+      "reference_links": [
+        {
+          "text": "SNA Protocol Suite",
+          "url": "http://www.protocols.com/pbook/sna.htm"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Systems_Network_Architecture",
+      "notes": "IBM",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Systems Network Architecture",
+          "normalized": "systems network architecture",
+          "variants": [
+            "Systems Network Architecture"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Systems Network Architecture",
+              "url": "https://en.wikipedia.org/wiki/Systems_Network_Architecture"
+            }
+          ]
+        }
+      ]
+    },
+    "SNAP": {
+      "key": "SNAP",
+      "abbr_raw": "SNAP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "IEEE 802 Overview and Architecture",
+      "references": [
+        "IEEE 802 Overview and Architecture"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE 802 Overview and Architecture",
+          "url": "https://web.archive.org/web/20030429223052/http://standards.ieee.org/getieee802/download/802-2001.pdf"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Subnetwork_Access_Protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "SubNet Access Protocol",
+          "normalized": "subnet access protocol",
+          "variants": [
+            "SubNet Access Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "SubNet Access Protocol",
+              "url": "https://en.wikipedia.org/wiki/Subnetwork_Access_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "SNMP": {
+      "key": "SNMP",
+      "abbr_raw": "SNMP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Application layer",
+      "reference_text": "RFC 1155, RFC 3410 thru RFC 3418 and others",
+      "references": [
+        "RFC 1155, RFC 3410 thru RFC 3418 and others"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/SNMP",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Simple Network Management Protocol",
+          "normalized": "simple network management protocol",
+          "variants": [
+            "Simple Network Management Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Simple Network Management Protocol",
+              "url": "https://en.wikipedia.org/wiki/SNMP"
+            }
+          ]
+        }
+      ]
+    },
+    "SOF": {
+      "key": "SOF",
+      "abbr_raw": "SOF",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "IEEE 802.3 (Ethernet), or RFC 2687 (HDLC), for examples",
+      "references": [
+        "IEEE 802.3 (Ethernet), or RFC 2687 (HDLC), for examples"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE 802.3 (Ethernet)",
+          "url": "http://www.ieee802.org/3/index.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Ethernet",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Start of frame",
+          "normalized": "start of frame",
+          "variants": [
+            "Start of frame"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Start of frame",
+              "url": "https://en.wikipedia.org/wiki/Ethernet"
+            }
+          ]
+        }
+      ]
+    },
+    "SRAM": {
+      "key": "SRAM",
+      "abbr_raw": "SRAM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Hardware",
+      "reference_text": "PC Guide's Definition",
+      "references": [
+        "PC Guide's Definition"
+      ],
+      "reference_links": [
+        {
+          "text": "PC Guide's Definition",
+          "url": "http://www.pcguide.com/ref/ram/typesSRAM-c.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Static_random_access_memory",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Static random access memory",
+          "normalized": "static random access memory",
+          "variants": [
+            "Static random access memory"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Static random access memory",
+              "url": "https://en.wikipedia.org/wiki/Static_random_access_memory"
+            }
+          ]
+        }
+      ]
+    },
+    "SSH": {
+      "key": "SSH",
+      "abbr_raw": "SSH",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Application layer",
+      "reference_text": "RFC 4252",
+      "references": [
+        "RFC 4252"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Secure_Shell",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Secure shell",
+          "normalized": "secure shell",
+          "variants": [
+            "Secure shell"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Secure shell",
+              "url": "https://en.wikipedia.org/wiki/Secure_Shell"
+            }
+          ]
+        }
+      ]
+    },
+    "SSID": {
+      "key": "SSID",
+      "abbr_raw": "SSID",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Wireless",
+      "reference_text": "IEEE 802.11",
+      "references": [
+        "IEEE 802.11"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE 802.11",
+          "url": "http://www.ieee802.org/11/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/SSID",
+      "notes": "Wi-Fi",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Service set identifier",
+          "normalized": "service set identifier",
+          "variants": [
+            "Service set identifier"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Service set identifier",
+              "url": "https://en.wikipedia.org/wiki/SSID"
+            }
+          ]
+        }
+      ]
+    },
+    "STP": {
+      "key": "STP",
+      "abbr_raw": "STP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "Cisco's Introduction to Spanning Tree Protocol",
+      "references": [
+        "Cisco's Introduction to Spanning Tree Protocol"
+      ],
+      "reference_links": [
+        {
+          "text": "Cisco's Introduction to Spanning Tree Protocol",
+          "url": "http://www.cisco.com/en/US/tech/tk389/tk621/tsd_technology_support_protocol_home.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Spanning_Tree_Protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Spanning Tree Protocol",
+          "normalized": "spanning tree protocol",
+          "variants": [
+            "Spanning Tree Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Spanning Tree Protocol",
+              "url": "https://en.wikipedia.org/wiki/Spanning_Tree_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "SYN": {
+      "key": "SYN",
+      "abbr_raw": "SYN (TCP)",
+      "excluded_reason": "",
+      "review_reason": "abreviatura contextual (TCP); revisar antes de marcar",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link and other layers",
+      "reference_text": "RFC 793 and many others",
+      "references": [
+        "RFC 793 and many others"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/SYN_(TCP)",
+      "notes": "TCP",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Synchronization",
+          "normalized": "synchronization",
+          "variants": [
+            "Synchronization"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Synchronization",
+              "url": "https://en.wikipedia.org/wiki/SYN_(TCP)"
+            }
+          ]
+        }
+      ]
+    },
+    "TCP/IP": {
+      "key": "TCP/IP",
+      "abbr_raw": "TCP/IP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Transport layer",
+      "reference_text": "RFC 793 and many others",
+      "references": [
+        "RFC 793 and many others"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Transmission_control_protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Transmission Control Protocol/Internet Protocol",
+          "normalized": "transmission control protocol internet protocol",
+          "variants": [
+            "Transmission Control Protocol/Internet Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Transmission Control Protocol/Internet Protocol",
+              "url": "https://en.wikipedia.org/wiki/Transmission_control_protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "TDM": {
+      "key": "TDM",
+      "abbr_raw": "TDM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Physical layer",
+      "reference_text": "Fed Std 1037C",
+      "references": [
+        "Fed Std 1037C"
+      ],
+      "reference_links": [
+        {
+          "text": "Fed Std 1037C",
+          "url": "https://web.archive.org/web/20110313145352/http://www.its.bldrdoc.gov/fs-1037/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Time-division_multiplexing",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Time-division multiplexing",
+          "normalized": "time division multiplexing",
+          "variants": [
+            "Time-division multiplexing"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Time-division multiplexing",
+              "url": "https://en.wikipedia.org/wiki/Time-division_multiplexing"
+            }
+          ]
+        }
+      ]
+    },
+    "TFTP": {
+      "key": "TFTP",
+      "abbr_raw": "TFTP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Application layer",
+      "reference_text": "RFC 1350",
+      "references": [
+        "RFC 1350"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Trivial File Transfer Protocol",
+          "normalized": "trivial file transfer protocol",
+          "variants": [
+            "Trivial File Transfer Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Trivial File Transfer Protocol",
+              "url": "https://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "TIA": {
+      "key": "TIA",
+      "abbr_raw": "TIA",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Organization",
+      "reference_text": "Telecommunications Industry Association",
+      "references": [
+        "Telecommunications Industry Association"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecommunications Industry Association",
+          "url": "http://www.tiaonline.org/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Telecommunications_Industry_Association",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Telecommunications Industry Alliance",
+          "normalized": "telecommunications industry alliance",
+          "variants": [
+            "Telecommunications Industry Alliance"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Telecommunications Industry Alliance",
+              "url": "https://en.wikipedia.org/wiki/Telecommunications_Industry_Association"
+            }
+          ]
+        }
+      ]
+    },
+    "TOFU": {
+      "key": "TOFU",
+      "abbr_raw": "TOFU",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Security",
+      "reference_text": "Improving SSH-style Host Authentication with Multi-Path Probing",
+      "references": [
+        "Improving SSH-style Host Authentication with Multi-Path Probing"
+      ],
+      "reference_links": [
+        {
+          "text": "Improving SSH-style Host Authentication with Multi-Path Probing",
+          "url": "http://www.usenix.org/legacy/events/usenix08/tech/full_papers/wendlandt/wendlandt_html/index.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Trust_on_first_use",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Trust On First Use",
+          "normalized": "trust on first use",
+          "variants": [
+            "Trust On First Use"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Trust On First Use",
+              "url": "https://en.wikipedia.org/wiki/Trust_on_first_use"
+            }
+          ]
+        }
+      ]
+    },
+    "UDP": {
+      "key": "UDP",
+      "abbr_raw": "UDP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Transport layer",
+      "reference_text": "RFC 768",
+      "references": [
+        "RFC 768"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/User_Datagram_Protocol",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "User Datagram Protocol",
+          "normalized": "user datagram protocol",
+          "variants": [
+            "User Datagram Protocol"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "User Datagram Protocol",
+              "url": "https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+            }
+          ]
+        }
+      ]
+    },
+    "URL": {
+      "key": "URL",
+      "abbr_raw": "URL",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Web address",
+      "reference_text": "URL spec (1994)",
+      "references": [
+        "URL spec (1994)"
+      ],
+      "reference_links": [
+        {
+          "text": "URL spec (1994)",
+          "url": "https://www.w3.org/Addressing/URL/url-spec.txt"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/URL",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Uniform Resource Locator",
+          "normalized": "uniform resource locator",
+          "variants": [
+            "Uniform Resource Locator"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Uniform Resource Locator",
+              "url": "https://en.wikipedia.org/wiki/URL"
+            }
+          ]
+        }
+      ]
+    },
+    "USB": {
+      "key": "USB",
+      "abbr_raw": "USB",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Physical and other layers",
+      "reference_text": "USB 3.0 Specification",
+      "references": [
+        "USB 3.0 Specification"
+      ],
+      "reference_links": [
+        {
+          "text": "USB 3.0 Specification",
+          "url": "http://www.usb.org/developers/docs/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/USB",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Universal Serial Bus",
+          "normalized": "universal serial bus",
+          "variants": [
+            "Universal Serial Bus"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Universal Serial Bus",
+              "url": "https://en.wikipedia.org/wiki/USB"
+            }
+          ]
+        }
+      ]
+    },
+    "UTP": {
+      "key": "UTP",
+      "abbr_raw": "UTP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Physical",
+      "reference_text": "Many versions are defined by TIA, such as: TIA-568-B",
+      "references": [
+        "Many versions are defined by TIA, such as: TIA-568-B"
+      ],
+      "reference_links": [
+        {
+          "text": "TIA-568-B",
+          "url": "https://web.archive.org/web/20110611180335/http://www.tiaonline.org/standards/catalog/search.cfm?standards_criteria=TIA%2FEIA-568"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Twisted_pair",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Unshielded twisted pair",
+          "normalized": "unshielded twisted pair",
+          "variants": [
+            "Unshielded twisted pair"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Unshielded twisted pair",
+              "url": "https://en.wikipedia.org/wiki/Twisted_pair"
+            }
+          ]
+        }
+      ]
+    },
+    "VC": {
+      "key": "VC",
+      "abbr_raw": "VC",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Transport and other layers",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=240"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Virtual_circuit",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Virtual circuit",
+          "normalized": "virtual circuit",
+          "variants": [
+            "Virtual circuit"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Virtual circuit",
+              "url": "https://en.wikipedia.org/wiki/Virtual_circuit"
+            }
+          ]
+        }
+      ]
+    },
+    "VLAN": {
+      "key": "VLAN",
+      "abbr_raw": "VLAN",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Link layer",
+      "reference_text": "IEEE 802.1Q",
+      "references": [
+        "IEEE 802.1Q"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE 802.1Q",
+          "url": "http://www.ieee802.org/1/pages/802.1Q-rev.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/VLAN",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Virtual local area network",
+          "normalized": "virtual local area network",
+          "variants": [
+            "Virtual local area network"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Virtual local area network",
+              "url": "https://en.wikipedia.org/wiki/VLAN"
+            }
+          ]
+        }
+      ]
+    },
+    "VLSM": {
+      "key": "VLSM",
+      "abbr_raw": "VLSM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Architecture",
+      "reference_text": "RFC 1518 RFC 1519",
+      "references": [
+        "RFC 1518 RFC 1519"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/VLSM",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Variable-length subnet masking",
+          "normalized": "variable length subnet masking",
+          "variants": [
+            "Variable-length subnet masking"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Variable-length subnet masking",
+              "url": "https://en.wikipedia.org/wiki/VLSM"
+            }
+          ]
+        }
+      ]
+    },
+    "VM": {
+      "key": "VM",
+      "abbr_raw": "VM",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "virtualization/emulation",
+      "reference_text": "Virtual machine",
+      "references": [
+        "Virtual machine"
+      ],
+      "reference_links": [],
+      "source_url": "https://en.wikipedia.org/wiki/Virtual_machine",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Virtual machine",
+          "normalized": "virtual machine",
+          "variants": [
+            "Virtual machine"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Virtual machine",
+              "url": "https://en.wikipedia.org/wiki/Virtual_machine"
+            }
+          ]
+        }
+      ]
+    },
+    "VPN": {
+      "key": "VPN",
+      "abbr_raw": "VPN",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Application layer",
+      "reference_text": "Virtual Private Network Consortium",
+      "references": [
+        "Virtual Private Network Consortium"
+      ],
+      "reference_links": [
+        {
+          "text": "Virtual Private Network Consortium",
+          "url": "https://web.archive.org/web/20100830034805/http://www.vpnc.org/vpn-standards.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/VPN",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Virtual private network",
+          "normalized": "virtual private network",
+          "variants": [
+            "Virtual private network"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Virtual private network",
+              "url": "https://en.wikipedia.org/wiki/VPN"
+            }
+          ]
+        }
+      ]
+    },
+    "W3C": {
+      "key": "W3C",
+      "abbr_raw": "W3C",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Organization",
+      "reference_text": "W3C",
+      "references": [
+        "W3C"
+      ],
+      "reference_links": [
+        {
+          "text": "W3C",
+          "url": "http://www.w3.org/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/W3C",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "World Wide Web Consortium",
+          "normalized": "world wide web consortium",
+          "variants": [
+            "World Wide Web Consortium"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "World Wide Web Consortium",
+              "url": "https://en.wikipedia.org/wiki/W3C"
+            }
+          ]
+        }
+      ]
+    },
+    "WAN": {
+      "key": "WAN",
+      "abbr_raw": "WAN",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Telecom",
+      "reference_text": "Telecom Glossary",
+      "references": [
+        "Telecom Glossary"
+      ],
+      "reference_links": [
+        {
+          "text": "Telecom Glossary",
+          "url": "http://www.atis.org/glossary/definition.aspx?id=287"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Wide_area_network",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Wide-area network",
+          "normalized": "wide area network",
+          "variants": [
+            "Wide-area network"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Wide-area network",
+              "url": "https://en.wikipedia.org/wiki/Wide_area_network"
+            }
+          ]
+        }
+      ]
+    },
+    "WEP": {
+      "key": "WEP",
+      "abbr_raw": "WEP",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Wireless",
+      "reference_text": "IEEE 802.11",
+      "references": [
+        "IEEE 802.11"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE 802.11",
+          "url": "http://www.ieee802.org/11/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Wired_Equivalent_Privacy",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Wired Equivalent Privacy",
+          "normalized": "wired equivalent privacy",
+          "variants": [
+            "Wired Equivalent Privacy"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Wired Equivalent Privacy",
+              "url": "https://en.wikipedia.org/wiki/Wired_Equivalent_Privacy"
+            }
+          ]
+        }
+      ]
+    },
+    "Wi-Fi": {
+      "key": "Wi-Fi",
+      "abbr_raw": "Wi-Fi",
+      "excluded_reason": "no_sigla",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "no_sigla",
+      "language": "en",
+      "applicability": "Wireless",
+      "reference_text": "Wi-Fi Alliance",
+      "references": [
+        "Wi-Fi Alliance"
+      ],
+      "reference_links": [
+        {
+          "text": "Wi-Fi Alliance",
+          "url": "http://www.wi-fi.org/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Wi-Fi",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "An implementation of IEEE wireless communication standard 802.11",
+          "normalized": "an implementation of ieee wireless communication standard 802 11",
+          "variants": [
+            "An implementation of IEEE wireless communication standard 802.11"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "An implementation of IEEE wireless communication standard 802.11",
+              "url": "https://en.wikipedia.org/wiki/Wi-Fi"
+            }
+          ]
+        }
+      ]
+    },
+    "WLC": {
+      "key": "WLC",
+      "abbr_raw": "WLC",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Wireless",
+      "reference_text": "Cisco",
+      "references": [
+        "Cisco"
+      ],
+      "reference_links": [
+        {
+          "text": "Cisco",
+          "url": "https://www.cisco.com/c/en/us/products/wireless/wireless-lan-controller/what-is-wlan-controller.html"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Wireless_LAN_Controller",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Wireless LAN Controller",
+          "normalized": "wireless lan controller",
+          "variants": [
+            "Wireless LAN Controller"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Wireless LAN Controller",
+              "url": "https://en.wikipedia.org/wiki/Wireless_LAN_Controller"
+            }
+          ]
+        }
+      ]
+    },
+    "WPA": {
+      "key": "WPA",
+      "abbr_raw": "WPA",
+      "excluded_reason": "",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "sigla",
+      "language": "en",
+      "applicability": "Security",
+      "reference_text": "IEEE 802.11i",
+      "references": [
+        "IEEE 802.11i"
+      ],
+      "reference_links": [
+        {
+          "text": "IEEE 802.11i",
+          "url": "http://www.ieee802.org/11/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "Wi-Fi Protected Access",
+          "normalized": "wi fi protected access",
+          "variants": [
+            "Wi-Fi Protected Access"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "Wi-Fi Protected Access",
+              "url": "https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access"
+            }
+          ]
+        }
+      ]
+    },
+    "www": {
+      "key": "www",
+      "abbr_raw": "www",
+      "excluded_reason": "no_sigla",
+      "review_reason": "",
+      "obsolete": false,
+      "type": "no_sigla",
+      "language": "en",
+      "applicability": "Architecture",
+      "reference_text": "W3C Consortium",
+      "references": [
+        "W3C Consortium"
+      ],
+      "reference_links": [
+        {
+          "text": "W3C Consortium",
+          "url": "http://www.w3.org/"
+        }
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/www",
+      "notes": "",
+      "rows": 1,
+      "has_definition": true,
+      "candidates": [
+        {
+          "expansion": "World Wide Web",
+          "normalized": "world wide web",
+          "variants": [
+            "World Wide Web"
+          ],
+          "origins": [
+            {
+              "source": "wikipedia-it",
+              "expansion": "World Wide Web",
+              "url": "https://en.wikipedia.org/wiki/www"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
